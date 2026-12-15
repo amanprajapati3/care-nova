@@ -1,0 +1,1796 @@
+{
+  "HealthcareIndustries": {
+    "templateComponents": {
+      "template-1": {
+        "shared": {
+          "Header": "HealthcareHeader1",
+          "Footer": "HealthcareFooter1"
+        },
+        "pages": {
+          "home": {
+            "components": [
+              {
+                "key": "Banner",
+                "component": "HealthcareBanner1"
+              },
+              {
+                "key": "AppointmentSearch",
+                "component": "HealthcareAppointmentSearch1"
+              },
+              {
+                "key": "Stats",
+                "component": "HealthcareStats1"
+              },
+              {
+                "key": "Departments",
+                "component": "HealthcareDepartments1"
+              },
+              {
+                "key": "About",
+                "component": "HealthcareAbout1"
+              },
+              {
+                "key": "Doctors",
+                "component": "HealthcareDoctors1"
+              },
+              {
+                "key": "Testimonial",
+                "component": "HealthcareTestimonial1"
+              },
+              {
+                "key": "CtaBanner",
+                "component": "HealthcareCtaBanner1"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "sections": {
+      "Header": {
+        "variants": {
+          "HealthcareHeader1": {
+            "site": {
+              "siteName": "CareNova",
+              "tagline": "Multispeciality Hospital",
+              "logo": {
+                "light": "/logo.png"
+              },
+              "ctaButton": {
+                "label": "Book Appointment",
+                "href": "/appointment"
+              }
+            },
+            "nav": [
+              {
+                "label": "Home",
+                "href": "/"
+              },
+              {
+                "label": "About",
+                "href": "/about-us",
+                "children": [
+                  {
+                    "label": "About Us",
+                    "href": "/about-us"
+                  },
+                  {
+                    "label": "Why Choose Us",
+                    "href": "/choose"
+                  },
+                  {
+                    "label": "Mission & Vision",
+                    "href": "/mission-vission"
+                  }
+                ]
+              },
+              {
+                "label": "Departments",
+                "href": "/departments"
+              },
+              {
+                "label": "Doctors",
+                "href": "/doctors"
+              },
+              {
+                "label": "Gallery",
+                "href": "/gallery"
+              },
+              {
+                "label": "Blog",
+                "href": "/blog"
+              },
+              {
+                "label": "Contact",
+                "href": "/contact-us"
+              }
+            ]
+          }
+        }
+      },
+      "Footer": {
+        "variants": {
+          "HealthcareFooter1": {
+            "logoImage": "/light-logo.png",
+            "siteName": "CareNova",
+            "desc": "Quality, compassionate and affordable healthcare for every family, backed by experienced specialists and modern technology.",
+            "columns": [
+              {
+                "title": "Quick Links",
+                "links": [
+                  {
+                    "label": "Testimonial",
+                    "href": "/testimonial"
+                  },
+                  {
+                    "label": "Faq",
+                    "href": "/faq"
+                  },
+                  {
+                    "label": "Enquiry",
+                    "href": "/enquiry"
+                  },
+                  {
+                    "label": "Gallery",
+                    "href": "/gallery"
+                  },
+                  {
+                    "label": "Careers",
+                    "href": "/careers"
+                  }
+                ]
+              },
+              {
+                "title": "Departments",
+                "links": [
+                  {
+                    "label": "Cardiology",
+                    "href": "/departments/cardiology"
+                  },
+                  {
+                    "label": "Neurology",
+                    "href": "/departments/neurology"
+                  },
+                  {
+                    "label": "Pediatrics",
+                    "href": "/departments/pediatrics"
+                  },
+                  {
+                    "label": "Ophthalmology",
+                    "href": "/departments/ophthalmology"
+                  },
+                  {
+                    "label": "Diagnostics",
+                    "href": "/departments/diagnostics"
+                  }
+                ]
+              }
+            ],
+            "contact": {
+              "title": "Contact",
+              "addressLabel": "Visit Us",
+              "address": [
+                "12 Health Avenue, Sector 7",
+                "Noida, Uttar Pradesh 201301"
+              ],
+              "phoneLabel": "Call Us",
+              "phone": {
+                "label": "+91 98765 43210",
+                "href": "tel:+919876543210"
+              },
+              "emailLabel": "Email Us",
+              "email": {
+                "label": "care@carenova.com",
+                "href": "mailto:care@carenova.com"
+              }
+            },
+            "socialTitle": "Follow Us",
+            "socialLinks": [
+              {
+                "name": "Facebook",
+                "platform": "facebook",
+                "href": "https://facebook.com"
+              },
+              {
+                "name": "Instagram",
+                "platform": "instagram",
+                "href": "https://instagram.com"
+              },
+              {
+                "name": "LinkedIn",
+                "platform": "linkedin",
+                "href": "https://linkedin.com"
+              },
+              {
+                "name": "YouTube",
+                "platform": "youtube",
+                "href": "https://youtube.com"
+              }
+            ],
+            "copyright": "© 2026 CareNova Hospital. All rights reserved. Powered by ",
+            "label": "Lestow",
+            "href": "https://www.lestow.com",
+            "legalLinks": [
+              {
+                "label": "Privacy Policy",
+                "href": "/privacy-policy"
+              },
+              {
+                "label": "Terms",
+                "href": "/terms"
+              }
+            ]
+          }
+        }
+      },
+      "Banner": {
+        "variants": {
+          "HealthcareBanner1": [
+            {
+              "badge": {
+                "iconName": "shield",
+                "label": "NABH Accredited · 24/7 Emergency"
+              },
+              "title": "Compassionate care,",
+              "highlightedTitle": "every step",
+              "titleEnd": "of the way.",
+              "desc": "Expert doctors, modern diagnostics and a caring team under one roof, so you and your family get the right treatment, right on time.",
+              "buttons": [
+                {
+                  "label": "Book Appointment",
+                  "href": "/appointment",
+                  "variant": "primary",
+                  "icon": "arrow-right"
+                },
+                {
+                  "label": "Our Departments",
+                  "href": "/departments",
+                  "variant": "secondary"
+                }
+              ],
+              "highlights": [
+                "Experienced specialists",
+                "Transparent pricing",
+                "Insurance accepted"
+              ],
+              "heroImage": "/img1.webp",
+              "heroImageAlt": "CareNova doctor caring for a patient",
+              "ratingCard": {
+                "rating": "4.9",
+                "label": "12,000+ patient reviews"
+              },
+              "specialistCard": {
+                "label": "Dedicated Specialist Team",
+                "count": "150+ Senior Doctors",
+                "department": "25+ Clinical Specialties"
+              }
+            }
+          ]
+        }
+      },
+      "AppointmentSearch": {
+        "variants": {
+          "HealthcareAppointmentSearch1": {
+            "departmentLabel": "Department",
+            "departmentPlaceholder": "Select department",
+            "departmentOptions": [
+              {
+                "label": "Cardiology",
+                "value": "cardiology"
+              },
+              {
+                "label": "Neurology",
+                "value": "neurology"
+              },
+              {
+                "label": "Ophthalmology",
+                "value": "ophthalmology"
+              },
+              {
+                "label": "Pediatrics",
+                "value": "pediatrics"
+              },
+              {
+                "label": "Diagnostics",
+                "value": "diagnostics"
+              },
+              {
+                "label": "General Medicine",
+                "value": "general-medicine"
+              }
+            ],
+            "doctorLabel": "Doctor",
+            "doctorPlaceholder": "Choose doctor",
+            "doctorOptions": [
+              {
+                "label": "Dr. Aarav Mehta",
+                "value": "aarav-mehta"
+              },
+              {
+                "label": "Dr. Sneha Kapoor",
+                "value": "sneha-kapoor"
+              },
+              {
+                "label": "Dr. Rohan Verma",
+                "value": "rohan-verma"
+              },
+              {
+                "label": "Dr. Priya Nair",
+                "value": "priya-nair"
+              }
+            ],
+            "dateLabel": "Preferred date",
+            "datePlaceholder": "DD / MM / YYYY",
+            "button": {
+              "label": "Find a Doctor",
+              "href": "/doctors",
+              "icon": "search"
+            }
+          }
+        }
+      },
+      "Stats": {
+        "variants": {
+          "HealthcareStats1": {
+            "heading": "Trusted by Millions for Better Healthcare",
+            "image": {
+              "src": "/img7.webp",
+              "alt": "Modern hospital patient room with medical care equipment"
+            },
+            "items": [
+              {
+                "id": "years",
+                "number": "25",
+                "suffix": "+",
+                "label": "Years"
+              },
+              {
+                "id": "doctors",
+                "number": "500",
+                "suffix": "+",
+                "label": "Doctors"
+              },
+              {
+                "id": "patients",
+                "number": "1",
+                "suffix": "M+",
+                "label": "Patients"
+              },
+              {
+                "id": "satisfaction",
+                "number": "99",
+                "suffix": "%",
+                "label": "Satisfaction"
+              }
+            ]
+          }
+        }
+      },
+      "Departments": {
+        "variants": {
+          "HealthcareDepartments1": {
+            "badge": "Our Departments",
+            "title": "Specialised care for every need",
+            "description": "Comprehensive treatment across major specialities, delivered by experienced consultants.",
+            "departments": [
+              {
+                "id": "cardiology",
+                "slug": "cardiology",
+                "href": "/departments/cardiology",
+                "iconName": "heart",
+                "title": "Cardiology",
+                "desc": "Heart care, ECG, angiography and rehabilitation.",
+                "label": "Learn more"
+              },
+              {
+                "id": "neurology",
+                "slug": "neurology",
+                "href": "/departments/neurology",
+                "iconName": "zap",
+                "title": "Neurology",
+                "desc": "Stroke, epilepsy, migraine and nerve disorders.",
+                "label": "Learn more"
+              },
+              {
+                "id": "ophthalmology",
+                "slug": "ophthalmology",
+                "href": "/departments/ophthalmology",
+                "iconName": "eye",
+                "title": "Ophthalmology",
+                "desc": "Cataract, retina and routine eye check-ups.",
+                "label": "Learn more"
+              },
+              {
+                "id": "pediatrics",
+                "slug": "pediatrics",
+                "href": "/departments/pediatrics",
+                "iconName": "user",
+                "title": "Pediatrics",
+                "desc": "Gentle child care from newborn to teen.",
+                "label": "Learn more"
+              },
+              {
+                "id": "diagnostics",
+                "slug": "diagnostics",
+                "href": "/departments/diagnostics",
+                "iconName": "activity",
+                "title": "Diagnostics",
+                "desc": "Lab tests, MRI, CT and digital X-ray.",
+                "label": "Learn more"
+              },
+              {
+                "id": "general-medicine",
+                "slug": "general-medicine",
+                "href": "/departments/general-medicine",
+                "iconName": "shield",
+                "title": "General Medicine",
+                "desc": "Preventive health checks and chronic care.",
+                "label": "Learn more"
+              }
+            ],
+            "breadcrumb": {
+              "title": "Our Departments",
+              "highlightedWord": "Departments",
+              "description": "Comprehensive, specialised care across major medical departments under one roof.",
+              "current": "Departments",
+              "image": "/img4.webp",
+              "imageAlt": "CareNova hospital department"
+            }
+          }
+        }
+      },
+      "About": {
+        "variants": {
+          "HealthcareAbout1": {
+            "badge": "About CareNova",
+            "title": "Healthcare built around people, not procedures",
+            "desc": "We combine clinical excellence with warm, personal attention. From your first consultation to recovery, our team keeps you informed and comfortable.",
+            "points": [
+              "Modern operation theatres and ICU",
+              "Cashless insurance and TPA support",
+              "Online reports and teleconsultation"
+            ],
+            "images": {
+              "main": "/img2.webp",
+              "mainAlt": "CareNova hospital care team",
+              "secondary": "/img3.webp",
+              "secondaryAlt": "Doctor consulting a patient"
+            },
+            "button": {
+              "label": "Know More About Us",
+              "href": "/about-us",
+              "icon": "arrow-right"
+            },
+            "breadcrumb": {
+              "title": "About CareNova",
+              "highlightedWord": "CareNova",
+              "description": "Compassionate, patient-first healthcare backed by experienced specialists and modern technology.",
+              "current": "About Us",
+              "image": "/img3.webp",
+              "imageAlt": "CareNova hospital care team"
+            },
+            "desc2": "From preventive checkups to advanced treatments, we bring together skilled specialists, modern facilities, and a caring team dedicated to your well-being at every step."
+          }
+        }
+      },
+      "Doctors": {
+        "variants": {
+          "HealthcareDoctors1": {
+            "badge": "Our Doctors",
+            "title": "Meet our specialists",
+            "description": "Experienced, approachable and committed to your wellbeing.",
+            "doctors": [
+              {
+                "id": "aarav-mehta",
+                "slug": "aarav-mehta",
+                "href": "/doctors/aarav-mehta",
+                "name": "Dr. Aarav Mehta",
+                "initials": "AM",
+                "image": "/people/person-1.webp",
+                "specialty": "Cardiology",
+                "experience": "12+",
+                "buttonLabel": "View Details",
+                "experiencePrefix": "EXP",
+                "social": [
+                  {
+                    "name": "facebook",
+                    "href": "#"
+                  },
+                  {
+                    "name": "x",
+                    "href": "#"
+                  },
+                  {
+                    "name": "linkedin",
+                    "href": "#"
+                  },
+                  {
+                    "name": "instagram",
+                    "href": "#"
+                  }
+                ]
+              },
+              {
+                "id": "sneha-kapoor",
+                "slug": "sneha-kapoor",
+                "href": "/doctors/sneha-kapoor",
+                "name": "Dr. Sneha Kapoor",
+                "initials": "SK",
+                "image": "/people/person-2.webp",
+                "specialty": "Neurology",
+                "experience": "12+",
+                "buttonLabel": "View Details",
+                "experiencePrefix": "EXP",
+                "social": [
+                  {
+                    "name": "facebook",
+                    "href": "#"
+                  },
+                  {
+                    "name": "x",
+                    "href": "#"
+                  },
+                  {
+                    "name": "linkedin",
+                    "href": "#"
+                  },
+                  {
+                    "name": "instagram",
+                    "href": "#"
+                  }
+                ]
+              },
+              {
+                "id": "rohan-verma",
+                "slug": "rohan-verma",
+                "href": "/doctors/rohan-verma",
+                "name": "Dr. Rohan Verma",
+                "initials": "RV",
+                "image": "/people/person-3.webp",
+                "specialty": "Orthopedics",
+                "experience": "12+",
+                "buttonLabel": "View Details",
+                "experiencePrefix": "EXP",
+                "social": [
+                  {
+                    "name": "facebook",
+                    "href": "#"
+                  },
+                  {
+                    "name": "x",
+                    "href": "#"
+                  },
+                  {
+                    "name": "linkedin",
+                    "href": "#"
+                  },
+                  {
+                    "name": "instagram",
+                    "href": "#"
+                  }
+                ]
+              },
+              {
+                "id": "priya-nair",
+                "slug": "priya-nair",
+                "href": "/doctors/priya-nair",
+                "name": "Dr. Priya Nair",
+                "initials": "PN",
+                "image": "/people/person-4.webp",
+                "specialty": "Pediatrics",
+                "experience": "12+",
+                "buttonLabel": "View Details",
+                "experiencePrefix": "EXP",
+                "social": [
+                  {
+                    "name": "facebook",
+                    "href": "#"
+                  },
+                  {
+                    "name": "x",
+                    "href": "#"
+                  },
+                  {
+                    "name": "linkedin",
+                    "href": "#"
+                  },
+                  {
+                    "name": "instagram",
+                    "href": "#"
+                  }
+                ]
+              },
+              {
+                "id": "kabir-sharma",
+                "slug": "kabir-sharma",
+                "href": "/doctors/kabir-sharma",
+                "name": "Dr. Kabir Sharma",
+                "initials": "KS",
+                "image": "/people/person-5.webp",
+                "specialty": "Dermatology",
+                "experience": "10+",
+                "buttonLabel": "View Details",
+                "experiencePrefix": "EXP",
+                "social": [
+                  {
+                    "name": "facebook",
+                    "href": "#"
+                  },
+                  {
+                    "name": "x",
+                    "href": "#"
+                  },
+                  {
+                    "name": "linkedin",
+                    "href": "#"
+                  },
+                  {
+                    "name": "instagram",
+                    "href": "#"
+                  }
+                ]
+              },
+              {
+                "id": "ananya-iyer",
+                "slug": "ananya-iyer",
+                "href": "/doctors/ananya-iyer",
+                "name": "Dr. Ananya Iyer",
+                "initials": "AI",
+                "image": "/people/person-6.webp",
+                "specialty": "Gynecology",
+                "experience": "14+",
+                "buttonLabel": "View Details",
+                "experiencePrefix": "EXP",
+                "social": [
+                  {
+                    "name": "facebook",
+                    "href": "#"
+                  },
+                  {
+                    "name": "x",
+                    "href": "#"
+                  },
+                  {
+                    "name": "linkedin",
+                    "href": "#"
+                  },
+                  {
+                    "name": "instagram",
+                    "href": "#"
+                  }
+                ]
+              },
+              {
+                "id": "devansh-patel",
+                "slug": "devansh-patel",
+                "href": "/doctors/devansh-patel",
+                "name": "Dr. Devansh Patel",
+                "initials": "DP",
+                "image": "/people/person-1.webp",
+                "specialty": "Oncology",
+                "experience": "15+",
+                "buttonLabel": "View Details",
+                "experiencePrefix": "EXP",
+                "social": [
+                  {
+                    "name": "facebook",
+                    "href": "#"
+                  },
+                  {
+                    "name": "x",
+                    "href": "#"
+                  },
+                  {
+                    "name": "linkedin",
+                    "href": "#"
+                  },
+                  {
+                    "name": "instagram",
+                    "href": "#"
+                  }
+                ]
+              },
+              {
+                "id": "meera-desai",
+                "slug": "meera-desai",
+                "href": "/doctors/meera-desai",
+                "name": "Dr. Meera Desai",
+                "initials": "MD",
+                "image": "/people/person-4.webp",
+                "specialty": "Endocrinology",
+                "experience": "11+",
+                "buttonLabel": "View Details",
+                "experiencePrefix": "EXP",
+                "social": [
+                  {
+                    "name": "facebook",
+                    "href": "#"
+                  },
+                  {
+                    "name": "x",
+                    "href": "#"
+                  },
+                  {
+                    "name": "linkedin",
+                    "href": "#"
+                  },
+                  {
+                    "name": "instagram",
+                    "href": "#"
+                  }
+                ]
+              }
+            ],
+            "button": {
+              "label": "View All Doctors",
+              "href": "/doctors"
+            },
+            "breadcrumb": {
+              "title": "Our Expert Doctors",
+              "highlightedWord": "Doctors",
+              "description": "Meet our experienced specialists dedicated to your health and well-being.",
+              "current": "Doctors",
+              "image": "/img5.webp",
+              "imageAlt": "CareNova doctors"
+            }
+          }
+        }
+      },
+      "Testimonial": {
+        "variants": {
+          "HealthcareTestimonial1": {
+            "badge": "Testimonials",
+            "title": "What our patients say",
+            "testimonialItems": [
+              {
+                "id": 1,
+                "name": "Priya S.",
+                "initial": "P",
+                "role": "Verified patient",
+                "image": "/people/person-5.webp",
+                "quote": "The doctors explained everything clearly and the staff were incredibly kind during my father's surgery.",
+                "rating": 5
+              },
+              {
+                "id": 2,
+                "name": "Rahul K.",
+                "initial": "R",
+                "role": "Verified patient",
+                "image": "/people/person-6.webp",
+                "quote": "Booking was simple, no long waits, and my reports arrived online the same evening.",
+                "rating": 5
+              },
+              {
+                "id": 3,
+                "name": "Neha & Arjun",
+                "initial": "N",
+                "role": "Verified patient",
+                "image": "/people/person-4.webp",
+                "quote": "Our son was nervous, but the pediatric team made him feel completely at ease.",
+                "rating": 5
+              },
+              {
+                "id": 4,
+                "name": "Ananya M.",
+                "initial": "A",
+                "role": "Verified patient",
+                "image": "/people/person-1.webp",
+                "quote": "Clean facilities, attentive nurses, and a thorough follow-up plan after my recovery.",
+                "rating": 5
+              },
+              {
+                "id": 5,
+                "name": "Vikram D.",
+                "initial": "V",
+                "role": "Verified patient",
+                "image": "/people/person-2.webp",
+                "quote": "From diagnostics to physiotherapy, every department coordinated seamlessly for my knee treatment.",
+                "rating": 5
+              },
+              {
+                "id": 6,
+                "name": "Meera R.",
+                "initial": "M",
+                "role": "Verified patient",
+                "image": "/people/person-3.webp",
+                "quote": "Transparent billing and compassionate maternity care made our whole family feel supported.",
+                "rating": 5
+              },
+              {
+                "id": 7,
+                "name": "Siddharth T.",
+                "initial": "S",
+                "role": "Verified patient",
+                "image": "/people/person-3.webp",
+                "quote": "The cardiology team caught an issue early during my routine checkup and guided me every step.",
+                "rating": 5
+              },
+              {
+                "id": 8,
+                "name": "Kavita N.",
+                "initial": "K",
+                "role": "Verified patient",
+                "image": "/people/person-1.webp",
+                "quote": "Quick emergency response and genuinely caring doctors who checked in even after discharge.",
+                "rating": 5
+              }
+            ],
+            "description": "Real stories from patients and families who trusted CareNova with their care.",
+            "breadcrumb": {
+              "title": "Patient Testimonials",
+              "highlightedWord": "Testimonials",
+              "description": "Real stories from patients and families who trusted CareNova with their care.",
+              "current": "Testimonials",
+              "image": "/img6.webp",
+              "imageAlt": "Happy patient at CareNova"
+            }
+          }
+        }
+      },
+      "CtaBanner": {
+        "variants": {
+          "HealthcareCtaBanner1": {
+            "title": "Your Trusted Healthcare Partner",
+            "description": "At CareNova, we are committed to delivering world-class healthcare with compassion, innovation, and integrity. Our mission is to make quality healthcare accessible for everyone.",
+            "image": {
+              "src": "/img2.webp",
+              "alt": "Modern multi-story hospital building exterior"
+            },
+            "badge": {
+              "value": "10+ Years",
+              "label": "of Excellence"
+            },
+            "button": {
+              "label": "About Our Hospital",
+              "href": "/about",
+              "icon": "arrow-right"
+            }
+          }
+        }
+      },
+      "TopBar": {
+        "variants": {
+          "HealthcareTopBar1": {
+            "phone": {
+              "iconName": "phone",
+              "label": "Emergency 24/7: +91 98765 43210",
+              "href": "tel:+919876543210"
+            },
+            "email": {
+              "iconName": "mail",
+              "label": "care@carenova.com",
+              "href": "mailto:care@carenova.com"
+            },
+            "timing": {
+              "iconName": "clock",
+              "label": "Mon–Sat 8:00 AM – 8:00 PM"
+            }
+          }
+        }
+      },
+      "WhyChooseUs": {
+        "variants": {
+          "HealthcareWhyChooseUs1": {
+            "badge": "Why Choose Us",
+            "titlePrefix": "What Makes Us",
+            "highlightedTitle": "Different",
+            "titleSuffix": "?",
+            "centerHub": {
+              "icon": "heartbeat",
+              "title": "Your Health",
+              "subtitle": "Our Priority"
+            },
+            "items": [
+              {
+                "id": "expert-medical-team",
+                "side": "left",
+                "icon": "users",
+                "title": "Expert Medical Team",
+                "description": "Highly qualified & experienced specialist doctors."
+              },
+              {
+                "id": "personalized-care",
+                "side": "left",
+                "icon": "heart",
+                "title": "Personalized Care",
+                "description": "Treatment plans tailored for you."
+              },
+              {
+                "id": "compassionate-approach",
+                "side": "left",
+                "icon": "hand-heart",
+                "title": "Compassionate Approach",
+                "description": "Care with empathy & respect."
+              },
+              {
+                "id": "advanced-technology",
+                "side": "right",
+                "icon": "monitor",
+                "title": "Advanced Technology",
+                "description": "Cutting-edge medical innovation."
+              },
+              {
+                "id": "emergency-support",
+                "side": "right",
+                "icon": "clock-shield",
+                "title": "24/7 Emergency Support",
+                "description": "Always here, when you need us."
+              },
+              {
+                "id": "better-health-outcomes",
+                "side": "right",
+                "icon": "chart",
+                "title": "Better Health Outcomes",
+                "description": "Proven results, healthier lives."
+              }
+            ],
+            "button": {
+              "label": "Know More",
+              "href": "/choose"
+            },
+            "breadcrumb": {
+              "title": "Why Choose CareNova",
+              "highlightedWord": "CareNova",
+              "description": "Discover what makes our care different ? expert doctors, advanced technology, and a compassionate approach.",
+              "current": "Why Choose Us",
+              "image": "/img3.webp",
+              "imageAlt": "Doctor consulting a patient"
+            },
+            "description": "Trusted care, modern facilities, and a team that puts your well-being first at every step."
+          }
+        }
+      },
+      "MissionVision": {
+        "variants": {
+          "HealthcareMissionVision1": {
+            "badge": "Mission & Vision",
+            "title": "Guided by Purpose, Driven by Care",
+            "description": "Our commitment to accessible clinical excellence and compassionate healing shapes every decision we make. Discover the principles that guide our medical teams and inspire healthier communities.",
+            "cards": [
+              {
+                "id": "our-mission",
+                "badge": "Our Mission",
+                "title": "Better Healthcare for a Healthier Tomorrow",
+                "description": "Our mission is to provide accessible, affordable, and high-quality healthcare services, empowering individuals and communities to live healthier lives.",
+                "linkLabel": "Learn More",
+                "href": "/about",
+                "image": "https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=800&q=80",
+                "imageAlt": "Target with arrow representing focused medical mission",
+                "icon": "rocket"
+              },
+              {
+                "id": "our-vision",
+                "badge": "Our Vision",
+                "title": "A Healthier, Happier and Stronger Society",
+                "description": "Our vision is to be a global leader in healthcare, recognized for innovation, compassion, and excellence in patient care.",
+                "linkLabel": "Learn More",
+                "href": "/departments",
+                "image": "https://images.unsplash.com/photo-1518531933037-91b2f5f229cc?auto=format&fit=crop&w=800&q=80",
+                "imageAlt": "Hands cradling a growing green sprout representing vision and growth",
+                "icon": "eye"
+              }
+            ],
+            "valuesSection": {
+              "badge": "What Drives Us",
+              "title": "Our Values",
+              "subtitle": "Our core values shape our commitment to you.",
+              "items": [
+                {
+                  "id": "compassion",
+                  "title": "Compassion",
+                  "description": "We care deeply.",
+                  "icon": "heart"
+                },
+                {
+                  "id": "integrity",
+                  "title": "Integrity",
+                  "description": "We do what's right.",
+                  "icon": "shield"
+                },
+                {
+                  "id": "innovation",
+                  "title": "Innovation",
+                  "description": "We embrace progress.",
+                  "icon": "bulb"
+                },
+                {
+                  "id": "teamwork",
+                  "title": "Teamwork",
+                  "description": "We grow together.",
+                  "icon": "users"
+                },
+                {
+                  "id": "excellence",
+                  "title": "Excellence",
+                  "description": "We strive for the best.",
+                  "icon": "award"
+                }
+              ]
+            },
+            "breadcrumb": {
+              "title": "Mission & Vision",
+              "highlightedWord": "Vision",
+              "description": "Guided by purpose and driven by care ? learn what inspires our team every day.",
+              "current": "Mission & Vision",
+              "image": "/img3.webp",
+              "imageAlt": "CareNova hospital"
+            }
+          }
+        }
+      },
+      "Blog": {
+        "variants": {
+          "HealthcareBlog1": {
+            "badge": "Our Blog",
+            "title": "Latest health insights",
+            "description": "Expert advice, wellness tips, and the latest updates from our medical team.",
+            "blogs": [
+              {
+                "id": "blog-1",
+                "slug": "heart-health-tips",
+                "image": "/img4.webp",
+                "imageAlt": "Doctor checking heart health",
+                "category": "Cardiology",
+                "date": "May 10, 2026",
+                "title": "5 Simple Habits for a Healthier Heart",
+                "desc": "Small daily changes can make a big difference to your heart health. Learn practical tips recommended by our cardiologists.",
+                "href": "/blog/heart-health-tips",
+                "buttonLabel": "Read More"
+              },
+              {
+                "id": "blog-2",
+                "slug": "child-nutrition-guide",
+                "image": "/img5.webp",
+                "imageAlt": "Child eating healthy food",
+                "category": "Pediatrics",
+                "date": "May 6, 2026",
+                "title": "A Parent's Guide to Child Nutrition",
+                "desc": "Discover how balanced meals and the right nutrients support your child's growth, immunity, and overall development.",
+                "href": "/blog/child-nutrition-guide",
+                "buttonLabel": "Read More"
+              },
+              {
+                "id": "blog-3",
+                "slug": "managing-stress-anxiety",
+                "image": "/img6.webp",
+                "imageAlt": "Person relaxing for mental wellness",
+                "category": "Wellness",
+                "date": "Apr 28, 2026",
+                "title": "Managing Stress and Anxiety in Daily Life",
+                "desc": "Simple, effective strategies to calm your mind, improve sleep, and build resilience in a busy world.",
+                "href": "/blog/managing-stress-anxiety",
+                "buttonLabel": "Read More"
+              },
+              {
+                "id": "blog-4",
+                "slug": "understanding-diabetes",
+                "image": "/img8.webp",
+                "imageAlt": "Doctor discussing diabetes care",
+                "category": "General Medicine",
+                "date": "Apr 20, 2026",
+                "title": "Understanding Diabetes: Signs and Prevention",
+                "desc": "Learn the early warning signs of diabetes and the lifestyle steps that can help you prevent or manage it effectively.",
+                "href": "/blog/understanding-diabetes",
+                "buttonLabel": "Read More"
+              },
+              {
+                "id": "blog-5",
+                "slug": "eye-care-screen-time",
+                "image": "/img9.webp",
+                "imageAlt": "Eye checkup at clinic",
+                "category": "Ophthalmology",
+                "date": "Apr 14, 2026",
+                "title": "Protecting Your Eyes in the Digital Age",
+                "desc": "Long screen hours can strain your eyes. Here are easy habits and checkup tips to keep your vision clear and healthy.",
+                "href": "/blog/eye-care-screen-time",
+                "buttonLabel": "Read More"
+              },
+              {
+                "id": "blog-6",
+                "slug": "benefits-regular-checkups",
+                "image": "/img10.webp",
+                "imageAlt": "Patient having regular health checkup",
+                "category": "Preventive Care",
+                "date": "Apr 8, 2026",
+                "title": "Why Regular Health Checkups Matter",
+                "desc": "Routine checkups catch problems early and keep you on track. See what screenings are right for your age and lifestyle.",
+                "href": "/blog/benefits-regular-checkups",
+                "buttonLabel": "Read More"
+              },
+              {
+                "id": "blog-7",
+                "slug": "healthy-sleep-habits",
+                "image": "/img11.webp",
+                "imageAlt": "Peaceful bedroom for healthy sleep",
+                "category": "Wellness",
+                "date": "Mar 30, 2026",
+                "title": "Healthy Sleep Habits for Better Living",
+                "desc": "Quality sleep restores your body and mind. Explore expert-backed routines to improve your sleep every night.",
+                "href": "/blog/healthy-sleep-habits",
+                "buttonLabel": "Read More"
+              },
+              {
+                "id": "blog-8",
+                "slug": "stroke-warning-signs",
+                "image": "/img12.webp",
+                "imageAlt": "Neurologist consulting a patient",
+                "category": "Neurology",
+                "date": "Mar 22, 2026",
+                "title": "Recognizing the Early Warning Signs of Stroke",
+                "desc": "Acting fast can save a life. Know the key symptoms of stroke and when to seek immediate medical help.",
+                "href": "/blog/stroke-warning-signs",
+                "buttonLabel": "Read More"
+              }
+            ],
+            "moreButton": {
+              "label": "More Blogs",
+              "href": "/blog"
+            },
+            "breadcrumb": {
+              "title": "Health Insights & News",
+              "highlightedWord": "Insights",
+              "description": "Expert advice, wellness tips, and the latest updates from our medical team.",
+              "current": "Blog",
+              "image": "/img6.webp",
+              "imageAlt": "Healthcare blog and wellness"
+            }
+          }
+        }
+      },
+      "Gallery": {
+        "variants": {
+          "HealthcareGallery1": {
+            "breadcrumb": {
+              "title": "Our Medical Gallery",
+              "highlightedWord": "Gallery",
+              "description": "Explore our modern facilities, specialist departments, advanced diagnostic equipment, and community health initiatives.",
+              "homeLabel": "Home",
+              "homeHref": "/",
+              "current": "Gallery",
+              "image": "/img10.webp",
+              "imageAlt": "Modern hospital corridor and clinical care environment"
+            },
+            "badge": "Visual Tour",
+            "title": "Inside Our Care Environment",
+            "description": "Take a closer look at our clinical spaces, diagnostic technology, and patient-first care across every department.",
+            "categories": [
+              "All",
+              "Hospital",
+              "Departments",
+              "Equipment",
+              "Events"
+            ],
+            "items": [
+              {
+                "id": "gal-1",
+                "category": "Hospital",
+                "column": "left",
+                "aspect": "tall",
+                "title": "Cardiac Care & Wellness Wing",
+                "caption": "Dedicated cardiovascular consultation and recovery spaces.",
+                "image": "/img2.webp",
+                "imageAlt": "Clinicians reviewing patient care chart in hospital"
+              },
+              {
+                "id": "gal-2",
+                "category": "Equipment",
+                "column": "middle",
+                "aspect": "tall",
+                "title": "Precision Diagnostics & Telemetry",
+                "caption": "Real-time clinical monitoring and high-accuracy lab systems.",
+                "image": "/img3.webp",
+                "imageAlt": "Medical specialist working with diagnostic equipment"
+              },
+              {
+                "id": "gal-3",
+                "category": "Departments",
+                "column": "right",
+                "aspect": "compact",
+                "title": "Patient Safety & Infection Control",
+                "caption": "Strict sterile protocols across every clinical unit.",
+                "image": "/img4.webp",
+                "imageAlt": "Healthcare specialist preparing clinical care materials"
+              },
+              {
+                "id": "gal-4",
+                "category": "Departments",
+                "column": "left",
+                "aspect": "square",
+                "title": "Outpatient Specialist Suites",
+                "caption": "Private, calm rooms for focused physician consultations.",
+                "image": "/img5.webp",
+                "imageAlt": "Doctor consulting with a patient in a bright clinic room"
+              },
+              {
+                "id": "gal-5",
+                "category": "Departments",
+                "column": "middle",
+                "aspect": "compact",
+                "title": "Ophthalmology & Vision Care",
+                "caption": "Comprehensive eye exams and precision diagnostic imaging.",
+                "image": "/img6.webp",
+                "imageAlt": "High-precision clinical target and medical focus"
+              },
+              {
+                "id": "gal-6",
+                "category": "Equipment",
+                "column": "right",
+                "aspect": "square",
+                "title": "Emergency & Rapid Response Bay",
+                "caption": "Immediate readiness for urgent and acute medical needs.",
+                "image": "/img7.webp",
+                "imageAlt": "Hospital emergency and surgical lighting setup"
+              },
+              {
+                "id": "gal-7",
+                "category": "Events",
+                "column": "left",
+                "aspect": "square",
+                "title": "Community Health Checkup Drive",
+                "caption": "Preventive screenings and wellness outreach programs.",
+                "image": "/img8.webp",
+                "imageAlt": "Friendly doctor ready for community health checkup"
+              },
+              {
+                "id": "gal-8",
+                "category": "Hospital",
+                "column": "middle",
+                "aspect": "compact",
+                "title": "Modern Inpatient Recovery Rooms",
+                "caption": "Thoughtfully designed rooms supporting restful healing.",
+                "image": "/img9.webp",
+                "imageAlt": "Clean modern hospital interior corridor"
+              },
+              {
+                "id": "gal-9",
+                "category": "Events",
+                "column": "right",
+                "aspect": "square",
+                "title": "Preventive Heart & Wellness Seminar",
+                "caption": "Educational sessions led by our specialist medical team.",
+                "image": "/img11.webp",
+                "imageAlt": "Medical team discussing patient wellness guidelines"
+              }
+            ]
+          }
+        }
+      },
+      "Contact": {
+        "variants": {
+          "HealthcareContact1": {
+            "breadcrumb": {
+              "title": "Contact Our Care Team",
+              "highlightedWord": "Care Team",
+              "description": "Reach out for appointments, specialist referrals, health inquiries, or 24x7 emergency assistance.",
+              "homeLabel": "Home",
+              "homeHref": "/",
+              "current": "Contact Us",
+              "image": "/img3.webp",
+              "imageAlt": "Healthcare specialist assisting patient with care inquiry"
+            },
+            "badge": "Get In Touch",
+            "title": "We Are Here To Support Your Health",
+            "description": "Have a question about treatments, clinic visits, or medical records? Send us a message or visit our center.",
+            "infoCards": [
+              {
+                "id": "info-visit",
+                "icon": "location",
+                "title": "Visit us",
+                "lines": ["12 Health Avenue, Sector 7", "Noida, UP 201301"]
+              },
+              {
+                "id": "info-call",
+                "icon": "phone",
+                "title": "Call us",
+                "lines": ["+91 98765 43210", "Emergency: 108 / 24x7"]
+              },
+              {
+                "id": "info-email",
+                "icon": "email",
+                "title": "Email us",
+                "lines": ["care@carenova.com", "appointments@carenova.com"]
+              }
+            ],
+            "form": {
+              "heading": "Send us a message",
+              "nameLabel": "Name",
+              "namePlaceholder": "Your name",
+              "phoneLabel": "Phone",
+              "phonePlaceholder": "+91 00000 00000",
+              "emailLabel": "Email",
+              "emailPlaceholder": "you@example.com",
+              "messageLabel": "Message",
+              "messagePlaceholder": "How can we help?",
+              "submitLabel": "Send Message",
+              "successMessage": "Thank you! Your message has been sent to our care team."
+            },
+            "map": {
+              "title": "CareNova Hospital Location Map",
+              "embedUrl": "https://www.google.com/maps?q=Sector+7+Noida+Uttar+Pradesh&output=embed"
+            }
+          }
+        }
+      },
+      "Faq": {
+        "variants": {
+          "HealthcareFaq1": {
+            "breadcrumb": {
+              "title": "Frequently Asked Questions",
+              "highlightedWord": "Questions",
+              "description": "Find quick answers about appointments, insurance coverage, lab reports, visiting hours, and emergency care.",
+              "homeLabel": "Home",
+              "homeHref": "/",
+              "current": "FAQ",
+              "image": "/img3.webp",
+              "imageAlt": "Healthcare specialist assisting patient with care questions"
+            },
+            "badge": "Patient Help Center",
+            "title": "Answers to Common Care Questions",
+            "description": "Everything you need to know before your visit, consultation, or diagnostic checkup.",
+            "categories": [
+              "All",
+              "Appointments",
+              "Billing & Insurance",
+              "Reports",
+              "Visiting",
+              "Emergency"
+            ],
+            "supportCard": {
+              "image": "/img12.webp",
+              "imageAlt": "CareNova medical support specialists",
+              "heading": "Still have questions?",
+              "description": "Our care team is happy to help with anything we have not covered here.",
+              "buttonLabel": "Contact Us",
+              "buttonHref": "/contact"
+            },
+            "items": [
+              {
+                "id": "faq-1",
+                "category": "Appointments",
+                "question": "How do I book an appointment?",
+                "answer": "You can book online through our website, call our helpline, or walk in at the reception. Online bookings get priority slots and instant confirmation."
+              },
+              {
+                "id": "faq-2",
+                "category": "Billing & Insurance",
+                "question": "Which insurance providers do you accept?",
+                "answer": "We partner with major national and private health insurance providers and TPAs for cashless admissions and eligible outpatient treatments. Please carry your policy card and valid photo ID at registration."
+              },
+              {
+                "id": "faq-3",
+                "category": "Appointments",
+                "question": "What should I bring for my first visit?",
+                "answer": "Please bring a government-issued photo ID, any previous prescriptions or diagnostic reports, current medication lists, and your insurance card if applicable."
+              },
+              {
+                "id": "faq-4",
+                "category": "Appointments",
+                "question": "Do you offer teleconsultation?",
+                "answer": "Yes, video and phone teleconsultations are available for follow-ups, general consultations, and report reviews when an in-person physical exam is not immediately required."
+              },
+              {
+                "id": "faq-5",
+                "category": "Reports",
+                "question": "How can I get my lab reports?",
+                "answer": "Lab and diagnostic reports are shared directly via your registered email/SMS link and can also be collected in print from the diagnostic desk or patient portal once finalized."
+              },
+              {
+                "id": "faq-6",
+                "category": "Visiting",
+                "question": "What are the visiting hours?",
+                "answer": "General inpatient visiting hours are daily during morning and evening windows to ensure rest and clinical care. ICU and specialized units follow dedicated visitor pass guidelines."
+              },
+              {
+                "id": "faq-7",
+                "category": "Emergency",
+                "question": "Is emergency care available at night?",
+                "answer": "Yes, our emergency and trauma care unit operates 24/7, including nights, weekends, and holidays, backed by on-call specialists and ambulance support."
+              },
+              {
+                "id": "faq-8",
+                "category": "Appointments",
+                "question": "Can I reschedule or cancel an appointment?",
+                "answer": "Yes, you can reschedule or cancel your appointment up to a few hours prior to your scheduled slot by calling our care desk or using your booking confirmation link."
+              }
+            ]
+          }
+        }
+      },
+      "Enquiry": {
+        "variants": {
+          "HealthcareEnquiry1": {
+            "breadcrumb": {
+              "title": "Send An Enquiry",
+              "highlightedWord": "Enquiry",
+              "description": "Share your preferred department, visit slot, or care question and our patient coordination team will reach out promptly.",
+              "homeLabel": "Home",
+              "homeHref": "/",
+              "current": "Enquiry",
+              "image": "/img3.webp",
+              "imageAlt": "Clinical care specialist preparing patient consultation"
+            },
+            "badge": "Patient Enquiry",
+            "title": "Book A Consultation Or Care Callback",
+            "description": "Fill in your preferences below so our care coordinators can match you with the right specialist and time slot.",
+            "form": {
+              "heading": "Send us your enquiry",
+              "subheading": "Fill in the form and our team will get back to you shortly.",
+              "fullNameLabel": "Full name *",
+              "fullNamePlaceholder": "Enter your name",
+              "phoneLabel": "Phone number *",
+              "phonePlaceholder": "+91 00000 00000",
+              "emailLabel": "Email address",
+              "emailPlaceholder": "you@example.com",
+              "departmentLabel": "Department",
+              "departmentPlaceholder": "Select department",
+              "departments": [
+                "Cardiology",
+                "Orthopedics",
+                "Neurology",
+                "Pediatrics",
+                "Diagnostics & Lab",
+                "General Medicine"
+              ],
+              "preferredDateLabel": "Preferred date",
+              "preferredDatePlaceholder": "DD / MM / YYYY",
+              "preferredTimeLabel": "Preferred time",
+              "preferredTimePlaceholder": "Select time slot",
+              "timeSlots": [
+                "09:00 AM - 11:00 AM",
+                "11:00 AM - 01:00 PM",
+                "02:00 PM - 04:00 PM",
+                "04:00 PM - 06:00 PM",
+                "06:00 PM - 08:00 PM"
+              ],
+              "messageLabel": "Your message",
+              "messagePlaceholder": "Tell us briefly how we can help...",
+              "consentText": "I agree to be contacted about my enquiry.",
+              "submitLabel": "Submit Enquiry",
+              "successMessage": "Your enquiry has been received. Our care coordination team will reach out shortly."
+            },
+            "nextSteps": {
+              "heading": "What happens next?",
+              "steps": [
+                {
+                  "step": "1",
+                  "title": "We receive your enquiry",
+                  "description": "Our care team reviews it within 2 hours."
+                },
+                {
+                  "step": "2",
+                  "title": "We call you back",
+                  "description": "A coordinator confirms details and availability."
+                },
+                {
+                  "step": "3",
+                  "title": "Visit or consult online",
+                  "description": "Choose a slot that suits you best."
+                }
+              ]
+            },
+            "quickContact": {
+              "heading": "Prefer to talk now?",
+              "phone": "+91 98765 43210",
+              "email": "care@carenova.com",
+              "hours": "Mon-Sat, 8 AM - 8 PM"
+            }
+          }
+        }
+      },
+      "Careers": {
+        "variants": {
+          "HealthcareCareers1": {
+            "breadcrumb": {
+              "title": "Careers At CareNova",
+              "highlightedWord": "CareNova",
+              "description": "Join a compassionate, patient-first medical team dedicated to clinical excellence, innovation, and lifelong learning.",
+              "homeLabel": "Home",
+              "homeHref": "/",
+              "current": "Careers",
+              "image": "/img3.webp",
+              "imageAlt": "CareNova medical specialists collaborating in hospital"
+            },
+            "benefits": {
+              "badge": "WHY CARENOVA",
+              "title": "Build a meaningful career with us",
+              "description": "We invest in the people who care for our patients every day through supportive policies and continuous growth.",
+              "items": [
+                {
+                  "id": "benefit-1",
+                  "icon": "heart",
+                  "title": "Health cover",
+                  "description": "Medical insurance for you and your family."
+                },
+                {
+                  "id": "benefit-2",
+                  "icon": "growth",
+                  "title": "Career growth",
+                  "description": "Training, certifications and leadership paths."
+                },
+                {
+                  "id": "benefit-3",
+                  "icon": "balance",
+                  "title": "Work-life balance",
+                  "description": "Fair shifts, paid leave and support."
+                },
+                {
+                  "id": "benefit-4",
+                  "icon": "culture",
+                  "title": "Caring culture",
+                  "description": "A respectful, team-first environment."
+                }
+              ]
+            },
+            "openings": {
+              "badge": "OPEN POSITIONS",
+              "title": "Current openings",
+              "description": "Explore open clinical, diagnostic, and administrative roles across our healthcare center.",
+              "applyLabel": "Apply Now",
+              "basePath": "/careers",
+              "jobs": [
+                {
+                  "id": "job-1",
+                  "slug": "staff-nurse-icu",
+                  "title": "Staff Nurse - ICU",
+                  "department": "Nursing",
+                  "location": "Noida",
+                  "type": "Full-time"
+                },
+                {
+                  "id": "job-2",
+                  "slug": "consultant-cardiologist",
+                  "title": "Consultant Cardiologist",
+                  "department": "Cardiology",
+                  "location": "Noida",
+                  "type": "Full-time"
+                },
+                {
+                  "id": "job-3",
+                  "slug": "lab-technician",
+                  "title": "Lab Technician",
+                  "department": "Diagnostics",
+                  "location": "Noida",
+                  "type": "Full-time"
+                },
+                {
+                  "id": "job-4",
+                  "slug": "front-office-executive",
+                  "title": "Front Office Executive",
+                  "department": "Administration",
+                  "location": "Noida",
+                  "type": "Full-time"
+                },
+                {
+                  "id": "job-5",
+                  "slug": "resident-medical-officer",
+                  "title": "Resident Medical Officer",
+                  "department": "General Medicine",
+                  "location": "Noida",
+                  "type": "Contract"
+                },
+                {
+                  "id": "job-6",
+                  "slug": "physiotherapist",
+                  "title": "Physiotherapist",
+                  "department": "Rehabilitation",
+                  "location": "Noida",
+                  "type": "Part-time"
+                }
+              ]
+            },
+            "process": {
+              "badge": "HIRING PROCESS",
+              "title": "How it works",
+              "description": "A transparent, straightforward recruitment journey from application to your first day with us.",
+              "steps": [
+                {
+                  "step": "1",
+                  "title": "Apply online",
+                  "description": "Submit your CV and details."
+                },
+                {
+                  "step": "2",
+                  "title": "Screening",
+                  "description": "HR reviews your profile."
+                },
+                {
+                  "step": "3",
+                  "title": "Interview",
+                  "description": "Meet the department team."
+                },
+                {
+                  "step": "4",
+                  "title": "Welcome aboard",
+                  "description": "Offer, joining and induction."
+                }
+              ]
+            }
+          }
+        }
+      },
+      "Appointment": {
+        "variants": {
+          "HealthcareAppointment1": {
+            "breadcrumb": {
+              "title": "Book An Appointment",
+              "highlightedWord": "Appointment",
+              "description": "Schedule a visit with our specialist doctors in just a few clicks with instant slot selection.",
+              "homeLabel": "Home",
+              "homeHref": "/",
+              "current": "Appointment",
+              "image": "/img3.webp",
+              "imageAlt": "Doctor consulting with patient in modern clinical suite"
+            },
+            "badge": "PATIENT APPOINTMENTS",
+            "title": "Book a Care Visit Without the Wait",
+            "description": "Choose your specialty, preferred specialist, date, and convenient time slot so our care team can prepare for your visit ahead of time.",
+            "highlights": [
+              {
+                "id": "appt-point-1",
+                "icon": "clock",
+                "title": "Priority Slot Confirmation",
+                "description": "Reserve your preferred consultation window in advance and minimize waiting room time."
+              },
+              {
+                "id": "appt-point-2",
+                "icon": "shield",
+                "title": "Verified Specialist Care",
+                "description": "Direct bookings across experienced consultants in cardiology, medicine, pediatrics, and diagnostics."
+              },
+              {
+                "id": "appt-point-3",
+                "icon": "file",
+                "title": "Easy Report & Prescription Prep",
+                "description": "Share symptoms or prior test notes beforehand so your doctor has full context ready."
+              },
+              {
+                "id": "appt-point-4",
+                "icon": "phone",
+                "title": "Flexible Rescheduling & Support",
+                "description": "Need to adjust your timing? Our patient desk assists with quick slot updates and guidance."
+              }
+            ],
+            "form": {
+              "heading": "Schedule Your Appointment",
+              "subheading": "Please fill in your details to secure your slot.",
+              "steps": [
+                "1. Patient Details",
+                "2. Choose Doctor & Specialty",
+                "3. Date & Time"
+              ],
+              "fullNameLabel": "Full Name *",
+              "fullNamePlaceholder": "Enter full name",
+              "phoneLabel": "Phone Number *",
+              "phonePlaceholder": "+91 00000 00000",
+              "emailLabel": "Email Address",
+              "emailPlaceholder": "you@example.com",
+              "specialtyLabel": "Select Specialty *",
+              "specialties": [
+                "Cardiology",
+                "General Medicine",
+                "Orthopedics",
+                "Pediatrics",
+                "Neurology",
+                "Diagnostics & Lab"
+              ],
+              "doctorLabel": "Select Doctor *",
+              "doctors": [
+                "Dr. Aranya Sen (Senior Cardiologist)",
+                "Dr. Rohan Mehta (Consultant Physician)",
+                "Dr. Kavita Nair (Senior Pediatrician)",
+                "Dr. Vikram Kapoor (Orthopedic Specialist)"
+              ],
+              "preferredDateLabel": "Preferred Date *",
+              "timeSlotLabel": "Preferred Time Slot *",
+              "timeSlots": [
+                "09:00 AM - 10:00 AM",
+                "10:30 AM - 11:30 AM",
+                "02:00 PM - 03:00 PM",
+                "04:30 PM - 05:30 PM"
+              ],
+              "reasonLabel": "Reason for Visit",
+              "reasonPlaceholder": "Describe symptoms or purpose of visit...",
+              "termsPrefix": "I agree to the",
+              "termsLinkLabel": "terms",
+              "termsLinkHref": "/terms",
+              "privacyLinkLabel": "privacy policy.",
+              "privacyLinkHref": "/privacy-policy",
+              "submitLabel": "Confirm Booking",
+              "successMessage": "Your appointment request has been confirmed. Our care desk will send your visit details shortly."
+            }
+          }
+        }
+      },
+      "Legal": {
+        "variants": {
+          "HealthcareLegal1": {
+            "terms": {
+              "breadcrumb": {
+                "title": "Terms & Conditions",
+                "highlightedWord": "Conditions",
+                "description": "Please read these terms carefully before using CareNova appointments, patient portals, or healthcare services.",
+                "homeLabel": "Home",
+                "homeHref": "/",
+                "current": "Terms & Conditions",
+                "image": "/img3.webp",
+                "imageAlt": "CareNova clinical guidance and patient care standards"
+              },
+              "badge": "LEGAL",
+              "title": "Terms & Conditions",
+              "description": "Key terms and guidelines for using our website, booking appointments, and accessing care services.",
+              "items": [
+                {
+                  "id": "terms-1",
+                  "title": "Medical Information Notice",
+                  "text": "Website content and health articles are for general information only and do not replace an in-person clinical examination, medical diagnosis, or emergency treatment."
+                },
+                {
+                  "id": "terms-2",
+                  "title": "Emergency Care Priority",
+                  "text": "For emergencies such as severe chest pain, breathing trouble, trauma, or sudden neurological symptoms, call emergency services or visit our 24/7 emergency unit immediately."
+                },
+                {
+                  "id": "terms-3",
+                  "title": "Appointments & Rescheduling",
+                  "text": "Please provide accurate contact details and arrive 10 to 15 minutes early for your slot. Inform our care desk in advance if you need to reschedule or cancel."
+                },
+                {
+                  "id": "terms-4",
+                  "title": "Billing & Insurance Coverage",
+                  "text": "Consultation and diagnostic fees are shared transparently, while cashless or reimbursement coverage depends on your insurer or TPA policy and valid ID at registration."
+                },
+                {
+                  "id": "terms-5",
+                  "title": "Platform & Content Use",
+                  "text": "All text, graphics, and brand elements belong to CareNova. Users agree not to misuse enquiry forms, scrape site data, or disrupt platform availability."
+                }
+              ]
+            },
+            "privacy": {
+              "breadcrumb": {
+                "title": "Privacy Policy",
+                "highlightedWord": "Privacy",
+                "description": "How CareNova collects, protects, uses, and safeguards your personal and health-related information.",
+                "homeLabel": "Home",
+                "homeHref": "/",
+                "current": "Privacy Policy",
+                "image": "/img3.webp",
+                "imageAlt": "Patient confidentiality and secure medical care at CareNova"
+              },
+              "badge": "PRIVACY",
+              "title": "Privacy Policy",
+              "description": "How we handle and protect your personal details, appointment preferences, and care enquiries.",
+              "items": [
+                {
+                  "id": "privacy-1",
+                  "title": "Information We Collect",
+                  "text": "We collect basic contact details such as your name, phone number, email address, preferred department or doctor, preferred slot, and visit notes submitted through forms."
+                },
+                {
+                  "id": "privacy-2",
+                  "title": "How We Use Your Details",
+                  "text": "Your information is used to confirm or reschedule appointments, respond to enquiries, coordinate clinical or billing support, and improve patient service."
+                },
+                {
+                  "id": "privacy-3",
+                  "title": "Data Protection & Confidentiality",
+                  "text": "We use administrative and technical safeguards to keep patient details secure and restrict access to authorized care and support staff."
+                },
+                {
+                  "id": "privacy-4",
+                  "title": "No Data Selling",
+                  "text": "CareNova does not sell or rent your personal or health-related information to third-party advertisers or data brokers."
+                },
+                {
+                  "id": "privacy-5",
+                  "title": "Updates & Support",
+                  "text": "You may contact our care team to update your contact details or ask questions about data handling. Policy updates take effect upon publication on this page."
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}
