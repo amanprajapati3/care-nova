@@ -685,19 +685,19 @@
                 "social": [
                   {
                     "name": "facebook",
-                    "href": "/contact-us?social=facebook&doctor=andrew-miller"
+                    "href": "https://www.facebook.com"
                   },
                   {
                     "name": "x",
-                    "href": "/contact-us?social=x&doctor=andrew-miller"
+                    "href": "https://www.x.com"
                   },
                   {
                     "name": "linkedin",
-                    "href": "/contact-us?social=linkedin&doctor=andrew-miller"
+                    "href": "https://www.linkedin.com"
                   },
                   {
                     "name": "instagram",
-                    "href": "/contact-us?social=instagram&doctor=andrew-miller"
+                    "href": "https://www.instagram.com"
                   }
                 ]
               },
@@ -715,19 +715,19 @@
                 "social": [
                   {
                     "name": "facebook",
-                    "href": "/contact-us?social=facebook&doctor=sarah-collins"
+                    "href": "https://www.facebook.com"
                   },
                   {
                     "name": "x",
-                    "href": "/contact-us?social=x&doctor=sarah-collins"
+                    "href": "https://www.x.com"
                   },
                   {
                     "name": "linkedin",
-                    "href": "/contact-us?social=linkedin&doctor=sarah-collins"
+                    "href": "https://www.linkedin.com"
                   },
                   {
                     "name": "instagram",
-                    "href": "/contact-us?social=instagram&doctor=sarah-collins"
+                    "href": "https://www.instagram.com"
                   }
                 ]
               },
@@ -745,19 +745,19 @@
                 "social": [
                   {
                     "name": "facebook",
-                    "href": "/contact-us?social=facebook&doctor=robert-walker"
+                    "href": "https://www.facebook.com"
                   },
                   {
                     "name": "x",
-                    "href": "/contact-us?social=x&doctor=robert-walker"
+                    "href": "https://www.x.com"
                   },
                   {
                     "name": "linkedin",
-                    "href": "/contact-us?social=linkedin&doctor=robert-walker"
+                    "href": "https://www.linkedin.com"
                   },
                   {
                     "name": "instagram",
-                    "href": "/contact-us?social=instagram&doctor=robert-walker"
+                    "href": "https://www.instagram.com"
                   }
                 ]
               },
@@ -775,19 +775,19 @@
                 "social": [
                   {
                     "name": "facebook",
-                    "href": "/contact-us?social=facebook&doctor=emily-parker"
+                    "href": "https://www.facebook.com"
                   },
                   {
                     "name": "x",
-                    "href": "/contact-us?social=x&doctor=emily-parker"
+                    "href": "https://www.x.com"
                   },
                   {
                     "name": "linkedin",
-                    "href": "/contact-us?social=linkedin&doctor=emily-parker"
+                    "href": "https://www.linkedin.com"
                   },
                   {
                     "name": "instagram",
-                    "href": "/contact-us?social=instagram&doctor=emily-parker"
+                    "href": "https://www.instagram.com"
                   }
                 ]
               },
@@ -803,21 +803,21 @@
                 "buttonLabel": "View Details",
                 "experiencePrefix": "EXP",
                 "social": [
-                  {
+                   {
                     "name": "facebook",
-                    "href": "/contact-us?social=facebook&doctor=kevin-brooks"
+                    "href": "https://www.facebook.com"
                   },
                   {
                     "name": "x",
-                    "href": "/contact-us?social=x&doctor=kevin-brooks"
+                    "href": "https://www.x.com"
                   },
                   {
                     "name": "linkedin",
-                    "href": "/contact-us?social=linkedin&doctor=kevin-brooks"
+                    "href": "https://www.linkedin.com"
                   },
                   {
                     "name": "instagram",
-                    "href": "/contact-us?social=instagram&doctor=kevin-brooks"
+                    "href": "https://www.instagram.com"
                   }
                 ]
               },
@@ -835,19 +835,19 @@
                 "social": [
                   {
                     "name": "facebook",
-                    "href": "/contact-us?social=facebook&doctor=anna-reed"
+                    "href": "https://www.facebook.com"
                   },
                   {
                     "name": "x",
-                    "href": "/contact-us?social=x&doctor=anna-reed"
+                    "href": "https://www.x.com"
                   },
                   {
                     "name": "linkedin",
-                    "href": "/contact-us?social=linkedin&doctor=anna-reed"
+                    "href": "https://www.linkedin.com"
                   },
                   {
                     "name": "instagram",
-                    "href": "/contact-us?social=instagram&doctor=anna-reed"
+                    "href": "https://www.instagram.com"
                   }
                 ]
               },
@@ -865,19 +865,19 @@
                 "social": [
                   {
                     "name": "facebook",
-                    "href": "/contact-us?social=facebook&doctor=daniel-peterson"
+                    "href": "https://www.facebook.com"
                   },
                   {
                     "name": "x",
-                    "href": "/contact-us?social=x&doctor=daniel-peterson"
+                    "href": "https://www.x.com"
                   },
                   {
                     "name": "linkedin",
-                    "href": "/contact-us?social=linkedin&doctor=daniel-peterson"
+                    "href": "https://www.linkedin.com"
                   },
                   {
                     "name": "instagram",
-                    "href": "/contact-us?social=instagram&doctor=daniel-peterson"
+                    "href": "https://www.instagram.com"
                   }
                 ]
               },
@@ -893,21 +893,21 @@
                 "buttonLabel": "View Details",
                 "experiencePrefix": "EXP",
                 "social": [
-                  {
+                   {
                     "name": "facebook",
-                    "href": "/contact-us?social=facebook&doctor=melissa-turner"
+                    "href": "https://www.facebook.com"
                   },
                   {
                     "name": "x",
-                    "href": "/contact-us?social=x&doctor=melissa-turner"
+                    "href": "https://www.x.com"
                   },
                   {
                     "name": "linkedin",
-                    "href": "/contact-us?social=linkedin&doctor=melissa-turner"
+                    "href": "https://www.linkedin.com"
                   },
                   {
                     "name": "instagram",
-                    "href": "/contact-us?social=instagram&doctor=melissa-turner"
+                    "href": "https://www.instagram.com"
                   }
                 ]
               }
@@ -1447,7 +1447,7 @@
             },
             "button": {
               "label": "About Our Hospital",
-              "href": "/about",
+              "href": "/about-us",
               "icon": "arrow-right"
             }
           }
