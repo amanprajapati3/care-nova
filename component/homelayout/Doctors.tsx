@@ -1,5 +1,7 @@
 "use client";
 
+import Image from "next/image";
+
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { FiArrowRight, FiChevronLeft, FiChevronRight } from "react-icons/fi";
@@ -144,10 +146,12 @@ export default function Doctors({
                   <span className="absolute inset-0 flex items-center justify-center text-[46px] font-bold text-white/80">
                     {doc.initials}
                   </span>
-                  <img
+                  <Image
                     src={doc.image}
                     alt={doc.name}
-                    className="absolute inset-0 h-full w-full object-cover object-center transition-transform duration-700 ease-out group-hover:scale-110 group-hover:rotate-1"
+                    fill
+                    sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw"
+                    className="object-cover object-center transition-transform duration-700 ease-out group-hover:scale-110 group-hover:rotate-1"
                     onError={(e) => (e.currentTarget.style.display = "none")}
                   />
                   <span className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#06182c]/60 via-transparent to-transparent opacity-80 transition-opacity duration-500 group-hover:opacity-45" />

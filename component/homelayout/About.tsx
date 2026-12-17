@@ -1,5 +1,7 @@
 "use client";
 
+import Image from "next/image";
+
 import Link from "next/link";
 import { FiActivity, FiArrowRight, FiCheck, FiHeart } from "react-icons/fi";
 import { site, type HealthcareAboutData, type SectionProps } from "@/data";
@@ -25,12 +27,7 @@ export default function About({
               strokeWidth={1.6}
               className="absolute left-[56%] top-1/2 -translate-x-1/2 -translate-y-1/2 text-[90px] text-white/35 sm:text-[110px]"
             />
-            <img
-              src={content.images.main}
-              alt={content.images.mainAlt}
-              className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
-              onError={(e) => (e.currentTarget.style.display = "none")}
-            />
+            <Image src={content.images.main} alt={content.images.mainAlt} fill sizes="(min-width: 1024px) 40vw, 100vw" className="object-cover transition-transform duration-700 group-hover:scale-105" onError={(e) => (e.currentTarget.style.display = "none")} />
           </div>
           {/* secondary */}
           <div className="absolute bottom-0 right-0 h-[60%] w-[45.5%] rounded-[20px] bg-white p-1.5 shadow-[0_20px_50px_rgba(11,37,69,0.18)] transition-transform duration-500 group-hover:-translate-y-2 sm:p-2">
@@ -40,12 +37,7 @@ export default function About({
                 strokeWidth={1.6}
                 className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 text-[56px] text-white/45 sm:text-[72px]"
               />
-              <img
-                src={content.images.secondary}
-                alt={content.images.secondaryAlt}
-                className="absolute inset-0 h-full w-full object-cover"
-                onError={(e) => (e.currentTarget.style.display = "none")}
-              />
+              <Image src={content.images.secondary} alt={content.images.secondaryAlt} fill sizes="(min-width: 1024px) 20vw, 45vw" className="object-cover" onError={(e) => (e.currentTarget.style.display = "none")} />
             </div>
           </div>
         </div>

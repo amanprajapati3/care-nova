@@ -1,5 +1,7 @@
 "use client";
 
+import Image from "next/image";
+
 import Link from "next/link";
 import { useMemo, useState } from "react";
 import { FiChevronDown, FiChevronUp, FiPhoneCall } from "react-icons/fi";
@@ -58,11 +60,7 @@ export default function Faq({
 
             {/* 3. Image with Overlaid Support Card (below FAQ on <lg, below Heading on lg+) */}
             <div className="order-3 relative min-h-[340px] overflow-hidden rounded-[22px] border border-[#dcecef] bg-[#06182c] shadow-[0_14px_34px_rgba(6,24,44,0.08)] sm:min-h-[380px]">
-              <img
-                src={content.supportCard.image}
-                alt={content.supportCard.imageAlt}
-                className="h-full min-h-[340px] w-full object-cover object-center sm:min-h-[380px]"
-              />
+              <Image src={content.supportCard.image} alt={content.supportCard.imageAlt} fill sizes="(min-width: 1024px) 40vw, 100vw" className="object-cover object-center" />
 
               {/* Dark/Teal Overlay Gradient for crisp readability */}
               <div
@@ -71,7 +69,7 @@ export default function Faq({
               />
 
               {/* Overlaid "Still have questions?" Card */}
-              <div className="relative z-10 mx-4 -mt-56 mb-4 flex flex-col items-center rounded-[18px] border border-white/70 bg-white/65 p-6 text-center shadow-[0_16px_38px_rgba(6,24,44,0.2)] backdrop-blur-md sm:mx-6 sm:mb-6 sm:p-7 lg:mx-16">
+              <div className="relative z-10 mx-4 mt-56 mb-4 flex flex-col items-center rounded-[18px] border border-white/70 bg-white/65 p-6 text-center shadow-[0_16px_38px_rgba(6,24,44,0.2)] backdrop-blur-md sm:mx-6 sm:mb-6 sm:p-7 lg:mx-16">
                 <div className="mb-3 flex h-11 w-11 items-center justify-center rounded-xl bg-[#e6f4f5] text-[#0c7a86] lg:h-16 lg:w-16">
                   <FiPhoneCall className="h-5 w-5 md:h-8 lg:w-8" />
                 </div>

@@ -1,5 +1,7 @@
 "use client";
 
+import Image from "next/image";
+
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
@@ -56,11 +58,7 @@ export default function Header({
 
   const logo = (
     <Link href="/" onClick={closeMobile} className="flex shrink-0 items-center">
-      <img
-        src={content.site.logo.light}
-        alt={content.site.siteName}
-        className="h-[44px] w-auto object-contain sm:h-[54px]"
-      />
+      <Image src={content.site.logo.light} alt={content.site.siteName} width={180} height={54} priority className="h-[44px] w-auto object-contain sm:h-[54px]" />
     </Link>
   );
 

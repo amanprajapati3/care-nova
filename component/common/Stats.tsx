@@ -1,5 +1,7 @@
 "use client";
 
+import Image from "next/image";
+
 import { useEffect, useRef, useState } from "react";
 import { site, type HealthcareStatsData, type SectionProps } from "@/data";
 
@@ -106,11 +108,7 @@ export default function Stats({ data, className = "" }: SectionProps<HealthcareS
       <div className="relative mx-auto max-w-[1200px] overflow-hidden rounded-[24px] bg-[#06182c] shadow-[0_20px_50px_-15px_rgba(6,24,44,0.35)]">
         {/* Right-side medical image with smooth navy gradient blend */}
         <div className="pointer-events-none absolute inset-y-0 right-0 w-full lg:w-[55%]">
-          <img
-            src={image.src}
-            alt={image.alt}
-            className="h-full w-full object-cover object-center opacity-35 lg:opacity-75"
-          />
+          <Image src={image.src} alt={image.alt} fill sizes="(min-width: 1024px) 55vw, 100vw" className="object-cover object-center opacity-35 lg:opacity-75" />
           <div
             className="absolute inset-0"
             style={{

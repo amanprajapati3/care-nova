@@ -1,5 +1,7 @@
 "use client";
 
+import Image from "next/image";
+
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { FiChevronLeft, FiChevronRight, FiPlus, FiX } from "react-icons/fi";
 import { site, type HealthcareGalleryData, type SectionProps } from "@/data";
@@ -157,11 +159,7 @@ export default function Gallery({
         aria-label={`View ${item.title}`}
         className={`group relative w-full overflow-hidden rounded-[22px] bg-gradient-to-br from-[#0a6b73] via-[#128f96] to-[#52bdc8] text-left shadow-[0_12px_28px_rgba(6,24,44,0.08)] transition-all duration-300 ease-out hover:-translate-y-1 hover:shadow-[0_20px_40px_rgba(12,122,134,0.2)] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#0c7a86] ${heightClass}`}
       >
-        <img
-          src={item.image}
-          alt={item.imageAlt}
-          className="h-full w-full object-cover object-center transition-transform duration-500 ease-out group-hover:scale-105"
-        />
+        <Image src={item.image} alt={item.imageAlt} fill sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 84vw" className="object-cover object-center transition-transform duration-500 ease-out group-hover:scale-105" />
 
         {/* Subtle theme tint */}
         <div
@@ -333,11 +331,7 @@ export default function Gallery({
                 <FiChevronLeft className="h-6 w-6" />
               </button>
 
-              <img
-                src={activeItem.image}
-                alt={activeItem.imageAlt}
-                className="max-h-full max-w-full object-contain px-14 py-3 sm:px-20"
-              />
+              <Image src={activeItem.image} alt={activeItem.imageAlt} fill sizes="100vw" className="object-contain px-14 py-3 sm:px-20" priority />
 
               <button
                 type="button"

@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { FaTrophy } from "react-icons/fa";
 import { FiArrowRight } from "react-icons/fi";
@@ -35,11 +36,7 @@ export default function CtaBanner({
         <div className="grid min-h-[270px] grid-cols-1 lg:min-h-[250px] lg:grid-cols-12">
           {/* Left: Hospital Photo + Bottom-Left Badge */}
           <div className="relative min-h-[230px] sm:min-h-[240px] lg:col-span-6 lg:min-h-full">
-            <img
-              src={image.src}
-              alt={image.alt}
-              className="h-full w-full object-cover object-center"
-            />
+            <Image src={image.src} alt={image.alt} fill sizes="(min-width: 1024px) 50vw, 100vw" className="object-cover object-center" />
 
             {/* Soft teal bottom-left tint */}
             <div

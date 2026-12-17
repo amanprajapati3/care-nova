@@ -1,5 +1,7 @@
 "use client";
 
+import Image from "next/image";
+
 import Link from "next/link";
 import { FaRegEye, FaRegHeart, FaRocket, FaUsers } from "react-icons/fa";
 import { FiArrowRight, FiAward, FiShield } from "react-icons/fi";
@@ -96,11 +98,7 @@ export default function MissionVision({
               <div className="relative shrink-0">
                 <div className="relative h-[168px] w-[168px] rounded-full bg-gradient-to-tr from-[#52bdc8] via-[#9be0de] to-[#0c7a86] p-[5px] shadow-[0_10px_24px_rgba(12,122,134,0.18)] transition-transform duration-300 ease-out group-hover:scale-105 sm:h-[180px] sm:w-[180px]">
                   <div className="h-full w-full overflow-hidden rounded-full bg-white">
-                    <img
-                      src={card.image}
-                      alt={card.imageAlt}
-                      className="h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-110"
-                    />
+                    <Image src={card.image} alt={card.imageAlt} fill sizes="(min-width: 640px) 180px, 168px" className="object-cover transition-transform duration-500 ease-out group-hover:scale-110" />
                   </div>
                 </div>
 

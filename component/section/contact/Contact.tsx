@@ -1,7 +1,9 @@
 "use client";
 
+import Image from "next/image";
+import Link from "next/link";
 import { useState, type FormEvent } from "react";
-import { FiArrowRight, FiMail, FiMapPin, FiPhone } from "react-icons/fi";
+import { FiArrowRight, FiCheck, FiMail, FiMapPin, FiPhone } from "react-icons/fi";
 import { site, type HealthcareContactData, type SectionProps } from "@/data";
 
 type ContactInfoCard = HealthcareContactData["infoCards"][number];
@@ -29,6 +31,7 @@ export default function Contact({
     phone: "",
     email: "",
     message: "",
+    agreed: false,
   });
   const [submitted, setSubmitted] = useState(false);
 
@@ -40,6 +43,7 @@ export default function Contact({
       phone: "",
       email: "",
       message: "",
+      agreed: false,
     });
   };
 
@@ -193,6 +197,41 @@ export default function Contact({
                 />
               </div>
 
+              <label className="flex cursor-pointer items-center gap-2.5 pt-0.5 select-none">
+                <input
+                  type="checkbox"
+                  required
+                  checked={formState.agreed}
+                  onChange={(e) =>
+                    setFormState((prev) => ({
+                      ...prev,
+                      agreed: e.target.checked,
+                    }))
+                  }
+                  className="sr-only"
+                />
+                <span
+                  className={`flex h-4 w-4 shrink-0 items-center justify-center rounded border transition-colors ${
+                    formState.agreed
+                      ? "border-[#0b7a78] bg-[#0b7a78] text-white"
+                      : "border-[#c7dce1] bg-white"
+                  }`}
+                >
+                  {formState.agreed && <FiCheck className="h-3 w-3 stroke-[3]" />}
+                </span>
+                <span className="text-[12.5px] text-[#546a7f]">
+                  I agree to the{" "}
+                  <Link href="/terms" className="font-medium text-[#0c7a86] hover:underline">
+                    Terms &amp; Conditions
+                  </Link>{" "}
+                  and{" "}
+                  <Link href="/privacy" className="font-medium text-[#0c7a86] hover:underline">
+                    Privacy Policy
+                  </Link>
+                  .
+                </span>
+              </label>
+
               <button
                 type="submit"
                 className="group inline-flex h-11 w-full items-center justify-center gap-2 rounded-lg bg-[#0b7a78] px-6 text-[14px] font-semibold text-white shadow-[0_8px_20px_rgba(11,122,120,0.22)] transition-all duration-300 hover:bg-[#086361]"
@@ -212,15 +251,25 @@ export default function Contact({
             </form>
           </div>
 
-          {/* Right: Google Map Only */}
-          <div className="h-[340px] w-full overflow-hidden rounded-[20px] border border-[#e3eff2] bg-[#eef7f8] shadow-[0_10px_28px_rgba(6,24,44,0.04)] sm:h-[400px] lg:h-auto lg:min-h-full">
-            <iframe
-              title={content.map.title}
-              src={content.map.embedUrl}
-              loading="lazy"
-              referrerPolicy="no-referrer-when-downgrade"
-              className="h-full w-full border-0"
+          {/* Right: Location (local image) */}
+          <div className="relative h-[340px] w-full overflow-hidden rounded-[20px] border border-[#e3eff2] bg-[#eef7f8] shadow-[0_10px_28px_rgba(6,24,44,0.04)] sm:h-[400px] lg:h-auto lg:min-h-full">
+            <Image
+              src={(content.map as any).image}
+              alt={(content.map as any).imageAlt || content.map.title}
+              fill
+              sizes="(min-width: 1024px) 50vw, 100vw"
+              className="object-cover"
             />
+            <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#0b2545]/85 via-[#0b2545]/35 to-transparent p-5 sm:p-6">
+              <p className="text-[12px] font-bold uppercase tracking-[0.14em] text-white/80">{content.map.title}</p>
+              <p className="mt-2 text-[16px] font-semibold leading-relaxed text-white">{(content.map as any).addressLabel}</p>
+              <a
+                href={(content.map as any).directionsHref || "/contact-us"}
+                className="mt-4 inline-flex h-11 items-center rounded-lg bg-[#0c7a86] px-5 text-[14px] font-semibold text-white transition-colors hover:bg-[#09646e]"
+              >
+                {(content.map as any).directionsLabel || "Get Directions"}
+              </a>
+            </div>
           </div>
         </div>
       </div>

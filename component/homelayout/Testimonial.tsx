@@ -1,5 +1,7 @@
 "use client";
 
+import Image from "next/image";
+
 import { useEffect, useRef, useState } from "react";
 import { FaStar } from "react-icons/fa";
 import { FiChevronLeft, FiChevronRight } from "react-icons/fi";
@@ -127,10 +129,12 @@ export default function Testimonial({
                 <div className="mt-auto flex items-center gap-3 pt-7">
                   <span className="relative flex h-11 w-11 shrink-0 items-center justify-center overflow-hidden rounded-full bg-gradient-to-br from-[#0c7a86] to-[#1596a8] text-sm font-bold text-white">
                     {item.initial}
-                    <img
+                    <Image
                       src={item.image}
                       alt={item.name}
-                      className="absolute inset-0 h-full w-full object-cover"
+                      fill
+                      sizes="44px"
+                      className="object-cover"
                       onError={(e) => (e.currentTarget.style.display = "none")}
                     />
                   </span>

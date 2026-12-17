@@ -170,18 +170,18 @@
               "title": "Contact",
               "addressLabel": "Visit Us",
               "address": [
-                "12 Health Avenue, Sector 7",
-                "Noida, Uttar Pradesh 201301"
+                "123 old street, New York",
+                "New York, USA"
               ],
               "phoneLabel": "Call Us",
               "phone": {
-                "label": "+91 98765 43210",
-                "href": "tel:+919876543210"
+                "label": "+1 00000 00000",
+                "href": "tel:+1 00000 00000"
               },
               "emailLabel": "Email Us",
               "email": {
-                "label": "care@carenova.com",
-                "href": "mailto:care@carenova.com"
+                "label": "info@example.com",
+                "href": "mailto:info@example.com"
               }
             },
             "socialTitle": "Follow Us",
@@ -189,37 +189,39 @@
               {
                 "name": "Facebook",
                 "platform": "facebook",
-                "href": "https://facebook.com"
+                "href": "/contact-us"
               },
               {
                 "name": "Instagram",
                 "platform": "instagram",
-                "href": "https://instagram.com"
+                "href": "/contact-us"
               },
               {
                 "name": "LinkedIn",
                 "platform": "linkedin",
-                "href": "https://linkedin.com"
+                "href": "/contact-us"
               },
               {
                 "name": "YouTube",
                 "platform": "youtube",
-                "href": "https://youtube.com"
+                "href": "/contact-us"
               }
             ],
             "copyright": "© 2026 CareNova Hospital. All rights reserved. Powered by ",
             "label": "Lestow",
-            "href": "https://www.lestow.com",
+            "href": "/about-us",
             "legalLinks": [
               {
                 "label": "Privacy Policy",
-                "href": "/privacy-policy"
+                "href": "/privacy"
               },
               {
                 "label": "Terms",
                 "href": "/terms"
               }
-            ]
+            ],
+            "creditPrefix": "? 2026 CareNova. All rights reserved. Crafted by",
+            "creditName": "CareNova Team"
           }
         }
       },
@@ -303,20 +305,20 @@
             "doctorPlaceholder": "Choose doctor",
             "doctorOptions": [
               {
-                "label": "Dr. Aarav Mehta",
-                "value": "aarav-mehta"
+                "label": "Dr. Andrew Miller",
+                "value": "andrew-miller"
               },
               {
-                "label": "Dr. Sneha Kapoor",
-                "value": "sneha-kapoor"
+                "label": "Dr. Sarah Collins",
+                "value": "sarah-collins"
               },
               {
-                "label": "Dr. Rohan Verma",
-                "value": "rohan-verma"
+                "label": "Dr. Robert Walker",
+                "value": "robert-walker"
               },
               {
-                "label": "Dr. Priya Nair",
-                "value": "priya-nair"
+                "label": "Dr. Emily Parker",
+                "value": "emily-parker"
               }
             ],
             "dateLabel": "Preferred date",
@@ -435,6 +437,158 @@
               "current": "Departments",
               "image": "/img4.webp",
               "imageAlt": "CareNova hospital department"
+            },
+            "departmentDetails": {
+              "cardiology": {
+                "image": "/img4.webp",
+                "overview": "Our Cardiology Department provides comprehensive assessment and treatment for heart and circulation conditions, from prevention to advanced cardiac care.",
+                "highlights": [
+                  "Advanced diagnostic testing",
+                  "Individualised treatment planning",
+                  "Coordinated rehabilitation and follow-up"
+                ],
+                "treatments": [
+                  "Heart health consultations",
+                  "ECG and echocardiography",
+                  "Coronary evaluation",
+                  "Cardiac rehabilitation"
+                ],
+                "whyChoose": [
+                  "Experienced heart specialists",
+                  "Modern cardiac diagnostics",
+                  "Care coordinated around each patient"
+                ],
+                "impact": [
+                  "Lower cardiac risk",
+                  "Faster recovery support",
+                  "Better long-term heart health"
+                ]
+              },
+              "neurology": {
+                "image": "/img12.webp",
+                "overview": "Our Neurology Department assesses and treats conditions affecting the brain, spine, nerves, and muscles, with coordinated support through diagnosis and recovery.",
+                "highlights": [
+                  "Neurological assessment",
+                  "Stroke and seizure services",
+                  "Personalised long-term care"
+                ],
+                "treatments": [
+                  "Stroke evaluation",
+                  "Epilepsy care",
+                  "Headache and migraine clinic",
+                  "Movement and nerve disorders"
+                ],
+                "whyChoose": [
+                  "Specialist neurological expertise",
+                  "Timely diagnostic pathways",
+                  "Support for patients and families"
+                ],
+                "impact": [
+                  "Improved daily function",
+                  "Timely symptom control",
+                  "Confident long-term care"
+                ]
+              },
+              "ophthalmology": {
+                "image": "/img9.webp",
+                "overview": "Our Ophthalmology Department cares for vision at every age, from routine eye examinations to specialist assessment and treatment.",
+                "highlights": [
+                  "Comprehensive eye examinations",
+                  "Modern vision diagnostics",
+                  "Clear guidance for ongoing eye health"
+                ],
+                "treatments": [
+                  "Cataract assessment",
+                  "Retina and vision care",
+                  "Glaucoma screening",
+                  "Routine eye check-ups"
+                ],
+                "whyChoose": [
+                  "Experienced eye-care specialists",
+                  "Patient-friendly diagnostic visits",
+                  "Personalised vision plans"
+                ],
+                "impact": [
+                  "Clearer vision outcomes",
+                  "Early issue detection",
+                  "Healthier eyes for life"
+                ]
+              },
+              "pediatrics": {
+                "image": "/img5.webp",
+                "overview": "Our Pediatrics Department provides compassionate care for babies, children, and adolescents, working closely with families at every stage of development.",
+                "highlights": [
+                  "Child-friendly consultations",
+                  "Growth and development monitoring",
+                  "Family-centred care"
+                ],
+                "treatments": [
+                  "Newborn and infant care",
+                  "Immunisation guidance",
+                  "Child nutrition and development",
+                  "Acute and ongoing conditions"
+                ],
+                "whyChoose": [
+                  "Dedicated paediatric clinicians",
+                  "Gentle, age-appropriate care",
+                  "Support for parents and caregivers"
+                ],
+                "impact": [
+                  "Healthier growth milestones",
+                  "Fewer preventable illnesses",
+                  "Confident family support"
+                ]
+              },
+              "diagnostics": {
+                "image": "/img10.webp",
+                "overview": "Our Diagnostics Department supports confident clinical decisions with reliable testing, modern imaging, and clear coordination with your care team.",
+                "highlights": [
+                  "Modern diagnostic equipment",
+                  "Coordinated test appointments",
+                  "Results shared with your clinical team"
+                ],
+                "treatments": [
+                  "Laboratory testing",
+                  "MRI and CT imaging",
+                  "Digital X-ray",
+                  "Preventive screening"
+                ],
+                "whyChoose": [
+                  "Skilled diagnostic professionals",
+                  "Convenient services in one location",
+                  "Quality-focused testing pathways"
+                ],
+                "impact": [
+                  "Faster, clearer answers",
+                  "Earlier treatment decisions",
+                  "Coordinated care planning"
+                ]
+              },
+              "general-medicine": {
+                "image": "/img2.webp",
+                "overview": "Our General Medicine Department is a first point of care for common health concerns, preventive checks, and the ongoing management of chronic conditions.",
+                "highlights": [
+                  "Whole-person health assessment",
+                  "Preventive and routine care",
+                  "Coordination with specialist teams"
+                ],
+                "treatments": [
+                  "General physician consultations",
+                  "Health screening",
+                  "Chronic condition management",
+                  "Medication review and follow-up"
+                ],
+                "whyChoose": [
+                  "Continuity with a trusted care team",
+                  "Practical prevention guidance",
+                  "Seamless specialist referrals"
+                ],
+                "impact": [
+                  "Better chronic control",
+                  "Fewer avoidable complications",
+                  "Personalized wellness plans"
+                ]
+              }
             }
           }
         }
@@ -481,10 +635,10 @@
             "description": "Experienced, approachable and committed to your wellbeing.",
             "doctors": [
               {
-                "id": "aarav-mehta",
-                "slug": "aarav-mehta",
-                "href": "/doctors/aarav-mehta",
-                "name": "Dr. Aarav Mehta",
+                "id": "andrew-miller",
+                "slug": "andrew-miller",
+                "href": "/doctors/andrew-miller",
+                "name": "Dr. Andrew Miller",
                 "initials": "AM",
                 "image": "/people/person-1.webp",
                 "specialty": "Cardiology",
@@ -494,27 +648,27 @@
                 "social": [
                   {
                     "name": "facebook",
-                    "href": "#"
+                    "href": "/contact-us?social=facebook&doctor=andrew-miller"
                   },
                   {
                     "name": "x",
-                    "href": "#"
+                    "href": "/contact-us?social=x&doctor=andrew-miller"
                   },
                   {
                     "name": "linkedin",
-                    "href": "#"
+                    "href": "/contact-us?social=linkedin&doctor=andrew-miller"
                   },
                   {
                     "name": "instagram",
-                    "href": "#"
+                    "href": "/contact-us?social=instagram&doctor=andrew-miller"
                   }
                 ]
               },
               {
-                "id": "sneha-kapoor",
-                "slug": "sneha-kapoor",
-                "href": "/doctors/sneha-kapoor",
-                "name": "Dr. Sneha Kapoor",
+                "id": "sarah-collins",
+                "slug": "sarah-collins",
+                "href": "/doctors/sarah-collins",
+                "name": "Dr. Sarah Collins",
                 "initials": "SK",
                 "image": "/people/person-2.webp",
                 "specialty": "Neurology",
@@ -524,27 +678,27 @@
                 "social": [
                   {
                     "name": "facebook",
-                    "href": "#"
+                    "href": "/contact-us?social=facebook&doctor=sarah-collins"
                   },
                   {
                     "name": "x",
-                    "href": "#"
+                    "href": "/contact-us?social=x&doctor=sarah-collins"
                   },
                   {
                     "name": "linkedin",
-                    "href": "#"
+                    "href": "/contact-us?social=linkedin&doctor=sarah-collins"
                   },
                   {
                     "name": "instagram",
-                    "href": "#"
+                    "href": "/contact-us?social=instagram&doctor=sarah-collins"
                   }
                 ]
               },
               {
-                "id": "rohan-verma",
-                "slug": "rohan-verma",
-                "href": "/doctors/rohan-verma",
-                "name": "Dr. Rohan Verma",
+                "id": "robert-walker",
+                "slug": "robert-walker",
+                "href": "/doctors/robert-walker",
+                "name": "Dr. Robert Walker",
                 "initials": "RV",
                 "image": "/people/person-3.webp",
                 "specialty": "Orthopedics",
@@ -554,27 +708,27 @@
                 "social": [
                   {
                     "name": "facebook",
-                    "href": "#"
+                    "href": "/contact-us?social=facebook&doctor=robert-walker"
                   },
                   {
                     "name": "x",
-                    "href": "#"
+                    "href": "/contact-us?social=x&doctor=robert-walker"
                   },
                   {
                     "name": "linkedin",
-                    "href": "#"
+                    "href": "/contact-us?social=linkedin&doctor=robert-walker"
                   },
                   {
                     "name": "instagram",
-                    "href": "#"
+                    "href": "/contact-us?social=instagram&doctor=robert-walker"
                   }
                 ]
               },
               {
-                "id": "priya-nair",
-                "slug": "priya-nair",
-                "href": "/doctors/priya-nair",
-                "name": "Dr. Priya Nair",
+                "id": "emily-parker",
+                "slug": "emily-parker",
+                "href": "/doctors/emily-parker",
+                "name": "Dr. Emily Parker",
                 "initials": "PN",
                 "image": "/people/person-4.webp",
                 "specialty": "Pediatrics",
@@ -584,27 +738,27 @@
                 "social": [
                   {
                     "name": "facebook",
-                    "href": "#"
+                    "href": "/contact-us?social=facebook&doctor=emily-parker"
                   },
                   {
                     "name": "x",
-                    "href": "#"
+                    "href": "/contact-us?social=x&doctor=emily-parker"
                   },
                   {
                     "name": "linkedin",
-                    "href": "#"
+                    "href": "/contact-us?social=linkedin&doctor=emily-parker"
                   },
                   {
                     "name": "instagram",
-                    "href": "#"
+                    "href": "/contact-us?social=instagram&doctor=emily-parker"
                   }
                 ]
               },
               {
-                "id": "kabir-sharma",
-                "slug": "kabir-sharma",
-                "href": "/doctors/kabir-sharma",
-                "name": "Dr. Kabir Sharma",
+                "id": "kevin-brooks",
+                "slug": "kevin-brooks",
+                "href": "/doctors/kevin-brooks",
+                "name": "Dr. Kevin Brooks",
                 "initials": "KS",
                 "image": "/people/person-5.webp",
                 "specialty": "Dermatology",
@@ -614,27 +768,27 @@
                 "social": [
                   {
                     "name": "facebook",
-                    "href": "#"
+                    "href": "/contact-us?social=facebook&doctor=kevin-brooks"
                   },
                   {
                     "name": "x",
-                    "href": "#"
+                    "href": "/contact-us?social=x&doctor=kevin-brooks"
                   },
                   {
                     "name": "linkedin",
-                    "href": "#"
+                    "href": "/contact-us?social=linkedin&doctor=kevin-brooks"
                   },
                   {
                     "name": "instagram",
-                    "href": "#"
+                    "href": "/contact-us?social=instagram&doctor=kevin-brooks"
                   }
                 ]
               },
               {
-                "id": "ananya-iyer",
-                "slug": "ananya-iyer",
-                "href": "/doctors/ananya-iyer",
-                "name": "Dr. Ananya Iyer",
+                "id": "anna-reed",
+                "slug": "anna-reed",
+                "href": "/doctors/anna-reed",
+                "name": "Dr. Anna Reed",
                 "initials": "AI",
                 "image": "/people/person-6.webp",
                 "specialty": "Gynecology",
@@ -644,27 +798,27 @@
                 "social": [
                   {
                     "name": "facebook",
-                    "href": "#"
+                    "href": "/contact-us?social=facebook&doctor=anna-reed"
                   },
                   {
                     "name": "x",
-                    "href": "#"
+                    "href": "/contact-us?social=x&doctor=anna-reed"
                   },
                   {
                     "name": "linkedin",
-                    "href": "#"
+                    "href": "/contact-us?social=linkedin&doctor=anna-reed"
                   },
                   {
                     "name": "instagram",
-                    "href": "#"
+                    "href": "/contact-us?social=instagram&doctor=anna-reed"
                   }
                 ]
               },
               {
-                "id": "devansh-patel",
-                "slug": "devansh-patel",
-                "href": "/doctors/devansh-patel",
-                "name": "Dr. Devansh Patel",
+                "id": "daniel-peterson",
+                "slug": "daniel-peterson",
+                "href": "/doctors/daniel-peterson",
+                "name": "Dr. Daniel Peterson",
                 "initials": "DP",
                 "image": "/people/person-1.webp",
                 "specialty": "Oncology",
@@ -674,27 +828,27 @@
                 "social": [
                   {
                     "name": "facebook",
-                    "href": "#"
+                    "href": "/contact-us?social=facebook&doctor=daniel-peterson"
                   },
                   {
                     "name": "x",
-                    "href": "#"
+                    "href": "/contact-us?social=x&doctor=daniel-peterson"
                   },
                   {
                     "name": "linkedin",
-                    "href": "#"
+                    "href": "/contact-us?social=linkedin&doctor=daniel-peterson"
                   },
                   {
                     "name": "instagram",
-                    "href": "#"
+                    "href": "/contact-us?social=instagram&doctor=daniel-peterson"
                   }
                 ]
               },
               {
-                "id": "meera-desai",
-                "slug": "meera-desai",
-                "href": "/doctors/meera-desai",
-                "name": "Dr. Meera Desai",
+                "id": "melissa-turner",
+                "slug": "melissa-turner",
+                "href": "/doctors/melissa-turner",
+                "name": "Dr. Melissa Turner",
                 "initials": "MD",
                 "image": "/people/person-4.webp",
                 "specialty": "Endocrinology",
@@ -704,19 +858,19 @@
                 "social": [
                   {
                     "name": "facebook",
-                    "href": "#"
+                    "href": "/contact-us?social=facebook&doctor=melissa-turner"
                   },
                   {
                     "name": "x",
-                    "href": "#"
+                    "href": "/contact-us?social=x&doctor=melissa-turner"
                   },
                   {
                     "name": "linkedin",
-                    "href": "#"
+                    "href": "/contact-us?social=linkedin&doctor=melissa-turner"
                   },
                   {
                     "name": "instagram",
-                    "href": "#"
+                    "href": "/contact-us?social=instagram&doctor=melissa-turner"
                   }
                 ]
               }
@@ -732,6 +886,408 @@
               "current": "Doctors",
               "image": "/img5.webp",
               "imageAlt": "CareNova doctors"
+            },
+            "doctorDetails": {
+              "andrew-miller": {
+                "bio": "Dr. Andrew Miller provides thoughtful, evidence-led care for adults with heart and circulation concerns, with a focus on clear communication and prevention.",
+                "qualifications": [
+                  "MD",
+                  "MD, General Medicine",
+                  "DM, Cardiology"
+                ],
+                "specializations": [
+                  "Heart disease prevention",
+                  "Interventional cardiology",
+                  "Heart failure care",
+                  "Cardiac risk assessment"
+                ],
+                "workingHours": [
+                  "Monday - Friday: 9:00 AM - 5:00 PM",
+                  "Saturday: 9:00 AM - 1:00 PM"
+                ],
+                "timeline": [
+                  {
+                    "period": "2021 - Present",
+                    "role": "Senior Consultant, Cardiology",
+                    "place": "CareNova Hospital"
+                  },
+                  {
+                    "period": "2016 - 2021",
+                    "role": "Consultant Cardiologist",
+                    "place": "Advanced Heart Center"
+                  },
+                  {
+                    "period": "2012 - 2016",
+                    "role": "Cardiology Fellowship",
+                    "place": "University Medical Center"
+                  }
+                ],
+                "achievements": [
+                  "Fellow of the American College of Cardiology",
+                  "Recognised for patient-centred cardiac care",
+                  "Regular speaker at clinical education programmes"
+                ],
+                "testimonials": [
+                  {
+                    "quote": "He explained every option clearly and made me feel confident about my treatment.",
+                    "patient": "R. Mitchell"
+                  },
+                  {
+                    "quote": "A kind and attentive doctor who takes time to listen.",
+                    "patient": "S. Carter"
+                  }
+                ]
+              },
+              "sarah-collins": {
+                "bio": "Dr. Sarah Collins supports patients with neurological conditions through careful assessment, practical treatment plans, and ongoing follow-up.",
+                "qualifications": [
+                  "MD",
+                  "MD, General Medicine",
+                  "DM, Neurology"
+                ],
+                "specializations": [
+                  "Stroke care",
+                  "Epilepsy",
+                  "Headache disorders",
+                  "Movement disorders"
+                ],
+                "workingHours": [
+                  "Monday - Friday: 10:00 AM - 6:00 PM",
+                  "Saturday: 9:00 AM - 1:00 PM"
+                ],
+                "timeline": [
+                  {
+                    "period": "2022 - Present",
+                    "role": "Senior Consultant, Neurology",
+                    "place": "CareNova Hospital"
+                  },
+                  {
+                    "period": "2017 - 2022",
+                    "role": "Consultant Neurologist",
+                    "place": "City Neuroscience Center"
+                  },
+                  {
+                    "period": "2013 - 2017",
+                    "role": "Neurology Fellowship",
+                    "place": "National Neuroscience Institute"
+                  }
+                ],
+                "achievements": [
+                  "Member of the American Academy of Neurology",
+                  "Contributor to community stroke-awareness programs in Washington",
+                  "Published clinical research in neurology"
+                ],
+                "testimonials": [
+                  {
+                    "quote": "The care plan was explained in a way our whole family could understand.",
+                    "patient": "N. Cooper"
+                  },
+                  {
+                    "quote": "Dr. Collins is compassionate, thorough, and reassuring.",
+                    "patient": "A. Reynolds"
+                  }
+                ]
+              },
+              "robert-walker": {
+                "bio": "Dr. Robert Walker helps patients return to comfortable movement with personalised orthopaedic treatment and a strong emphasis on recovery goals.",
+                "qualifications": [
+                  "MD",
+                  "MS, Orthopaedics",
+                  "Fellowship in Joint Reconstruction"
+                ],
+                "specializations": [
+                  "Joint replacement",
+                  "Sports injuries",
+                  "Fracture care",
+                  "Arthroscopy"
+                ],
+                "workingHours": [
+                  "Monday - Friday: 9:00 AM - 5:00 PM",
+                  "Saturday: 10:00 AM - 2:00 PM"
+                ],
+                "timeline": [
+                  {
+                    "period": "2020 - Present",
+                    "role": "Consultant, Orthopaedics",
+                    "place": "CareNova Hospital"
+                  },
+                  {
+                    "period": "2015 - 2020",
+                    "role": "Orthopaedic Surgeon",
+                    "place": "Metro Bone & Joint Clinic"
+                  },
+                  {
+                    "period": "2012 - 2015",
+                    "role": "Fellowship, Joint Reconstruction",
+                    "place": "Regional Orthopaedic Institute"
+                  }
+                ],
+                "achievements": [
+                  "Member of the American Academy of Orthopaedic Surgeons",
+                  "Advanced training in joint reconstruction",
+                  "Led patient mobility and rehabilitation initiatives"
+                ],
+                "testimonials": [
+                  {
+                    "quote": "My recovery plan was clear, supportive, and tailored to getting me moving again.",
+                    "patient": "P. Sethi"
+                  },
+                  {
+                    "quote": "He answered all my questions and treated me with great respect.",
+                    "patient": "K. Bansal"
+                  }
+                ]
+              },
+              "emily-parker": {
+                "bio": "Dr. Emily Parker offers gentle, family-focused care for children, supporting healthy development from infancy through adolescence.",
+                "qualifications": [
+                  "MD",
+                  "MD, Pediatrics",
+                  "Fellowship in Child Health"
+                ],
+                "specializations": [
+                  "Newborn care",
+                  "Child development",
+                  "Immunisation",
+                  "Paediatric nutrition"
+                ],
+                "workingHours": [
+                  "Monday - Friday: 9:00 AM - 4:00 PM",
+                  "Saturday: 9:00 AM - 1:00 PM"
+                ],
+                "timeline": [
+                  {
+                    "period": "2021 - Present",
+                    "role": "Senior Consultant, Pediatrics",
+                    "place": "CareNova Hospital"
+                  },
+                  {
+                    "period": "2016 - 2021",
+                    "role": "Consultant Pediatrician",
+                    "place": "Children's Wellness Centre"
+                  },
+                  {
+                    "period": "2013 - 2016",
+                    "role": "Pediatric Residency",
+                    "place": "University Children's Hospital"
+                  }
+                ],
+                "achievements": [
+                  "Member of the American Academy of Pediatrics",
+                  "Advocate for early childhood wellness",
+                  "Recognised for family-centred paediatric care"
+                ],
+                "testimonials": [
+                  {
+                    "quote": "She made my child feel comfortable and answered every question patiently.",
+                    "patient": "M. Arora"
+                  },
+                  {
+                    "quote": "A warm doctor who always makes time for parents.",
+                    "patient": "D. Iqbal"
+                  }
+                ]
+              },
+              "kevin-brooks": {
+                "bio": "Dr. Kevin Brooks provides comprehensive skin care, combining accurate diagnosis with treatment options suited to each patient's needs.",
+                "qualifications": [
+                  "MD",
+                  "MD, Dermatology",
+                  "Fellowship in Clinical Dermatology"
+                ],
+                "specializations": [
+                  "Medical dermatology",
+                  "Acne and scarring",
+                  "Eczema and allergies",
+                  "Skin health screening"
+                ],
+                "workingHours": [
+                  "Monday - Friday: 10:00 AM - 6:00 PM",
+                  "Saturday: 9:00 AM - 12:00 PM"
+                ],
+                "timeline": [
+                  {
+                    "period": "2023 - Present",
+                    "role": "Consultant, Dermatology",
+                    "place": "CareNova Hospital"
+                  },
+                  {
+                    "period": "2018 - 2023",
+                    "role": "Dermatologist",
+                    "place": "Skin & Wellness Clinic"
+                  },
+                  {
+                    "period": "2015 - 2018",
+                    "role": "Dermatology Residency",
+                    "place": "Regional Medical College"
+                  }
+                ],
+                "achievements": [
+                  "Member of the American Academy of Dermatology",
+                  "Trained in evidence-based skin therapies",
+                  "Regular contributor to public skin-health education"
+                ],
+                "testimonials": [
+                  {
+                    "quote": "The treatment was explained clearly and my concerns were taken seriously.",
+                    "patient": "T. Davis"
+                  },
+                  {
+                    "quote": "Professional, approachable, and very thorough.",
+                    "patient": "V. Jain"
+                  }
+                ]
+              },
+              "anna-reed": {
+                "bio": "Dr. Anna Reed partners with women through every stage of life, offering respectful gynaecological and reproductive healthcare.",
+                "qualifications": [
+                  "MD",
+                  "MS, Obstetrics & Gynaecology",
+                  "Fellowship in Minimally Invasive Surgery"
+                ],
+                "specializations": [
+                  "Women's preventive health",
+                  "Pregnancy care",
+                  "Reproductive health",
+                  "Minimally invasive surgery"
+                ],
+                "workingHours": [
+                  "Monday - Friday: 9:00 AM - 5:00 PM",
+                  "Saturday: 9:00 AM - 1:00 PM"
+                ],
+                "timeline": [
+                  {
+                    "period": "2020 - Present",
+                    "role": "Senior Consultant, Obstetrics & Gynaecology",
+                    "place": "CareNova Hospital"
+                  },
+                  {
+                    "period": "2015 - 2020",
+                    "role": "Consultant Gynaecologist",
+                    "place": "Women's Health Institute"
+                  },
+                  {
+                    "period": "2012 - 2015",
+                    "role": "Specialist Training",
+                    "place": "Central Medical University"
+                  }
+                ],
+                "achievements": [
+                  "Member of the American College of Obstetricians and Gynecologists",
+                  "Advanced training in minimally invasive procedures",
+                  "Promotes accessible women's health education"
+                ],
+                "testimonials": [
+                  {
+                    "quote": "She listened without judgement and helped me understand my choices.",
+                    "patient": "L. Mason"
+                  },
+                  {
+                    "quote": "I felt supported and well-informed at every appointment.",
+                    "patient": "P. Sanders"
+                  }
+                ]
+              },
+              "daniel-peterson": {
+                "bio": "Dr. Daniel Peterson works with patients and families to navigate cancer care with clear guidance, coordinated treatment, and compassionate support.",
+                "qualifications": [
+                  "MD",
+                  "MD, Internal Medicine",
+                  "DM, Medical Oncology"
+                ],
+                "specializations": [
+                  "Medical oncology",
+                  "Cancer prevention",
+                  "Systemic therapy",
+                  "Supportive cancer care"
+                ],
+                "workingHours": [
+                  "Monday - Friday: 9:00 AM - 5:00 PM",
+                  "Saturday: 9:00 AM - 12:00 PM"
+                ],
+                "timeline": [
+                  {
+                    "period": "2019 - Present",
+                    "role": "Senior Consultant, Oncology",
+                    "place": "CareNova Hospital"
+                  },
+                  {
+                    "period": "2014 - 2019",
+                    "role": "Consultant Medical Oncologist",
+                    "place": "Regional Cancer Center"
+                  },
+                  {
+                    "period": "2011 - 2014",
+                    "role": "Medical Oncology Fellowship",
+                    "place": "National Cancer Institute"
+                  }
+                ],
+                "achievements": [
+                  "Member of the American Society of Clinical Oncology",
+                  "Participates in multidisciplinary cancer-care teams",
+                  "Supports community cancer-awareness initiatives across Washington State"
+                ],
+                "testimonials": [
+                  {
+                    "quote": "He explained the plan carefully and treated our family with kindness.",
+                    "patient": "A. Vincent"
+                  },
+                  {
+                    "quote": "A thoughtful doctor who helped me feel supported through treatment.",
+                    "patient": "R. Thomas"
+                  }
+                ]
+              },
+              "melissa-turner": {
+                "bio": "Dr. Melissa Turner helps patients manage hormone and metabolic conditions through evidence-based care, shared decisions, and long-term support.",
+                "qualifications": [
+                  "MD",
+                  "MD, General Medicine",
+                  "DM, Endocrinology"
+                ],
+                "specializations": [
+                  "Diabetes care",
+                  "Thyroid disorders",
+                  "Hormonal health",
+                  "Metabolic conditions"
+                ],
+                "workingHours": [
+                  "Monday - Friday: 10:00 AM - 6:00 PM",
+                  "Saturday: 9:00 AM - 1:00 PM"
+                ],
+                "timeline": [
+                  {
+                    "period": "2022 - Present",
+                    "role": "Consultant, Endocrinology",
+                    "place": "CareNova Hospital"
+                  },
+                  {
+                    "period": "2017 - 2022",
+                    "role": "Endocrinologist",
+                    "place": "Metabolic Health Centre"
+                  },
+                  {
+                    "period": "2014 - 2017",
+                    "role": "Endocrinology Fellowship",
+                    "place": "University Medical Centre"
+                  }
+                ],
+                "achievements": [
+                  "Member of the Endocrine Society (USA)",
+                  "Leads diabetes education and prevention sessions",
+                  "Recognised for collaborative chronic-care planning"
+                ],
+                "testimonials": [
+                  {
+                    "quote": "She helped me understand my results and make changes I could maintain.",
+                    "patient": "S. Bhatia"
+                  },
+                  {
+                    "quote": "Patient, thorough, and encouraging at every visit.",
+                    "patient": "M. Gill"
+                  }
+                ]
+              }
             }
           }
         }
@@ -744,7 +1300,7 @@
             "testimonialItems": [
               {
                 "id": 1,
-                "name": "Priya S.",
+                "name": "Pamela S.",
                 "initial": "P",
                 "role": "Verified patient",
                 "image": "/people/person-5.webp",
@@ -753,8 +1309,8 @@
               },
               {
                 "id": 2,
-                "name": "Rahul K.",
-                "initial": "R",
+                "name": "Michael R.",
+                "initial": "M",
                 "role": "Verified patient",
                 "image": "/people/person-6.webp",
                 "quote": "Booking was simple, no long waits, and my reports arrived online the same evening.",
@@ -762,8 +1318,8 @@
               },
               {
                 "id": 3,
-                "name": "Neha & Arjun",
-                "initial": "N",
+                "name": "Emily & James",
+                "initial": "E",
                 "role": "Verified patient",
                 "image": "/people/person-4.webp",
                 "quote": "Our son was nervous, but the pediatric team made him feel completely at ease.",
@@ -771,7 +1327,7 @@
               },
               {
                 "id": 4,
-                "name": "Ananya M.",
+                "name": "Angela M.",
                 "initial": "A",
                 "role": "Verified patient",
                 "image": "/people/person-1.webp",
@@ -780,7 +1336,7 @@
               },
               {
                 "id": 5,
-                "name": "Vikram D.",
+                "name": "Victor D.",
                 "initial": "V",
                 "role": "Verified patient",
                 "image": "/people/person-2.webp",
@@ -789,7 +1345,7 @@
               },
               {
                 "id": 6,
-                "name": "Meera R.",
+                "name": "Megan R.",
                 "initial": "M",
                 "role": "Verified patient",
                 "image": "/people/person-3.webp",
@@ -798,8 +1354,8 @@
               },
               {
                 "id": 7,
-                "name": "Siddharth T.",
-                "initial": "S",
+                "name": "Daniel T.",
+                "initial": "D",
                 "role": "Verified patient",
                 "image": "/people/person-3.webp",
                 "quote": "The cardiology team caught an issue early during my routine checkup and guided me every step.",
@@ -807,7 +1363,7 @@
               },
               {
                 "id": 8,
-                "name": "Kavita N.",
+                "name": "Karen N.",
                 "initial": "K",
                 "role": "Verified patient",
                 "image": "/people/person-1.webp",
@@ -853,13 +1409,13 @@
           "HealthcareTopBar1": {
             "phone": {
               "iconName": "phone",
-              "label": "Emergency 24/7: +91 98765 43210",
-              "href": "tel:+919876543210"
+              "label": "Emergency 24/7: +1 00000 00000",
+              "href": "tel:+1 00000 00000"
             },
             "email": {
               "iconName": "mail",
-              "label": "care@carenova.com",
-              "href": "mailto:care@carenova.com"
+              "label": "info@example.com",
+              "href": "mailto:info@example.com"
             },
             "timing": {
               "iconName": "clock",
@@ -954,8 +1510,8 @@
                 "description": "Our mission is to provide accessible, affordable, and high-quality healthcare services, empowering individuals and communities to live healthier lives.",
                 "linkLabel": "Learn More",
                 "href": "/about",
-                "image": "https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=800&q=80",
-                "imageAlt": "Target with arrow representing focused medical mission",
+                "image": "/img4.webp",
+                "imageAlt": "CareNova medical team in clinic",
                 "icon": "rocket"
               },
               {
@@ -965,8 +1521,8 @@
                 "description": "Our vision is to be a global leader in healthcare, recognized for innovation, compassion, and excellence in patient care.",
                 "linkLabel": "Learn More",
                 "href": "/departments",
-                "image": "https://images.unsplash.com/photo-1518531933037-91b2f5f229cc?auto=format&fit=crop&w=800&q=80",
-                "imageAlt": "Hands cradling a growing green sprout representing vision and growth",
+                "image": "/img11.webp",
+                "imageAlt": "Care and wellness at CareNova",
                 "icon": "eye"
               }
             ],
@@ -1133,6 +1689,168 @@
               "current": "Blog",
               "image": "/img6.webp",
               "imageAlt": "Healthcare blog and wellness"
+            },
+            "blogDetails": {
+              "heart-health-tips": {
+                "author": "Dr. Andrew Miller",
+                "readTime": "5 min read",
+                "sections": [
+                  {
+                    "title": "Make heart-healthy choices part of your day",
+                    "text": "Good heart health is built through small, consistent habits. Start with changes that feel manageable and make them part of your routine.",
+                    "points": [
+                      "Choose vegetables, fruit, whole grains, and lean proteins.",
+                      "Aim for regular movement, even a brisk daily walk.",
+                      "Keep up with blood pressure and cholesterol checks."
+                    ]
+                  },
+                  {
+                    "title": "Know when to seek medical advice",
+                    "text": "A clinician can help you understand your personal risk and choose practical next steps. Seek urgent care for chest pressure, severe breathlessness, or sudden weakness."
+                  }
+                ],
+                "quote": "A healthy outside starts with a healthy inside."
+              },
+              "child-nutrition-guide": {
+                "author": "Dr. Emily Parker",
+                "readTime": "6 min read",
+                "sections": [
+                  {
+                    "title": "Build a balanced plate",
+                    "text": "Children need a variety of foods to support steady growth, energy, and learning. Offer different colours and textures across the week.",
+                    "points": [
+                      "Include fruit or vegetables at every meal.",
+                      "Choose protein sources such as beans, eggs, dairy, fish, or poultry.",
+                      "Keep water easy to reach and limit sugary drinks."
+                    ]
+                  },
+                  {
+                    "title": "Make mealtimes positive",
+                    "text": "Regular meals and snacks help children tune in to hunger and fullness. Keep portions age-appropriate and avoid pressure or reward-based eating."
+                  }
+                ],
+                "quote": "Healthy eating grows from patience, variety, and a little curiosity."
+              },
+              "managing-stress-anxiety": {
+                "author": "CareNova Wellness Team",
+                "readTime": "5 min read",
+                "sections": [
+                  {
+                    "title": "Create space to reset",
+                    "text": "Stress can affect sleep, concentration, and physical wellbeing. A short pause during the day can help you notice what you need.",
+                    "points": [
+                      "Try slow breathing for a few minutes.",
+                      "Break demanding tasks into smaller steps.",
+                      "Make time for movement and regular sleep."
+                    ]
+                  },
+                  {
+                    "title": "Reach out for support",
+                    "text": "Speak with someone you trust or a qualified mental health professional if anxiety is persistent or interferes with daily life."
+                  }
+                ],
+                "quote": "Taking care of your mind is an important part of taking care of your health."
+              },
+              "understanding-diabetes": {
+                "author": "Dr. Melissa Turner",
+                "readTime": "7 min read",
+                "sections": [
+                  {
+                    "title": "Recognise possible warning signs",
+                    "text": "Diabetes may develop gradually, and some people have no noticeable symptoms. Increased thirst, frequent urination, and unexplained tiredness are reasons to speak with a clinician.",
+                    "points": [
+                      "A blood test is needed to diagnose diabetes.",
+                      "Risk can be affected by family history and lifestyle.",
+                      "Earlier diagnosis helps guide care and reduce complications."
+                    ]
+                  },
+                  {
+                    "title": "Build a care plan that works for you",
+                    "text": "Your clinician can recommend monitoring, nutrition, activity, and treatment based on your health and needs. Do not change prescribed medicines without medical advice."
+                  }
+                ],
+                "quote": "The right information and regular care make long-term health easier to manage."
+              },
+              "eye-care-screen-time": {
+                "author": "Dr. Kevin Brooks",
+                "readTime": "4 min read",
+                "sections": [
+                  {
+                    "title": "Give your eyes regular breaks",
+                    "text": "Long periods of close screen work can contribute to tired or dry eyes. Simple changes to your workspace may make screen use more comfortable.",
+                    "points": [
+                      "Look into the distance regularly during screen tasks.",
+                      "Keep your screen at a comfortable distance and reduce glare.",
+                      "Blink often and take breaks from contact lenses when needed."
+                    ]
+                  },
+                  {
+                    "title": "Keep routine eye appointments",
+                    "text": "Arrange an eye examination if your vision changes, headaches recur, or eye discomfort persists. Sudden vision loss needs urgent medical attention."
+                  }
+                ],
+                "quote": "A few thoughtful breaks can help your eyes feel better throughout the day."
+              },
+              "benefits-regular-checkups": {
+                "author": "Dr. Sarah Collins",
+                "readTime": "5 min read",
+                "sections": [
+                  {
+                    "title": "A checkup is tailored to you",
+                    "text": "Preventive visits give you time to discuss your health history, current concerns, and screenings that may be right for your age and risk factors.",
+                    "points": [
+                      "Bring an up-to-date list of medicines.",
+                      "Share family history and any new symptoms.",
+                      "Ask when to schedule recommended screenings."
+                    ]
+                  },
+                  {
+                    "title": "Follow through on next steps",
+                    "text": "Your clinician can explain results and help plan follow-up care. Screening recommendations vary, so use professional advice rather than a one-size-fits-all schedule."
+                  }
+                ],
+                "quote": "A regular conversation with your care team can be a powerful step toward prevention."
+              },
+              "healthy-sleep-habits": {
+                "author": "CareNova Wellness Team",
+                "readTime": "4 min read",
+                "sections": [
+                  {
+                    "title": "Build a steady bedtime routine",
+                    "text": "Consistent sleep and wake times help establish a rhythm. A calm wind-down routine can make it easier to transition away from the day.",
+                    "points": [
+                      "Keep your room dark, quiet, and comfortable.",
+                      "Reduce bright screens close to bedtime.",
+                      "Limit late-day caffeine if it affects your sleep."
+                    ]
+                  },
+                  {
+                    "title": "When sleep problems continue",
+                    "text": "Speak with a healthcare professional if poor sleep lasts, affects your daily functioning, or is accompanied by breathing difficulties or significant mood changes."
+                  }
+                ],
+                "quote": "Rest is not a luxury; it is an essential part of wellbeing."
+              },
+              "stroke-warning-signs": {
+                "author": "Dr. Sarah Collins",
+                "readTime": "5 min read",
+                "sections": [
+                  {
+                    "title": "Act quickly when symptoms appear",
+                    "text": "A stroke is an emergency. Sudden facial drooping, arm weakness, speech difficulty, vision changes, or loss of balance require immediate emergency help.",
+                    "points": [
+                      "Note the time symptoms first appeared.",
+                      "Call emergency services rather than driving yourself.",
+                      "Do not wait to see if symptoms improve."
+                    ]
+                  },
+                  {
+                    "title": "Prevention starts with risk management",
+                    "text": "Your clinician can help manage blood pressure, diabetes, cholesterol, and other risk factors. Never delay urgent care for sudden neurological symptoms."
+                  }
+                ],
+                "quote": "When it comes to stroke symptoms, every minute matters."
+              }
             }
           }
         }
@@ -1276,19 +1994,28 @@
                 "id": "info-visit",
                 "icon": "location",
                 "title": "Visit us",
-                "lines": ["12 Health Avenue, Sector 7", "Noida, UP 201301"]
+                "lines": [
+                  "123 old street, New York",
+                  "New York, USA"
+                ]
               },
               {
                 "id": "info-call",
                 "icon": "phone",
                 "title": "Call us",
-                "lines": ["+91 98765 43210", "Emergency: 108 / 24x7"]
+                "lines": [
+                  "+1 00000 00000",
+                  "Emergency: 911 / 24x7"
+                ]
               },
               {
                 "id": "info-email",
                 "icon": "email",
                 "title": "Email us",
-                "lines": ["care@carenova.com", "appointments@carenova.com"]
+                "lines": [
+                  "info@example.com",
+                  "info@example.com"
+                ]
               }
             ],
             "form": {
@@ -1296,7 +2023,7 @@
               "nameLabel": "Name",
               "namePlaceholder": "Your name",
               "phoneLabel": "Phone",
-              "phonePlaceholder": "+91 00000 00000",
+              "phonePlaceholder": "+1 00000 00000",
               "emailLabel": "Email",
               "emailPlaceholder": "you@example.com",
               "messageLabel": "Message",
@@ -1305,8 +2032,12 @@
               "successMessage": "Thank you! Your message has been sent to our care team."
             },
             "map": {
-              "title": "CareNova Hospital Location Map",
-              "embedUrl": "https://www.google.com/maps?q=Sector+7+Noida+Uttar+Pradesh&output=embed"
+              "title": "CareNova Hospital Location",
+              "image": "/img13.webp",
+              "imageAlt": "CareNova hospital location",
+              "addressLabel": "2450 Wellness Avenue, Suite 200, Seattle, WA 98101",
+              "directionsLabel": "Get Directions",
+              "directionsHref": "/contact-us"
             }
           }
         }
@@ -1418,7 +2149,7 @@
               "fullNameLabel": "Full name *",
               "fullNamePlaceholder": "Enter your name",
               "phoneLabel": "Phone number *",
-              "phonePlaceholder": "+91 00000 00000",
+              "phonePlaceholder": "+1 00000 00000",
               "emailLabel": "Email address",
               "emailPlaceholder": "you@example.com",
               "departmentLabel": "Department",
@@ -1432,7 +2163,7 @@
                 "General Medicine"
               ],
               "preferredDateLabel": "Preferred date",
-              "preferredDatePlaceholder": "DD / MM / YYYY",
+              "preferredDatePlaceholder": "MM / DD / YYYY",
               "preferredTimeLabel": "Preferred time",
               "preferredTimePlaceholder": "Select time slot",
               "timeSlots": [
@@ -1470,8 +2201,8 @@
             },
             "quickContact": {
               "heading": "Prefer to talk now?",
-              "phone": "+91 98765 43210",
-              "email": "care@carenova.com",
+              "phone": "+1 00000 00000",
+              "email": "info@example.com",
               "hours": "Mon-Sat, 8 AM - 8 PM"
             }
           }
@@ -1533,7 +2264,7 @@
                   "slug": "staff-nurse-icu",
                   "title": "Staff Nurse - ICU",
                   "department": "Nursing",
-                  "location": "Noida",
+                  "location": "Seattle, WA",
                   "type": "Full-time"
                 },
                 {
@@ -1541,7 +2272,7 @@
                   "slug": "consultant-cardiologist",
                   "title": "Consultant Cardiologist",
                   "department": "Cardiology",
-                  "location": "Noida",
+                  "location": "Seattle, WA",
                   "type": "Full-time"
                 },
                 {
@@ -1549,7 +2280,7 @@
                   "slug": "lab-technician",
                   "title": "Lab Technician",
                   "department": "Diagnostics",
-                  "location": "Noida",
+                  "location": "Seattle, WA",
                   "type": "Full-time"
                 },
                 {
@@ -1557,7 +2288,7 @@
                   "slug": "front-office-executive",
                   "title": "Front Office Executive",
                   "department": "Administration",
-                  "location": "Noida",
+                  "location": "Seattle, WA",
                   "type": "Full-time"
                 },
                 {
@@ -1565,7 +2296,7 @@
                   "slug": "resident-medical-officer",
                   "title": "Resident Medical Officer",
                   "department": "General Medicine",
-                  "location": "Noida",
+                  "location": "Seattle, WA",
                   "type": "Contract"
                 },
                 {
@@ -1573,7 +2304,7 @@
                   "slug": "physiotherapist",
                   "title": "Physiotherapist",
                   "department": "Rehabilitation",
-                  "location": "Noida",
+                  "location": "Seattle, WA",
                   "type": "Part-time"
                 }
               ]
@@ -1604,6 +2335,278 @@
                   "description": "Offer, joining and induction."
                 }
               ]
+            },
+            "careerDetails": {
+              "staff-nurse-icu": {
+                "overview": "Join our critical-care team to provide attentive, evidence-based nursing support to patients in the intensive care unit.",
+                "experience": "3+ years in critical-care nursing",
+                "responsibilities": [
+                  "Monitor patients and promptly report clinical changes.",
+                  "Administer care and medication in line with approved protocols.",
+                  "Coordinate with doctors, nurses, and families.",
+                  "Maintain accurate records and safe clinical environments."
+                ],
+                "requirements": [
+                  "BSN or ADN with an active RN license.",
+                  "Relevant ICU experience and strong clinical judgement.",
+                  "Clear communication and a collaborative approach."
+                ],
+                "application": {
+                  "highlights": [
+                    {
+                      "label": "Department",
+                      "value": "Nursing"
+                    },
+                    {
+                      "label": "Location",
+                      "value": "Seattle, WA"
+                    },
+                    {
+                      "label": "Experience",
+                      "value": "3+ years in critical-care nursing"
+                    },
+                    {
+                      "label": "Employment type",
+                      "value": "Full-time"
+                    }
+                  ]
+                }
+              },
+              "consultant-cardiologist": {
+                "overview": "CareNova is seeking a patient-focused cardiologist to join its multidisciplinary heart-care service and support high-quality consultation and treatment.",
+                "experience": "5+ years after Cardiology fellowship / board certification",
+                "responsibilities": [
+                  "Assess patients and develop evidence-based care plans.",
+                  "Coordinate diagnostic and interventional pathways.",
+                  "Collaborate with emergency and inpatient teams.",
+                  "Support patient education and clinical quality initiatives."
+                ],
+                "requirements": [
+                  "DM or DrNB in Cardiology with recognized state licensure.",
+                  "Experience managing a broad range of cardiac conditions.",
+                  "Strong communication and team leadership skills."
+                ],
+                "application": {
+                  "highlights": [
+                    {
+                      "label": "Department",
+                      "value": "Cardiology"
+                    },
+                    {
+                      "label": "Location",
+                      "value": "Seattle, WA"
+                    },
+                    {
+                      "label": "Experience",
+                      "value": "5+ years after Cardiology fellowship / board certification"
+                    },
+                    {
+                      "label": "Employment type",
+                      "value": "Full-time"
+                    }
+                  ]
+                }
+              },
+              "lab-technician": {
+                "overview": "Support accurate, timely diagnostic services by preparing samples, operating laboratory equipment, and following rigorous quality and safety standards.",
+                "experience": "2+ years in a clinical laboratory",
+                "responsibilities": [
+                  "Receive, label, and process specimens accurately.",
+                  "Perform assigned tests and document results.",
+                  "Maintain equipment and follow quality-control procedures.",
+                  "Apply infection-control and laboratory safety standards."
+                ],
+                "requirements": [
+                  "Diploma or degree in Medical Laboratory Technology.",
+                  "Working knowledge of laboratory procedures and safety.",
+                  "Careful record keeping and attention to detail."
+                ],
+                "application": {
+                  "highlights": [
+                    {
+                      "label": "Department",
+                      "value": "Diagnostics"
+                    },
+                    {
+                      "label": "Location",
+                      "value": "Seattle, WA"
+                    },
+                    {
+                      "label": "Experience",
+                      "value": "2+ years in a clinical laboratory"
+                    },
+                    {
+                      "label": "Employment type",
+                      "value": "Full-time"
+                    }
+                  ]
+                }
+              },
+              "front-office-executive": {
+                "overview": "Help patients and visitors feel welcomed while coordinating reception, appointments, and clear communication across the hospital.",
+                "experience": "1+ year in reception or customer service",
+                "responsibilities": [
+                  "Welcome visitors and direct them to the right service.",
+                  "Manage appointment enquiries and registration details.",
+                  "Coordinate with clinical and administrative teams.",
+                  "Handle patient information with care and discretion."
+                ],
+                "requirements": [
+                  "Graduate qualification or equivalent experience.",
+                  "Strong spoken communication and basic computer skills.",
+                  "A helpful, organised, patient-first approach."
+                ],
+                "application": {
+                  "highlights": [
+                    {
+                      "label": "Department",
+                      "value": "Administration"
+                    },
+                    {
+                      "label": "Location",
+                      "value": "Seattle, WA"
+                    },
+                    {
+                      "label": "Experience",
+                      "value": "1+ year in reception or customer service"
+                    },
+                    {
+                      "label": "Employment type",
+                      "value": "Full-time"
+                    }
+                  ]
+                }
+              },
+              "resident-medical-officer": {
+                "overview": "Work with clinical teams to support safe day-to-day medical care, timely assessment, and effective coordination across inpatient services.",
+                "experience": "2+ years of hospital experience preferred",
+                "responsibilities": [
+                  "Assess patients and escalate urgent clinical concerns.",
+                  "Coordinate care with consultants and nursing teams.",
+                  "Maintain clear, timely clinical documentation.",
+                  "Support safe handovers and continuity of care."
+                ],
+                "requirements": [
+                  "MD (or equivalent) with an active state medical license.",
+                  "Sound clinical assessment and communication skills.",
+                  "Availability for rostered shifts and emergency response."
+                ],
+                "application": {
+                  "highlights": [
+                    {
+                      "label": "Department",
+                      "value": "General Medicine"
+                    },
+                    {
+                      "label": "Location",
+                      "value": "Seattle, WA"
+                    },
+                    {
+                      "label": "Experience",
+                      "value": "2+ years of hospital experience preferred"
+                    },
+                    {
+                      "label": "Employment type",
+                      "value": "Contract"
+                    }
+                  ]
+                }
+              },
+              "physiotherapist": {
+                "overview": "Help patients improve movement, function, and confidence through individualised rehabilitation plans and supportive coaching.",
+                "experience": "2+ years in a clinical or rehabilitation setting",
+                "responsibilities": [
+                  "Assess mobility and agree measurable recovery goals.",
+                  "Deliver evidence-based therapy and exercise programmes.",
+                  "Track progress and adapt treatment plans.",
+                  "Educate patients and caregivers on safe home exercises."
+                ],
+                "requirements": [
+                  "Bachelor's or Master's degree in Physiotherapy.",
+                  "Current state licensure/certification where applicable.",
+                  "Empathy, clear communication, and collaborative practice."
+                ],
+                "application": {
+                  "highlights": [
+                    {
+                      "label": "Department",
+                      "value": "Rehabilitation"
+                    },
+                    {
+                      "label": "Location",
+                      "value": "Seattle, WA"
+                    },
+                    {
+                      "label": "Experience",
+                      "value": "2+ years in a clinical or rehabilitation setting"
+                    },
+                    {
+                      "label": "Employment type",
+                      "value": "Part-time"
+                    }
+                  ]
+                }
+              }
+            },
+            "applicationForm": {
+              "badge": "Apply for this role",
+              "title": "Start your application",
+              "description": "Share your details and attach your resume. Our hiring team will review your application and get back to you.",
+              "submitLabel": "Submit Application",
+              "note": "Online application delivery is not connected yet. Your details have not been sent.",
+              "fields": {
+                "fullName": {
+                  "label": "Full name",
+                  "placeholder": "Enter your full name"
+                },
+                "email": {
+                  "label": "Email address",
+                  "placeholder": "name@example.com"
+                },
+                "phone": {
+                  "label": "Phone number",
+                  "placeholder": "+1 00000 00000"
+                },
+                "experience": {
+                  "label": "Years of experience",
+                  "placeholder": "e.g. 3 years"
+                },
+                "currentLocation": {
+                  "label": "Current location",
+                  "placeholder": "City, State"
+                },
+                "noticePeriod": {
+                  "label": "Notice period",
+                  "placeholder": "e.g. 30 days / Immediate"
+                },
+                "expectedSalary": {
+                  "label": "Expected salary (optional)",
+                  "placeholder": "e.g. $120,000 per year"
+                },
+                "linkedin": {
+                  "label": "LinkedIn profile (optional)",
+                  "placeholder": "/contact-us"
+                },
+                "resume": {
+                  "label": "Upload your resume",
+                  "hint": "PDF, DOC, or DOCX"
+                },
+                "coverLetter": {
+                  "label": "Cover letter / message",
+                  "placeholder": "Tell us why you are a great fit for this role..."
+                }
+              }
+            },
+            "detailsLabels": {
+              "backLabel": "All openings",
+              "overviewTitle": "Job Overview",
+              "responsibilitiesTitle": "Key Responsibilities",
+              "requirementsTitle": "Requirements",
+              "deptLabel": "Department",
+              "locationLabel": "Location",
+              "experienceLabel": "Experience",
+              "typeLabel": "Employment Type",
+              "heroBadge": "CareNova Careers"
             }
           }
         }
@@ -1661,7 +2664,7 @@
               "fullNameLabel": "Full Name *",
               "fullNamePlaceholder": "Enter full name",
               "phoneLabel": "Phone Number *",
-              "phonePlaceholder": "+91 00000 00000",
+              "phonePlaceholder": "+1 00000 00000",
               "emailLabel": "Email Address",
               "emailPlaceholder": "you@example.com",
               "specialtyLabel": "Select Specialty *",
@@ -1675,10 +2678,10 @@
               ],
               "doctorLabel": "Select Doctor *",
               "doctors": [
-                "Dr. Aranya Sen (Senior Cardiologist)",
-                "Dr. Rohan Mehta (Consultant Physician)",
-                "Dr. Kavita Nair (Senior Pediatrician)",
-                "Dr. Vikram Kapoor (Orthopedic Specialist)"
+                "Dr. Amanda Scott (Senior Cardiologist)",
+                "Dr. Ryan Mitchell (Consultant Physician)",
+                "Dr. Katherine Nelson (Senior Pediatrician)",
+                "Dr. Victor Carter (Orthopedic Specialist)"
               ],
               "preferredDateLabel": "Preferred Date *",
               "timeSlotLabel": "Preferred Time Slot *",

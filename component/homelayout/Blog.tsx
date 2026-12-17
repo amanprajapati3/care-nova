@@ -1,29 +1,43 @@
-"use client";
+﻿"use client";
 
-import { useState } from "react";
+import Image from "next/image";
+
+import { Suspense, useEffect, useState } from "react";
 import Link from "next/link";
+import { useSearchParams } from "next/navigation";
 import { FiArrowRight, FiCalendar, FiChevronDown } from "react-icons/fi";
 import { site, type HealthcareBlogData, type SectionProps } from "@/data";
 
-export default function Blog({
+type BlogProps = SectionProps<HealthcareBlogData> & {
+  limit?: number;
+  showMoreButton?: boolean;
+  showFilters?: boolean;
+  initialCategory?: string;
+};
+
+function BlogContent({
   data,
   className = "",
   limit,
   showMoreButton = true,
   showFilters = false,
-}: SectionProps<HealthcareBlogData> & {
-  limit?: number;
-  showMoreButton?: boolean;
-  showFilters?: boolean;
-}) {
+  initialCategory = "All",
+}: BlogProps) {
   const content = data ?? site.blog;
-  const [activeCategory, setActiveCategory] = useState("All");
+  const searchParams = useSearchParams();
+  const categoryFromUrl = searchParams.get("category") || initialCategory;
+  const [activeCategory, setActiveCategory] = useState(categoryFromUrl);
+
+  useEffect(() => {
+    setActiveCategory(categoryFromUrl);
+  }, [categoryFromUrl]);
 
   const categories = ["All", ...Array.from(new Set(content.blogs.map((b) => b.category)))];
+  const safeCategory = categories.includes(activeCategory) ? activeCategory : "All";
   const filtered =
-    activeCategory === "All"
+    safeCategory === "All"
       ? content.blogs
-      : content.blogs.filter((b) => b.category === activeCategory);
+      : content.blogs.filter((b) => b.category === safeCategory);
   const blogs = typeof limit === "number" ? filtered.slice(0, limit) : filtered;
 
   return (
@@ -51,7 +65,7 @@ export default function Blog({
               </label>
               <select
                 id="blog-filter"
-                value={activeCategory}
+                value={safeCategory}
                 onChange={(e) => setActiveCategory(e.target.value)}
                 className="h-12 w-full appearance-none rounded-lg border border-[#d8e8ec] bg-white px-4 pr-10 text-[15px] font-medium text-[#0b2545] outline-none transition-colors focus:border-[#0c7a86] focus:ring-2 focus:ring-[#0c7a86]/10"
               >
@@ -66,7 +80,7 @@ export default function Blog({
 
             <div className="hidden flex-wrap justify-center gap-3 md:flex">
               {categories.map((cat) => {
-                const active = cat === activeCategory;
+                const active = cat === safeCategory;
                 return (
                   <button
                     key={cat}
@@ -93,10 +107,12 @@ export default function Blog({
               className="group flex h-full flex-col overflow-hidden rounded-2xl border border-[#d8e8ec] bg-white transition-all duration-300 hover:-translate-y-1.5 hover:border-[#0c7a86]/40 hover:shadow-[0_18px_40px_rgba(12,122,134,0.12)]"
             >
               <Link href={blog.href} className="relative block aspect-[4/3] overflow-hidden bg-[#e6f4f5]">
-                <img
+                <Image
                   src={blog.image}
                   alt={blog.imageAlt}
-                  className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                  fill
+                  sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw"
+                  className="object-cover transition-transform duration-500 group-hover:scale-105"
                   onError={(e) => (e.currentTarget.style.display = "none")}
                 />
                 <span className="absolute left-4 top-4 rounded-full bg-white/95 px-3 py-1 text-[11px] font-bold uppercase tracking-[0.08em] text-[#0c7a86] shadow-sm">
@@ -138,5 +154,13 @@ export default function Blog({
         )}
       </div>
     </section>
+  );
+}
+
+export default function Blog(props: BlogProps) {
+  return (
+    <Suspense fallback={null}>
+      <BlogContent {...props} />
+    </Suspense>
   );
 }

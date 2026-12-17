@@ -1,5 +1,7 @@
 "use client";
 
+import Image from "next/image";
+
 import Link from "next/link";
 import { FiArrowRight, FiCheck, FiHeart, FiShield } from "react-icons/fi";
 import { FaStar } from "react-icons/fa";
@@ -99,12 +101,7 @@ export default function Banner({
               className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-[40%] text-[110px] text-white/35 sm:text-[130px]"
               strokeWidth={1.6}
             />
-            <img
-              src={banner.heroImage}
-              alt={banner.heroImageAlt}
-              className="absolute inset-0 h-full w-full object-cover"
-              onError={(e) => (e.currentTarget.style.display = "none")}
-            />
+            <Image src={banner.heroImage} alt={banner.heroImageAlt} fill priority sizes="(min-width: 1024px) 460px, 100vw" className="object-cover" onError={(e) => (e.currentTarget.style.display = "none")} />
           </div>
 
           {/* Rating card */}

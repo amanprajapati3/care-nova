@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useState, type FormEvent } from "react";
 import { FiArrowRight, FiCheck, FiClock, FiMail, FiPhone } from "react-icons/fi";
 import { site, type HealthcareEnquiryData, type SectionProps } from "@/data";
@@ -283,7 +284,15 @@ export default function Enquiry({
                   {formState.agreed && <FiCheck className="h-3 w-3 stroke-[3]" />}
                 </span>
                 <span className="text-[12.5px] text-[#546a7f]">
-                  {content.form.consentText}
+                  I agree to the{" "}
+                  <Link href="/terms" className="font-medium text-[#0c7a86] hover:underline">
+                    Terms &amp; Conditions
+                  </Link>{" "}
+                  and{" "}
+                  <Link href="/privacy" className="font-medium text-[#0c7a86] hover:underline">
+                    Privacy Policy
+                  </Link>
+                  .
                 </span>
               </label>
 

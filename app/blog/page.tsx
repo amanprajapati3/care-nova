@@ -1,6 +1,8 @@
-import BannerBreadcrumb from "@/component/common/Breadcrumb";
+﻿import BannerBreadcrumb from "@/component/common/Breadcrumb";
+import CtaBanner from "@/component/common/CtaBanner";
 import Blog from "@/component/homelayout/Blog";
 import { site } from "@/data";
+import { Suspense } from "react";
 
 export const metadata = {
   title: "Blog | Care Nova",
@@ -19,7 +21,10 @@ export default function BlogPage() {
         image={bc.image}
         imageAlt={bc.imageAlt}
       />
-      <Blog showMoreButton={false} showFilters={true} />
+      <Suspense>
+        <Blog showMoreButton={false} showFilters={true} />
+      </Suspense>
+      <CtaBanner/>
     </main>
   );
 }

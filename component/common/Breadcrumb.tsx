@@ -1,9 +1,16 @@
 "use client";
 
+import Image from "next/image";
+
 import Link from "next/link";
 import { FiArrowRight, FiChevronRight } from "react-icons/fi";
 
 export interface BannerBreadcrumbButton {
+  label: string;
+  href: string;
+}
+
+export interface BannerBreadcrumbCrumb {
   label: string;
   href: string;
 }
@@ -15,6 +22,7 @@ export interface BannerBreadcrumbProps {
   homeLabel?: string;
   homeHref?: string;
   current: string;
+  parent?: BannerBreadcrumbCrumb;
   image: string;
   imageAlt?: string;
   button?: BannerBreadcrumbButton;
@@ -28,6 +36,7 @@ export default function BannerBreadcrumb({
   homeLabel = "Home",
   homeHref = "/",
   current,
+  parent,
   image,
   imageAlt = title,
   button,
@@ -55,10 +64,10 @@ export default function BannerBreadcrumb({
       <div className="relative mx-auto flex min-h-[300px] max-w-[1440px] flex-col justify-between lg:min-h-[365px] lg:flex-row lg:items-center">
         {/* Left Content Column */}
         <div className="relative z-20 w-full px-5 py-9 sm:px-8 md:px-12 lg:w-[48%] lg:py-11 lg:pl-[7.5%] lg:pr-6">
-          {/* Breadcrumb: Home > Current */}
+          {/* Breadcrumb: Home > Parent > Current */}
           <nav
             aria-label="Breadcrumb"
-            className="mb-4 flex items-center gap-2 text-[13.5px] font-semibold text-[#18334e]"
+            className="mb-4 flex flex-wrap items-center gap-2 text-[13.5px] font-semibold text-[#18334e]"
           >
             <Link
               href={homeHref}
@@ -67,6 +76,17 @@ export default function BannerBreadcrumb({
               {homeLabel}
             </Link>
             <FiChevronRight className="text-xs text-[#2b547e]" />
+            {parent && (
+              <>
+                <Link
+                  href={parent.href}
+                  className="transition-colors duration-200 hover:text-[#0c7a86]"
+                >
+                  {parent.label}
+                </Link>
+                <FiChevronRight className="text-xs text-[#2b547e]" />
+              </>
+            )}
             <span className="font-bold text-[#072238]">{current}</span>
           </nav>
 
@@ -92,11 +112,7 @@ export default function BannerBreadcrumb({
         {/* Right Image & Curved Shapes */}
         <div className="relative  h-[240px] w-full overflow-hidden sm:h-[295px] lg:absolute lg:inset-y-0 lg:right-0 lg:h-full lg:w-[57%]">
           {/* Base Image */}
-          <img
-            src={image}
-            alt={imageAlt}
-            className="h-full w-full object-cover object-center"
-          />
+          <Image src={image} alt={imageAlt} fill priority sizes="(min-width: 1024px) 57vw, 100vw" className="object-cover object-center" />
 
           {/* Subtle cyan/teal atmospheric tint on the right visual */}
           <div

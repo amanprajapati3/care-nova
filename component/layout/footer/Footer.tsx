@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import {
   FiFacebook,
@@ -82,11 +83,7 @@ export default function Footer({
           {/* Brand */}
           <div className="sm:col-span-1 lg:col-span-1">
             <Link href="/" className="inline-block">
-              <img
-                src={content.logoImage}
-                alt={content.siteName}
-                className="h-[52px] w-auto object-contain"
-              />
+              <Image src={content.logoImage} alt={content.siteName} width={180} height={52} className="h-[52px] w-auto object-contain" />
             </Link>
             <p className="mt-5 max-w-[290px] text-[15px] leading-[25px] text-white/75">
               {content.desc}
