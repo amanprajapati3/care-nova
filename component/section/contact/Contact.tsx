@@ -1,6 +1,5 @@
 "use client";
 
-import Image from "next/image";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useState, type FormEvent } from "react";
@@ -13,12 +12,18 @@ type ContactInfoCard = HealthcareContactData["infoCards"][number];
 function renderInfoIcon(icon: ContactInfoCard["icon"]) {
   switch (icon) {
     case "phone":
-      return <FiPhone className="h-5 w-5 text-[#0c7a86] group-hover:text-[#e6f4f5] md:h-8 lg:w-8" />;
+      return (
+        <FiPhone className="h-5 w-5 text-[#0c7a86] group-hover:text-[#e6f4f5] md:h-8 lg:w-8" />
+      );
     case "email":
-      return <FiMail className="h-5 w-5 text-[#0c7a86] group-hover:text-[#e6f4f5] md:h-8 lg:w-8" />;
+      return (
+        <FiMail className="h-5 w-5 text-[#0c7a86] group-hover:text-[#e6f4f5] md:h-8 lg:w-8" />
+      );
     case "location":
     default:
-      return <FiMapPin className="h-5 w-5 text-[#0c7a86] group-hover:text-[#e6f4f5] md:h-8 lg:w-8" />;
+      return (
+        <FiMapPin className="h-5 w-5 text-[#0c7a86] group-hover:text-[#e6f4f5] md:h-8 lg:w-8" />
+      );
   }
 }
 
@@ -41,6 +46,16 @@ export default function Contact({
     e.preventDefault();
     router.push("/thank-you");
   };
+
+  const mapConfig = content.map as Record<string, string | undefined>;
+  const mapQuery = encodeURIComponent(
+    mapConfig.addressLabel ||
+      mapConfig.title ||
+      "2450 Wellness Avenue, Suite 200, Seattle, WA 98101"
+  );
+  const mapSrc =
+    mapConfig.embedUrl ||
+    `https://www.google.com/maps?q=${mapQuery}&output=embed`;
 
   return (
     <section
@@ -90,7 +105,7 @@ export default function Contact({
           ))}
         </div>
 
-        {/* Bottom Split: Left Form, Right Google Map Only */}
+        {/* Bottom Split: Left Form, Right Real Google Map */}
         <div className="mt-6 grid grid-cols-1 items-stretch gap-6 lg:mt-7 lg:grid-cols-2 lg:gap-7">
           {/* Left: Send us a message Form */}
           <ScrollReveal
@@ -222,7 +237,9 @@ export default function Contact({
                         : "border-[#c7dce1] bg-white"
                     }`}
                   >
-                    {formState.agreed && <FiCheck className="h-3 w-3 stroke-[3]" />}
+                    {formState.agreed && (
+                      <FiCheck className="h-3 w-3 stroke-[3]" />
+                    )}
                   </span>
                   <span className="text-[12.5px] text-[#546a7f]">
                     {(content.form as any).consentPrefix}{" "}
@@ -254,7 +271,7 @@ export default function Contact({
             </div>
           </ScrollReveal>
 
-          {/* Right: Location (local image) */}
+          {/* Right: Real Google Map */}
           <ScrollReveal
             direction="right"
             distance={26}
@@ -262,28 +279,15 @@ export default function Contact({
             duration={700}
             className="h-full"
           >
-            <div className="relative h-[340px] w-full overflow-hidden rounded-[20px] border border-[#e3eff2] bg-[#eef7f8] shadow-[0_10px_28px_rgba(6,24,44,0.04)] sm:h-[400px] lg:h-full lg:min-h-full">
-              <Image
-                src={(content.map as any).image}
-                alt={(content.map as any).imageAlt || content.map.title}
-                fill
-                sizes="(min-width: 1024px) 50vw, 100vw"
-                className="object-cover"
+            <div className="h-full min-h-[380px] w-full overflow-hidden rounded-[20px] border border-[#e3eff2] bg-[#eef7f8] shadow-[0_10px_28px_rgba(6,24,44,0.04)] sm:min-h-[440px]">
+              <iframe
+                title={content.map.title || "Google Map Location"}
+                src={mapSrc}
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+                allowFullScreen
+                className="h-full min-h-[380px] w-full border-0 sm:min-h-[440px] lg:h-full"
               />
-              <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#0b2545]/85 via-[#0b2545]/35 to-transparent p-5 sm:p-6">
-                <p className="text-[12px] font-bold uppercase tracking-[0.14em] text-white/80">
-                  {content.map.title}
-                </p>
-                <p className="mt-2 text-[16px] font-semibold leading-relaxed text-white">
-                  {(content.map as any).addressLabel}
-                </p>
-                <a
-                  href={(content.map as any).directionsHref || "/contact-us"}
-                  className="mt-4 inline-flex h-11 items-center rounded-lg bg-[#0c7a86] px-5 text-[14px] font-semibold text-white transition-colors hover:bg-[#09646e]"
-                >
-                  {(content.map as any).directionsLabel || "Get Directions"}
-                </a>
-              </div>
             </div>
           </ScrollReveal>
         </div>

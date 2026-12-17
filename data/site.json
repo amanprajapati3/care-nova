@@ -195,10 +195,7 @@
             "contact": {
               "title": "Contact",
               "addressLabel": "Visit Us",
-              "address": [
-                "123 old street, New York",
-                "New York, USA"
-              ],
+              "address": ["123 old street, New York", "New York, USA"],
               "phoneLabel": "Call Us",
               "phone": {
                 "label": "+1 00000 00000",
@@ -803,7 +800,7 @@
                 "buttonLabel": "View Details",
                 "experiencePrefix": "EXP",
                 "social": [
-                   {
+                  {
                     "name": "facebook",
                     "href": "https://www.facebook.com"
                   },
@@ -893,7 +890,7 @@
                 "buttonLabel": "View Details",
                 "experiencePrefix": "EXP",
                 "social": [
-                   {
+                  {
                     "name": "facebook",
                     "href": "https://www.facebook.com"
                   },
@@ -2047,28 +2044,19 @@
                 "id": "info-visit",
                 "icon": "location",
                 "title": "Visit us",
-                "lines": [
-                  "123 old street, New York",
-                  "New York, USA"
-                ]
+                "lines": ["123 old street, New York", "New York, USA"]
               },
               {
                 "id": "info-call",
                 "icon": "phone",
                 "title": "Call us",
-                "lines": [
-                  "+1 00000 00000",
-                  "Emergency: 911 / 24x7"
-                ]
+                "lines": ["+1 00000 00000", "Emergency: 911 / 24x7"]
               },
               {
                 "id": "info-email",
                 "icon": "email",
                 "title": "Email us",
-                "lines": [
-                  "info@example.com",
-                  "info@example.com"
-                ]
+                "lines": ["info@example.com", "info@example.com"]
               }
             ],
             "form": {
@@ -2093,11 +2081,10 @@
             },
             "map": {
               "title": "CareNova Hospital Location",
-              "image": "/img13.webp",
-              "imageAlt": "CareNova hospital location",
               "addressLabel": "2450 Wellness Avenue, Suite 200, Seattle, WA 98101",
+              "embedUrl": "https://www.google.com/maps?q=2450+Wellness+Avenue,+Suite+200,+Seattle,+WA+98101&output=embed",
               "directionsLabel": "Get Directions",
-              "directionsHref": "/contact-us"
+              "directionsHref": "https://www.google.com/maps/search/?api=1&query=2450+Wellness+Avenue,+Suite+200,+Seattle,+WA+98101"
             },
             "page": {
               "metadataTitle": "Contact Us | Care Nova",
