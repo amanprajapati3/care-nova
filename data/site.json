@@ -68,7 +68,7 @@
               },
               {
                 "label": "About",
-                "href": "/about-us",
+                "href": "#",
                 "children": [
                   {
                     "label": "About Us",
@@ -140,6 +140,10 @@
               {
                 "title": "Quick Links",
                 "links": [
+                  {
+                    "label": "Departments",
+                    "href": "/departments"
+                  },
                   {
                     "label": "Testimonial",
                     "href": "/testimonial"
@@ -455,7 +459,6 @@
             "breadcrumb": {
               "title": "Our Departments",
               "highlightedWord": "Departments",
-              "description": "Comprehensive, specialised care across major medical departments under one roof.",
               "current": "Departments",
               "image": "/img4.webp",
               "imageAlt": "CareNova hospital department"
@@ -653,7 +656,6 @@
             "breadcrumb": {
               "title": "About CareNova",
               "highlightedWord": "CareNova",
-              "description": "Compassionate, patient-first healthcare backed by experienced specialists and modern technology.",
               "current": "About Us",
               "image": "/img3.webp",
               "imageAlt": "CareNova hospital care team"
@@ -917,7 +919,6 @@
             "breadcrumb": {
               "title": "Our Expert Doctors",
               "highlightedWord": "Doctors",
-              "description": "Meet our experienced specialists dedicated to your health and well-being.",
               "current": "Doctors",
               "image": "/img5.webp",
               "imageAlt": "CareNova doctors"
@@ -1424,7 +1425,6 @@
             "breadcrumb": {
               "title": "Patient Testimonials",
               "highlightedWord": "Testimonials",
-              "description": "Real stories from patients and families who trusted CareNova with their care.",
               "current": "Testimonials",
               "image": "/img6.webp",
               "imageAlt": "Happy patient at CareNova"
@@ -1536,7 +1536,6 @@
             "breadcrumb": {
               "title": "Why Choose CareNova",
               "highlightedWord": "CareNova",
-              "description": "Discover what makes our care different ? expert doctors, advanced technology, and a compassionate approach.",
               "current": "Why Choose Us",
               "image": "/img3.webp",
               "imageAlt": "Doctor consulting a patient"
@@ -1615,7 +1614,6 @@
             "breadcrumb": {
               "title": "Mission & Vision",
               "highlightedWord": "Vision",
-              "description": "Guided by purpose and driven by care ? learn what inspires our team every day.",
               "current": "Mission & Vision",
               "image": "/img3.webp",
               "imageAlt": "CareNova hospital"
@@ -1734,7 +1732,6 @@
             "breadcrumb": {
               "title": "Health Insights & News",
               "highlightedWord": "Insights",
-              "description": "Expert advice, wellness tips, and the latest updates from our medical team.",
               "current": "Blog",
               "image": "/img6.webp",
               "imageAlt": "Healthcare blog and wellness"
@@ -1919,7 +1916,6 @@
             "breadcrumb": {
               "title": "Our Medical Gallery",
               "highlightedWord": "Gallery",
-              "description": "Explore our modern facilities, specialist departments, advanced diagnostic equipment, and community health initiatives.",
               "homeLabel": "Home",
               "homeHref": "/",
               "current": "Gallery",
@@ -2037,7 +2033,6 @@
             "breadcrumb": {
               "title": "Contact Our Care Team",
               "highlightedWord": "Care Team",
-              "description": "Reach out for appointments, specialist referrals, health inquiries, or 24x7 emergency assistance.",
               "homeLabel": "Home",
               "homeHref": "/",
               "current": "Contact Us",
@@ -2117,7 +2112,6 @@
             "breadcrumb": {
               "title": "Frequently Asked Questions",
               "highlightedWord": "Questions",
-              "description": "Find quick answers about appointments, insurance coverage, lab reports, visiting hours, and emergency care.",
               "homeLabel": "Home",
               "homeHref": "/",
               "current": "FAQ",
@@ -2202,7 +2196,6 @@
             "breadcrumb": {
               "title": "Send An Enquiry",
               "highlightedWord": "Enquiry",
-              "description": "Share your preferred department, visit slot, or care question and our patient coordination team will reach out promptly.",
               "homeLabel": "Home",
               "homeHref": "/",
               "current": "Enquiry",
@@ -2294,7 +2287,6 @@
             "breadcrumb": {
               "title": "Careers At CareNova",
               "highlightedWord": "CareNova",
-              "description": "Join a compassionate, patient-first medical team dedicated to clinical excellence, innovation, and lifelong learning.",
               "homeLabel": "Home",
               "homeHref": "/",
               "current": "Careers",
@@ -2697,7 +2689,6 @@
             "breadcrumb": {
               "title": "Book An Appointment",
               "highlightedWord": "Appointment",
-              "description": "Schedule a visit with our specialist doctors in just a few clicks with instant slot selection.",
               "homeLabel": "Home",
               "homeHref": "/",
               "current": "Appointment",
@@ -2791,7 +2782,6 @@
               "breadcrumb": {
                 "title": "Terms & Conditions",
                 "highlightedWord": "Conditions",
-                "description": "Please read these terms carefully before using CareNova appointments, patient portals, or healthcare services.",
                 "homeLabel": "Home",
                 "homeHref": "/",
                 "current": "Terms & Conditions",
@@ -2833,7 +2823,6 @@
               "breadcrumb": {
                 "title": "Privacy Policy",
                 "highlightedWord": "Privacy",
-                "description": "How CareNova collects, protects, uses, and safeguards your personal and health-related information.",
                 "homeLabel": "Home",
                 "homeHref": "/",
                 "current": "Privacy Policy",

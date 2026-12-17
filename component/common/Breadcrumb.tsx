@@ -18,7 +18,6 @@ export interface BannerBreadcrumbCrumb {
 export interface BannerBreadcrumbProps {
   title: string;
   highlightedWord?: string;
-  description?: string;
   homeLabel?: string;
   homeHref?: string;
   current: string;
@@ -32,7 +31,6 @@ export interface BannerBreadcrumbProps {
 export default function BannerBreadcrumb({
   title,
   highlightedWord,
-  description,
   homeLabel = "Home",
   homeHref = "/",
   current,

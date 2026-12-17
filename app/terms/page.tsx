@@ -10,7 +10,6 @@ export default function TermsPage() {
       <BannerBreadcrumb
         title={bc.title}
         highlightedWord={bc.highlightedWord}
-        description={bc.description}
         homeLabel={bc.homeLabel}
         homeHref={bc.homeHref}
         current={bc.current}

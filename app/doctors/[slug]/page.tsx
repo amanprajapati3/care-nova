@@ -40,7 +40,6 @@ export default async function DoctorDetailsPage({ params }: RouteProps) {
       <BannerBreadcrumb
         title={doctor.name}
         highlightedWord={doctor.name.split(" ").slice(-1)[0]}
-        description={doctor.specialty}
         homeLabel={(bc as any).homeLabel ?? "Home"}
         homeHref={(bc as any).homeHref ?? "/"}
         parent={{ label: details?.parentLabel ?? bc.current, href: "/doctors" }}

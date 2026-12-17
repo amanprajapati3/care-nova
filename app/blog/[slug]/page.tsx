@@ -46,7 +46,6 @@ async function BlogDetailsContent({ params }: RouteProps) {
       <BannerBreadcrumb
         title={blog.title}
         highlightedWord={blog.category.split(" ")[0] || "Insights"}
-        description={blog.desc}
         homeLabel={(bc as any).homeLabel ?? "Home"}
         homeHref={(bc as any).homeHref ?? "/"}
         parent={{ label: details?.parentLabel ?? bc.current, href: "/blog" }}

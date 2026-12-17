@@ -15,7 +15,6 @@ export default function TestimonialPage() {
       <BannerBreadcrumb
         title={bc.title}
         highlightedWord={bc.highlightedWord}
-        description={bc.description}
         current={bc.current}
         image={bc.image}
         imageAlt={bc.imageAlt}

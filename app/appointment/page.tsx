@@ -12,7 +12,6 @@ export default function AppointmentPage() {
         <BannerBreadcrumb
           title={bc.title}
           highlightedWord={bc.highlightedWord}
-          description={bc.description}
           homeLabel={bc.homeLabel}
           homeHref={bc.homeHref}
           current={bc.current}

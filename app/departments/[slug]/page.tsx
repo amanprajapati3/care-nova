@@ -38,7 +38,6 @@ export default async function DepartmentDetailsPage({ params }: RouteProps) {
       <BannerBreadcrumb
         title={`${department.title} Department`}
         highlightedWord="Department"
-        description={department.desc}
         homeLabel={(bc as any).homeLabel ?? "Home"}
         homeHref={(bc as any).homeHref ?? "/"}
         parent={{ label: details?.parentLabel ?? bc.current, href: "/departments" }}

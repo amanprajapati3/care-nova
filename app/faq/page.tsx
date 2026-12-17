@@ -17,7 +17,6 @@ export default function FaqPage() {
       <BannerBreadcrumb
         title={bc.title}
         highlightedWord={bc.highlightedWord}
-        description={bc.description}
         homeLabel={bc.homeLabel}
         homeHref={bc.homeHref}
         current={bc.current}
