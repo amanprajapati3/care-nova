@@ -38,7 +38,6 @@ export default async function CareerDetailsPage({ params }: RouteProps) {
       <BannerBreadcrumb
         title={job.title}
         highlightedWord={job.title.split(" ").slice(0, 2).join(" ")}
-        description={content.overview}
         homeLabel={bc.homeLabel ?? "Home"}
         homeHref={bc.homeHref ?? "/"}
         parent={{ label: bc.current, href: "/careers" }}
