@@ -50,28 +50,38 @@ export default function Banner({
           duration={700}
         >
           <div>
-            <ScrollReveal direction="up" distance={16} delay={80} threshold={0.01}>
-              <span className="animate-float-badge inline-flex items-center gap-2 rounded-full border border-[#d6e6ea] bg-white px-4 py-2 text-[13px] font-semibold text-[#0c7a86] shadow-[0_8px_24px_rgba(12,122,134,0.08)] sm:text-[13.5px]">
-                <FiShield className="text-[15px]" />
-                {banner.badge.label}
-              </span>
-            </ScrollReveal>
-
-            <ScrollReveal direction="up" distance={22} delay={160} threshold={0.01}>
-              <h1 className="mt-7 max-w-[660px] text-[40px] font-extrabold leading-[1.15] tracking-[-0.02em] text-[#0b2545] sm:text-5xl lg:mt-8 lg:text-[58px]">
+            <ScrollReveal
+              direction="up"
+              distance={22}
+              delay={160}
+              threshold={0.01}
+            >
+              <h1 className="mt-7 max-w-[660px] text-[40px] font-extrabold leading-[1.15] tracking-[-0.02em] text-[#0b2545] sm:text-5xl lg:mt-0 lg:text-[58px]">
                 {banner.title}{" "}
-                <span className="text-[#0c7a86]">{banner.highlightedTitle}</span>{" "}
+                <span className="text-[#0c7a86]">
+                  {banner.highlightedTitle}
+                </span>{" "}
                 {banner.titleEnd}
               </h1>
             </ScrollReveal>
 
-            <ScrollReveal direction="up" distance={20} delay={240} threshold={0.01}>
+            <ScrollReveal
+              direction="up"
+              distance={20}
+              delay={240}
+              threshold={0.01}
+            >
               <p className="mt-6 max-w-[490px] text-[16.5px] leading-[1.65] text-[#546a7f] lg:mt-7 lg:text-[19px]">
                 {banner.desc}
               </p>
             </ScrollReveal>
 
-            <ScrollReveal direction="up" distance={18} delay={320} threshold={0.01}>
+            <ScrollReveal
+              direction="up"
+              distance={18}
+              delay={320}
+              threshold={0.01}
+            >
               <div className="mt-8 flex flex-wrap items-center gap-4 lg:mt-9">
                 <Link
                   href={primary.href}
@@ -142,7 +152,12 @@ export default function Banner({
             </div>
 
             {/* Rating card */}
-            <ScrollReveal direction="up" distance={18} delay={280} threshold={0.01}>
+            <ScrollReveal
+              direction="up"
+              distance={18}
+              delay={280}
+              threshold={0.01}
+            >
               <div className="animate-float-card-1 absolute right-0 top-[8%] w-[190px] rounded-2xl bg-white px-5 py-4 shadow-[0_18px_45px_rgba(11,37,69,0.15)] sm:top-[13%] sm:w-[231px] sm:px-6">
                 <div className="flex items-center gap-2">
                   <span className="text-[26px] font-bold leading-none text-[#0b2545] sm:text-[29px]">
@@ -157,8 +172,13 @@ export default function Banner({
             </ScrollReveal>
 
             {/* Specialist Team card */}
-            <ScrollReveal direction="up" distance={18} delay={380} threshold={0.01}>
-              <div className="animate-float-card-2 hidden sm:block absolute -left-1 top-[56%] w-[215px] rounded-2xl bg-white px-5 py-4 shadow-[0_18px_45px_rgba(11,37,69,0.15)] sm:-left-8 sm:w-[265px] sm:px-6">
+            <ScrollReveal
+              direction="up"
+              distance={18}
+              delay={380}
+              threshold={0.01}
+            >
+              <div className="animate-float-card-2 absolute left-0 top-0 z-20 hidden w-[215px] rounded-2xl bg-white px-5 py-4 shadow-[0_18px_45px_rgba(11,37,69,0.15)] sm:block sm:-left-8 sm:top-0 sm:w-[265px] sm:px-6">
                 <p className="text-[12px] text-[#546a7f] sm:text-[12.5px]">
                   {banner.specialistCard.label}
                 </p>
