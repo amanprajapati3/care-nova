@@ -26,6 +26,8 @@ export default function Gallery({
   const [mobileSlideIndex, setMobileSlideIndex] = useState<number>(0);
 
   const mobileTrackRef = useRef<HTMLDivElement | null>(null);
+  const modalTrackRef = useRef<HTMLDivElement | null>(null);
+  const isProgrammaticModalScroll = useRef(false);
 
   const filteredItems = useMemo(() => {
     if (selectedCategory === "All") return content.items;
@@ -112,17 +114,63 @@ export default function Gallery({
     setActiveIndex(null);
   }, []);
 
+  const goToModalSlide = useCallback(
+    (targetIndex: number, behavior: ScrollBehavior = "smooth") => {
+      if (filteredItems.length === 0) return;
+      const wrapped =
+        (targetIndex + filteredItems.length) % filteredItems.length;
+      setActiveIndex(wrapped);
+
+      const track = modalTrackRef.current;
+      if (track) {
+        isProgrammaticModalScroll.current = true;
+        track.scrollTo({
+          left: wrapped * track.clientWidth,
+          behavior,
+        });
+        window.setTimeout(() => {
+          isProgrammaticModalScroll.current = false;
+        }, 350);
+      }
+    },
+    [filteredItems.length]
+  );
+
   const showPrev = useCallback(() => {
-    if (activeIndex === null || filteredItems.length === 0) return;
-    setActiveIndex(
-      (activeIndex - 1 + filteredItems.length) % filteredItems.length
-    );
-  }, [activeIndex, filteredItems.length]);
+    if (activeIndex === null) return;
+    goToModalSlide(activeIndex - 1, "smooth");
+  }, [activeIndex, goToModalSlide]);
 
   const showNext = useCallback(() => {
-    if (activeIndex === null || filteredItems.length === 0) return;
-    setActiveIndex((activeIndex + 1) % filteredItems.length);
-  }, [activeIndex, filteredItems.length]);
+    if (activeIndex === null) return;
+    goToModalSlide(activeIndex + 1, "smooth");
+  }, [activeIndex, goToModalSlide]);
+
+  const handleModalTrackScroll = useCallback(() => {
+    if (isProgrammaticModalScroll.current) return;
+    const track = modalTrackRef.current;
+    if (!track || track.clientWidth === 0 || filteredItems.length === 0) return;
+
+    const nextIdx = Math.round(track.scrollLeft / track.clientWidth);
+    const clampedIdx = Math.max(0, Math.min(filteredItems.length - 1, nextIdx));
+    setActiveIndex((prev) => (prev === clampedIdx ? prev : clampedIdx));
+  }, [filteredItems.length]);
+
+  useEffect(() => {
+    if (activeIndex === null) return;
+
+    const track = modalTrackRef.current;
+    if (track) {
+      isProgrammaticModalScroll.current = true;
+      track.scrollTo({
+        left: activeIndex * track.clientWidth,
+        behavior: "auto",
+      });
+      window.setTimeout(() => {
+        isProgrammaticModalScroll.current = false;
+      }, 60);
+    }
+  }, [activeIndex === null]);
 
   useEffect(() => {
     if (activeIndex === null) return;
@@ -316,81 +364,92 @@ export default function Gallery({
         </div>
       </div>
 
-      {/* Lightbox Modal with Prev/Next Slider & Close (X) Button */}
+      {/* Clean Lightbox Modal */}
       {activeItem && activeIndex !== null && (
         <div
           role="dialog"
           aria-modal="true"
           aria-label={activeItem.title}
           onClick={closeModal}
-          className="fixed inset-0 z-50 flex items-center justify-center bg-[#06182c]/85 p-3 backdrop-blur-sm sm:p-6"
+          className="fixed inset-0 z-50 flex flex-col justify-between bg-[#05111d]/92 p-4 text-white backdrop-blur-xs sm:p-7"
         >
+          {/* Top Right Close Cross Only */}
+          <div className="flex justify-end">
+            <button
+              type="button"
+              onClick={closeModal}
+              aria-label="Close image preview"
+              className="cursor-pointer p-1 text-white/80 transition-colors duration-200 hover:text-white"
+            >
+              <FiX className="h-7 w-7 stroke-[2]" />
+            </button>
+          </div>
+
+          {/* Large Image Stage with Left/Right Slider Buttons & Mobile Horizontal Touch Swipe */}
           <div
             onClick={(e) => e.stopPropagation()}
-            className="relative flex w-full max-w-[980px] flex-col overflow-hidden rounded-3xl border border-white/15 bg-[#071c32] text-white shadow-[0_25px_70px_rgba(0,0,0,0.55)]"
+            className="relative my-3 flex min-h-0 flex-1 items-center justify-center"
           >
-            {/* Top Bar: Counter & Close (X) Button */}
-            <div className="flex items-center justify-between border-b border-white/10 px-4 py-3 sm:px-6">
-              <div className="flex items-center gap-2.5">
-                <span className="rounded-full bg-[#0c7a86]/30 px-3 py-1 text-xs font-semibold text-[#7ae0e8]">
-                  {activeItem.category}
-                </span>
-                <span className="text-xs font-medium text-white/70">
-                  {activeIndex + 1} / {filteredItems.length}
-                </span>
-              </div>
-
-              <button
-                type="button"
-                onClick={closeModal}
-                aria-label="Close image preview"
-                className="flex h-9 w-9 items-center justify-center rounded-full bg-white/10 text-white transition-colors duration-200 hover:bg-[#0c7a86]"
-              >
-                <FiX className="h-5 w-5" />
-              </button>
-            </div>
-
-            {/* Main Image Stage + Previous / Next Slider Buttons */}
-            <div className="relative flex h-[54vh] min-h-[280px] w-full items-center justify-center bg-[#04111f] sm:h-[64vh]">
+            {filteredItems.length > 1 && (
               <button
                 type="button"
                 onClick={showPrev}
                 aria-label="Previous image"
-                className="absolute left-3 z-10 flex h-11 w-11 items-center justify-center rounded-full border border-white/20 bg-[#06182c]/80 text-white backdrop-blur-sm transition-all duration-200 hover:scale-105 hover:border-[#52bdc8] hover:bg-[#0c7a86] sm:left-5"
+                className="absolute left-1 z-20 flex h-10 w-10 cursor-pointer items-center justify-center text-white/80 transition-colors duration-200 hover:text-white sm:left-3 sm:h-11 sm:w-11"
               >
-                <FiChevronLeft className="h-6 w-6" />
+                <FiChevronLeft className="h-7 w-7 sm:h-8 sm:w-8" />
               </button>
+            )}
 
-              <Image
-                src={activeItem.image}
-                alt={activeItem.imageAlt}
-                fill
-                sizes="100vw"
-                className="object-contain px-14 py-3 sm:px-20"
-                priority
-              />
+            <div
+              ref={modalTrackRef}
+              onScroll={handleModalTrackScroll}
+              className="flex h-full max-h-[74vh] w-full max-w-[1060px] snap-x snap-mandatory overflow-x-auto [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+              style={{ WebkitOverflowScrolling: "touch" }}
+            >
+              {filteredItems.map((item) => (
+                <div
+                  key={item.id}
+                  className="relative flex h-full w-full shrink-0 snap-center items-center justify-center px-10 sm:px-16"
+                >
+                  <div className="relative h-full w-full">
+                    <Image
+                      src={item.image}
+                      alt={item.imageAlt}
+                      fill
+                      sizes="100vw"
+                      className="object-contain"
+                      priority={item.id === activeItem.id}
+                    />
+                  </div>
+                </div>
+              ))}
+            </div>
 
+            {filteredItems.length > 1 && (
               <button
                 type="button"
                 onClick={showNext}
                 aria-label="Next image"
-                className="absolute right-3 z-10 flex h-11 w-11 items-center justify-center rounded-full border border-white/20 bg-[#06182c]/80 text-white backdrop-blur-sm transition-all duration-200 hover:scale-105 hover:border-[#52bdc8] hover:bg-[#0c7a86] sm:right-5"
+                className="absolute right-1 z-20 flex h-10 w-10 cursor-pointer items-center justify-center text-white/80 transition-colors duration-200 hover:text-white sm:right-3 sm:h-11 sm:w-11"
               >
-                <FiChevronRight className="h-6 w-6" />
+                <FiChevronRight className="h-7 w-7 sm:h-8 sm:w-8" />
               </button>
-            </div>
+            )}
+          </div>
 
-            {/* Bottom Caption */}
-            <div className="flex flex-col justify-between gap-1 border-t border-white/10 bg-[#071c32] px-5 py-4 sm:flex-row sm:items-center sm:px-6">
-              <div>
-                <h3 className="text-base font-bold text-white sm:text-lg">
-                  {activeItem.title}
-                </h3>
-                <p className="text-xs text-white/75 sm:text-sm">
-                  {activeItem.caption}
-                </p>
-              </div>
-            </div>
+          {/* Bottom Bar: Title on Left, Pagination Counter on Right */}
+          <div
+            onClick={(e) => e.stopPropagation()}
+            className="mx-auto flex w-full max-w-[1060px] items-center justify-between gap-4 pt-1"
+          >
+            <h3 className="min-w-0 truncate text-base font-semibold text-white sm:text-xl">
+              {activeItem.title}
+            </h3>
+
+            <span className="shrink-0 text-sm font-medium tabular-nums text-white/80">
+              {activeIndex + 1} / {filteredItems.length}
+            </span>
           </div>
         </div>
       )}
