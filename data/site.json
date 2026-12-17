@@ -42,6 +42,141 @@
                 "component": "HealthcareCtaBanner1"
               }
             ]
+          },
+          "about-us": {
+            "components": [
+              { "key": "Breadcrumb", "component": "BannerBreadcrumb" },
+              { "key": "About", "component": "HealthcareAbout1" },
+              { "key": "WhyChooseUs", "component": "HealthcareWhyChooseUs1" },
+              {
+                "key": "MissionVision",
+                "component": "HealthcareMissionVision1"
+              }
+            ]
+          },
+          "appointment": {
+            "components": [
+              { "key": "Breadcrumb", "component": "BannerBreadcrumb" },
+              { "key": "Appointment", "component": "HealthcareAppointment1" },
+              { "key": "CtaBanner", "component": "HealthcareCtaBanner1" }
+            ]
+          },
+          "blog": {
+            "components": [
+              { "key": "Breadcrumb", "component": "BannerBreadcrumb" },
+              { "key": "Blog", "component": "HealthcareBlog1" },
+              { "key": "CtaBanner", "component": "HealthcareCtaBanner1" }
+            ]
+          },
+          "blog/[slug]": {
+            "components": [{ "key": "Blog", "component": "BlogDetailsPage" }]
+          },
+          "careers": {
+            "components": [
+              { "key": "Breadcrumb", "component": "BannerBreadcrumb" },
+              { "key": "Careers", "component": "HealthcareCareers1" }
+            ]
+          },
+          "careers/[slug]": {
+            "components": [
+              { "key": "Careers", "component": "CareerDetailsPage" },
+              {
+                "key": "CareerApplicationForm",
+                "component": "CareerApplicationForm"
+              }
+            ]
+          },
+          "choose": {
+            "components": [
+              { "key": "Breadcrumb", "component": "BannerBreadcrumb" },
+              { "key": "WhyChooseUs", "component": "HealthcareWhyChooseUs1" },
+              { "key": "Doctors", "component": "HealthcareDoctors1" },
+              { "key": "CtaBanner", "component": "HealthcareCtaBanner1" }
+            ]
+          },
+          "contact-us": {
+            "components": [
+              { "key": "Breadcrumb", "component": "BannerBreadcrumb" },
+              { "key": "Contact", "component": "HealthcareContact1" }
+            ]
+          },
+          "departments": {
+            "components": [
+              { "key": "Breadcrumb", "component": "BannerBreadcrumb" },
+              { "key": "Departments", "component": "HealthcareDepartments1" },
+              { "key": "CtaBanner", "component": "HealthcareCtaBanner1" }
+            ]
+          },
+          "departments/[slug]": {
+            "components": [
+              { "key": "Departments", "component": "DepartmentDetailsPage" }
+            ]
+          },
+          "doctors": {
+            "components": [
+              { "key": "Breadcrumb", "component": "BannerBreadcrumb" },
+              { "key": "Doctors", "component": "HealthcareDoctors1" },
+              { "key": "CtaBanner", "component": "HealthcareCtaBanner1" }
+            ]
+          },
+          "doctors/[slug]": {
+            "components": [
+              { "key": "Doctors", "component": "DoctorDetailsPage" }
+            ]
+          },
+          "enquiry": {
+            "components": [
+              { "key": "Breadcrumb", "component": "BannerBreadcrumb" },
+              { "key": "Enquiry", "component": "HealthcareEnquiry1" }
+            ]
+          },
+          "faq": {
+            "components": [
+              { "key": "Breadcrumb", "component": "BannerBreadcrumb" },
+              { "key": "Faq", "component": "HealthcareFaq1" },
+              { "key": "CtaBanner", "component": "HealthcareCtaBanner1" }
+            ]
+          },
+          "gallery": {
+            "components": [
+              { "key": "Breadcrumb", "component": "BannerBreadcrumb" },
+              { "key": "Gallery", "component": "HealthcareGallery1" }
+            ]
+          },
+          "mission-vission": {
+            "components": [
+              { "key": "Breadcrumb", "component": "BannerBreadcrumb" },
+              {
+                "key": "MissionVision",
+                "component": "HealthcareMissionVision1"
+              },
+              { "key": "Stats", "component": "HealthcareStats1" },
+              { "key": "CtaBanner", "component": "HealthcareCtaBanner1" }
+            ]
+          },
+          "privacy": {
+            "components": [
+              { "key": "Breadcrumb", "component": "BannerBreadcrumb" },
+              { "key": "Legal", "component": "HealthcareLegal1" }
+            ]
+          },
+          "terms": {
+            "components": [
+              { "key": "Breadcrumb", "component": "BannerBreadcrumb" },
+              { "key": "Legal", "component": "HealthcareLegal1" }
+            ]
+          },
+          "testimonial": {
+            "components": [
+              { "key": "Breadcrumb", "component": "BannerBreadcrumb" },
+              { "key": "Testimonial", "component": "HealthcareTestimonial1" },
+              { "key": "CtaBanner", "component": "HealthcareCtaBanner1" }
+            ]
+          },
+          "thank-you": {
+            "components": [
+              { "key": "ThankYou", "component": "HealthcareThankYou1" }
+            ]
           }
         }
       }
@@ -86,7 +221,7 @@
               },
               {
                 "label": "Departments",
-                "href": "/departments",
+                "href": "#",
                 "children": [
                   {
                     "label": "Cardiology",
@@ -232,7 +367,7 @@
             ],
             "copyright": "© 2026 CareNova Hospital. All rights reserved. Powered by ",
             "label": "Lestow",
-            "href": "/about-us",
+            "href": "https://www.lestow.com",
             "legalLinks": [
               {
                 "label": "Privacy Policy",
@@ -250,7 +385,7 @@
       },
       "Banner": {
         "variants": {
-          "HealthcareBanner1": [
+          "HealthcareBanner1":  [
             {
               "badge": {
                 "iconName": "shield",
