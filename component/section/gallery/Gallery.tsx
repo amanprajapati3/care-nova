@@ -1,9 +1,9 @@
 "use client";
 
 import Image from "next/image";
-
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { FiChevronLeft, FiChevronRight, FiPlus, FiX } from "react-icons/fi";
+import ScrollReveal from "@/component/common/ScrollReveal";
 import { site, type HealthcareGalleryData, type SectionProps } from "@/data";
 
 type GalleryItem = HealthcareGalleryData["items"][number];
@@ -159,7 +159,13 @@ export default function Gallery({
         aria-label={`View ${item.title}`}
         className={`group relative w-full overflow-hidden rounded-[22px] bg-gradient-to-br from-[#0a6b73] via-[#128f96] to-[#52bdc8] text-left shadow-[0_12px_28px_rgba(6,24,44,0.08)] transition-all duration-300 ease-out hover:-translate-y-1 hover:shadow-[0_20px_40px_rgba(12,122,134,0.2)] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#0c7a86] ${heightClass}`}
       >
-        <Image src={item.image} alt={item.imageAlt} fill sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 84vw" className="object-cover object-center transition-transform duration-500 ease-out group-hover:scale-105" />
+        <Image
+          src={item.image}
+          alt={item.imageAlt}
+          fill
+          sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 84vw"
+          className="object-cover object-center transition-transform duration-500 ease-out group-hover:scale-105"
+        />
 
         {/* Subtle theme tint */}
         <div
@@ -187,48 +193,52 @@ export default function Gallery({
 
   return (
     <section
-      className={`relative bg-white py-8 md:py-12 ${className}`}
+      className={`relative overflow-x-clip bg-white py-8 md:py-12 ${className}`}
     >
       <div className="mx-auto max-w-[1200px] px-4 sm:px-6 lg:px-8">
         {/* Heading Section: Eyebrow, Title, Short Description */}
-        <div className="mx-auto max-w-[560px] text-center">
-          <p className="text-[13px] font-bold uppercase tracking-[0.18em] text-[#0c7a86]">
-            {content.badge}
-          </p>
-          <h2 className="mt-1 text-[30px] font-bold leading-tight tracking-[-0.01em] text-[#0b2545] sm:text-[34px] lg:text-[38px]">
-            {content.title}
-          </h2>
-          <p className="mx-auto mt-1 max-w-[520px] text-base leading-relaxed text-[#546a7f] lg:text-[17px]">
-            {content.description}
-          </p>
-        </div>
+        <ScrollReveal direction="up" distance={22} duration={650}>
+          <div className="mx-auto max-w-[560px] text-center">
+            <p className="text-[13px] font-bold uppercase tracking-[0.18em] text-[#0c7a86]">
+              {content.badge}
+            </p>
+            <h2 className="mt-1 text-[30px] font-bold leading-tight tracking-[-0.01em] text-[#0b2545] sm:text-[34px] lg:text-[38px]">
+              {content.title}
+            </h2>
+            <p className="mx-auto mt-1 max-w-[520px] text-base leading-relaxed text-[#546a7f] lg:text-[17px]">
+              {content.description}
+            </p>
+          </div>
+        </ScrollReveal>
 
         {/* Category Filter Pills */}
-        <div
-          role="tablist"
-          aria-label="Gallery categories"
-          className="mt-10 flex flex-wrap items-center justify-center gap-2 sm:gap-2.5 "
-        >
-          {content.categories.map((category) => {
-            const isActive = selectedCategory === category;
-            return (
-              <button
-                key={category}
-                type="button"
-                role="tab"
-                aria-selected={isActive}
-                onClick={() => setSelectedCategory(category)}
-                className={`rounded-full cursor-pointer px-4 py-1.5 text-[13px] font-semibold transition-all duration-200 sm:px-5 sm:text-[13.5px] ${
-                  isActive
-                    ? "bg-[#0c7a86] text-white shadow-[0_8px_20px_rgba(12,122,134,0.25)]"
-                    : "border border-[#d8e8ec] bg-white text-[#355068] hover:border-[#52bdc8] hover:bg-[#f2fbfb] hover:text-[#0c7a86]"
-                }`}
-              >
-                {category}
-              </button>
-            );
-          })}
-        </div>
+        <ScrollReveal direction="up" distance={16} delay={100} duration={600}>
+          <div
+            role="tablist"
+            aria-label="Gallery categories"
+            className="mt-10 flex flex-wrap items-center justify-center gap-2 sm:gap-2.5"
+          >
+            {content.categories.map((category) => {
+              const isActive = selectedCategory === category;
+              return (
+                <button
+                  key={category}
+                  type="button"
+                  role="tab"
+                  aria-selected={isActive}
+                  onClick={() => setSelectedCategory(category)}
+                  className={`cursor-pointer rounded-full px-4 py-1.5 text-[13px] font-semibold transition-all duration-200 sm:px-5 sm:text-[13.5px] ${
+                    isActive
+                      ? "bg-[#0c7a86] text-white shadow-[0_8px_20px_rgba(12,122,134,0.25)]"
+                      : "border border-[#d8e8ec] bg-white text-[#355068] hover:border-[#52bdc8] hover:bg-[#f2fbfb] hover:text-[#0c7a86]"
+                  }`}
+                >
+                  {category}
+                </button>
+              );
+            })}
+          </div>
+        </ScrollReveal>
 
         {/* Mobile View (< 640px): Smooth Touch Horizontal Scroll + Dynamic Dots */}
         <div className="mt-8 sm:hidden">
@@ -238,12 +248,21 @@ export default function Gallery({
             className="flex snap-x snap-mandatory gap-4 overflow-x-auto pb-2 [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
             style={{ WebkitOverflowScrolling: "touch" }}
           >
-            {filteredItems.map((item) => (
+            {filteredItems.map((item, idx) => (
               <div
                 key={item.id}
                 className="w-[84%] shrink-0 snap-center first:pl-0"
               >
-                {renderCard(item, true)}
+                <ScrollReveal
+                  key={`${selectedCategory}-m-${item.id}`}
+                  direction="up"
+                  distance={20}
+                  delay={idx * 70}
+                  duration={550}
+                  className="w-full"
+                >
+                  {renderCard(item, true)}
+                </ScrollReveal>
               </div>
             ))}
           </div>
@@ -280,7 +299,18 @@ export default function Gallery({
         <div className="mt-10 hidden grid-cols-1 gap-5 sm:grid sm:grid-cols-2 lg:grid-cols-3 lg:gap-6">
           {columns.map((colItems, colIdx) => (
             <div key={colIdx} className="flex flex-col gap-5 lg:gap-6">
-              {colItems.map((item) => renderCard(item, false))}
+              {colItems.map((item, itemIdx) => (
+                <ScrollReveal
+                  key={`${selectedCategory}-${item.id}`}
+                  direction="up"
+                  distance={24}
+                  delay={(itemIdx * 3 + colIdx) * 75}
+                  duration={600}
+                  className="w-full"
+                >
+                  {renderCard(item, false)}
+                </ScrollReveal>
+              ))}
             </div>
           ))}
         </div>
@@ -331,7 +361,14 @@ export default function Gallery({
                 <FiChevronLeft className="h-6 w-6" />
               </button>
 
-              <Image src={activeItem.image} alt={activeItem.imageAlt} fill sizes="100vw" className="object-contain px-14 py-3 sm:px-20" priority />
+              <Image
+                src={activeItem.image}
+                alt={activeItem.imageAlt}
+                fill
+                sizes="100vw"
+                className="object-contain px-14 py-3 sm:px-20"
+                priority
+              />
 
               <button
                 type="button"

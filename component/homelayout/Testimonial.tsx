@@ -1,10 +1,10 @@
 "use client";
 
 import Image from "next/image";
-
 import { useEffect, useRef, useState } from "react";
 import { FaStar } from "react-icons/fa";
 import { FiChevronLeft, FiChevronRight } from "react-icons/fi";
+import ScrollReveal from "../common/ScrollReveal";
 import { site, type HealthcareTestimonialData, type SectionProps } from "@/data";
 
 export default function Testimonial({
@@ -56,21 +56,23 @@ export default function Testimonial({
   };
 
   return (
-    <section className={`bg-white pt-8 md:pt-12 ${className}`}>
+    <section className={`overflow-x-clip bg-white pt-8 md:pt-12 ${className}`}>
       <div className="mx-auto max-w-[1200px] px-4 sm:px-6">
-        <div className="mx-auto max-w-[560px] text-center">
-          <p className="text-[13px] font-bold uppercase tracking-[0.18em] text-[#0c7a86]">
-            {content.badge}
-          </p>
-          <h2 className="mt-1 text-[30px] font-bold leading-tight tracking-[-0.01em] text-[#0b2545] sm:text-[34px] lg:text-[38px]">
-            {content.title}
-          </h2>
-          {content.description && (
-            <p className="mx-auto mt-1 max-w-[520px] text-base leading-relaxed text-[#546a7f] lg:text-[17px]">
-              {content.description}
+        <ScrollReveal direction="up" distance={22} duration={650}>
+          <div className="mx-auto max-w-[560px] text-center">
+            <p className="text-[13px] font-bold uppercase tracking-[0.18em] text-[#0c7a86]">
+              {content.badge}
             </p>
-          )}
-        </div>
+            <h2 className="mt-1 text-[30px] font-bold leading-tight tracking-[-0.01em] text-[#0b2545] sm:text-[34px] lg:text-[38px]">
+              {content.title}
+            </h2>
+            {content.description && (
+              <p className="mx-auto mt-1 max-w-[520px] text-base leading-relaxed text-[#546a7f] lg:text-[17px]">
+                {content.description}
+              </p>
+            )}
+          </div>
+        </ScrollReveal>
 
         <div className="relative mt-10 lg:mt-12">
           {!gridOnDesktop && (
@@ -105,45 +107,51 @@ export default function Testimonial({
                 : "flex snap-x snap-mandatory gap-6 overflow-x-auto scroll-smooth pb-2 [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
             }
           >
-            {items.map((item) => (
-              <div
+            {items.map((item, idx) => (
+              <ScrollReveal
                 key={item.id}
+                direction="up"
+                distance={24}
+                delay={idx * 90}
+                duration={600}
                 className={
                   gridOnDesktop
-                    ? "group flex flex-col rounded-2xl border border-[#d8e8ec] bg-white p-7 transition-all duration-300 hover:-translate-y-1.5 hover:shadow-[0_18px_40px_rgba(12,122,134,0.14)] lg:p-[30px]"
-                    : "group flex w-full shrink-0 snap-start flex-col rounded-2xl border border-[#d8e8ec] bg-white p-7 transition-all duration-300 hover:-translate-y-1.5 hover:shadow-[0_18px_40px_rgba(12,122,134,0.14)] md:w-[calc((100%-24px)/2)] lg:w-[calc((100%-48px)/3)] lg:p-[30px]"
+                    ? "h-full"
+                    : "w-full shrink-0 snap-start md:w-[calc((100%-24px)/2)] lg:w-[calc((100%-48px)/3)]"
                 }
               >
-                <div className="flex gap-1 text-[18px] text-[#c9b08c]">
-                  {Array.from({ length: item.rating }).map((_, i) => (
-                    <FaStar
-                      key={i}
-                      className="transition-transform duration-300 group-hover:scale-110"
-                      style={{ transitionDelay: `${i * 40}ms` }}
-                    />
-                  ))}
-                </div>
-                <p className="mt-5 text-base leading-[1.75] text-[#0b2545] lg:text-[17px]">
-                  “{item.quote}”
-                </p>
-                <div className="mt-auto flex items-center gap-3 pt-7">
-                  <span className="relative flex h-11 w-11 shrink-0 items-center justify-center overflow-hidden rounded-full bg-gradient-to-br from-[#0c7a86] to-[#1596a8] text-sm font-bold text-white">
-                    {item.initial}
-                    <Image
-                      src={item.image}
-                      alt={item.name}
-                      fill
-                      sizes="44px"
-                      className="object-cover"
-                      onError={(e) => (e.currentTarget.style.display = "none")}
-                    />
-                  </span>
-                  <div>
-                    <p className="text-[15.5px] font-bold text-[#0b2545]">{item.name}</p>
-                    <p className="text-[13.5px] text-[#546a7f]">{item.role}</p>
+                <div className="group flex h-full w-full flex-col rounded-2xl border border-[#d8e8ec] bg-white p-7 transition-all duration-300 hover:-translate-y-1.5 hover:shadow-[0_18px_40px_rgba(12,122,134,0.14)] lg:p-[30px]">
+                  <div className="flex gap-1 text-[18px] text-[#c9b08c]">
+                    {Array.from({ length: item.rating }).map((_, i) => (
+                      <FaStar
+                        key={i}
+                        className="transition-transform duration-300 group-hover:scale-110"
+                        style={{ transitionDelay: `${i * 40}ms` }}
+                      />
+                    ))}
+                  </div>
+                  <p className="mt-5 text-base leading-[1.75] text-[#0b2545] lg:text-[17px]">
+                    “{item.quote}”
+                  </p>
+                  <div className="mt-auto flex items-center gap-3 pt-7">
+                    <span className="relative flex h-11 w-11 shrink-0 items-center justify-center overflow-hidden rounded-full bg-gradient-to-br from-[#0c7a86] to-[#1596a8] text-sm font-bold text-white">
+                      {item.initial}
+                      <Image
+                        src={item.image}
+                        alt={item.name}
+                        fill
+                        sizes="44px"
+                        className="object-cover"
+                        onError={(e) => (e.currentTarget.style.display = "none")}
+                      />
+                    </span>
+                    <div>
+                      <p className="text-[15.5px] font-bold text-[#0b2545]">{item.name}</p>
+                      <p className="text-[13.5px] text-[#546a7f]">{item.role}</p>
+                    </div>
                   </div>
                 </div>
-              </div>
+              </ScrollReveal>
             ))}
           </div>
         </div>
@@ -164,7 +172,9 @@ export default function Testimonial({
                   aria-label={`Go to testimonial ${idx + 1}`}
                   aria-selected={isActive}
                   className={`h-2.5 rounded-full transition-all duration-300 ${
-                    isActive ? "w-7 bg-[#0c7a86]" : "w-2.5 bg-[#0c7a86]/25 hover:bg-[#0c7a86]/50"
+                    isActive
+                      ? "w-7 bg-[#0c7a86]"
+                      : "w-2.5 bg-[#0c7a86]/25 hover:bg-[#0c7a86]/50"
                   }`}
                 />
               );

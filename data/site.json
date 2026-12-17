@@ -86,7 +86,29 @@
               },
               {
                 "label": "Departments",
-                "href": "/departments"
+                "href": "/departments",
+                "children": [
+                  {
+                    "label": "Cardiology",
+                    "href": "/departments/cardiology"
+                  },
+                  {
+                    "label": "Neurology",
+                    "href": "/departments/neurology"
+                  },
+                  {
+                    "label": "Pediatrics",
+                    "href": "/departments/pediatrics"
+                  },
+                  {
+                    "label": "Ophthalmology",
+                    "href": "/departments/ophthalmology"
+                  },
+                  {
+                    "label": "Diagnostics",
+                    "href": "/departments/diagnostics"
+                  }
+                ]
               },
               {
                 "label": "Doctors",
@@ -189,22 +211,22 @@
               {
                 "name": "Facebook",
                 "platform": "facebook",
-                "href": "/contact-us"
+                "href": "https://www.facebook.com"
               },
               {
                 "name": "Instagram",
                 "platform": "instagram",
-                "href": "/contact-us"
+                "href": "https://www.instagram.com"
               },
               {
                 "name": "LinkedIn",
                 "platform": "linkedin",
-                "href": "/contact-us"
+                "href": "https://www.linkedin.com"
               },
               {
                 "name": "YouTube",
                 "platform": "youtube",
-                "href": "/contact-us"
+                "href": "https://www.youtube.com"
               }
             ],
             "copyright": "© 2026 CareNova Hospital. All rights reserved. Powered by ",
@@ -589,6 +611,19 @@
                   "Personalized wellness plans"
                 ]
               }
+            },
+            "details": {
+              "parentLabel": "Departments",
+              "careLabel": "CareNova specialist services",
+              "comprehensiveCareTitle": "Comprehensive care for your needs",
+              "treatmentsTitle": "Care and treatments",
+              "ourDepartmentsTitle": "Our Departments",
+              "differenceLabel": "The CareNova difference",
+              "whyChoosePrefix": "Why Choose Our",
+              "whyChooseSuffix": "Department?",
+              "impactLabel": "Impact that matters",
+              "bookAppointmentLabel": "Book an Appointment",
+              "appointmentHref": "/appointment"
             }
           }
         }
@@ -1288,6 +1323,20 @@
                   }
                 ]
               }
+            },
+            "details": {
+              "parentLabel": "Doctors",
+              "bookAppointmentLabel": "Book Appointment",
+              "professionalJourneyLabel": "Professional journey",
+              "experienceTitle": "Experience",
+              "recognitionLabel": "Recognition",
+              "achievementsTitle": "Achievements",
+              "specializationsTitle": "Specializations",
+              "workingHoursTitle": "Working Hours",
+              "workingHoursNote": "Hours may vary on public holidays. Please confirm when booking.",
+              "patientStoriesLabel": "Patient stories",
+              "testimonialsTitle": "Patient Testimonials",
+              "bookAppointmentHref": "/appointment"
             }
           }
         }
@@ -1851,6 +1900,15 @@
                 ],
                 "quote": "When it comes to stroke symptoms, every minute matters."
               }
+            },
+            "details": {
+              "parentLabel": "Blog",
+              "recentPostsTitle": "Recent Posts",
+              "categoriesTitle": "Categories",
+              "needCareLabel": "Need care?",
+              "talkToSpecialistLabel": "Talk to a specialist",
+              "appointmentHref": "/appointment",
+              "byLabel": "By"
             }
           }
         }
@@ -2029,7 +2087,14 @@
               "messageLabel": "Message",
               "messagePlaceholder": "How can we help?",
               "submitLabel": "Send Message",
-              "successMessage": "Thank you! Your message has been sent to our care team."
+              "successMessage": "Thank you! Your message has been sent to our care team.",
+              "consentPrefix": "I agree to the",
+              "termsLinkLabel": "Terms & Conditions",
+              "termsLinkHref": "/terms",
+              "consentMiddle": "and",
+              "privacyLinkLabel": "Privacy Policy",
+              "privacyLinkHref": "/privacy",
+              "consentSuffix": "."
             },
             "map": {
               "title": "CareNova Hospital Location",
@@ -2038,6 +2103,10 @@
               "addressLabel": "2450 Wellness Avenue, Suite 200, Seattle, WA 98101",
               "directionsLabel": "Get Directions",
               "directionsHref": "/contact-us"
+            },
+            "page": {
+              "metadataTitle": "Contact Us | Care Nova",
+              "metadataDescription": "Get in touch with CareNova for appointments, referrals, and health inquiries."
             }
           }
         }
@@ -2177,7 +2246,14 @@
               "messagePlaceholder": "Tell us briefly how we can help...",
               "consentText": "I agree to be contacted about my enquiry.",
               "submitLabel": "Submit Enquiry",
-              "successMessage": "Your enquiry has been received. Our care coordination team will reach out shortly."
+              "successMessage": "Your enquiry has been received. Our care coordination team will reach out shortly.",
+              "consentPrefix": "I agree to the",
+              "termsLinkLabel": "Terms & Conditions",
+              "termsLinkHref": "/terms",
+              "consentMiddle": "and",
+              "privacyLinkLabel": "Privacy Policy",
+              "privacyLinkHref": "/privacy",
+              "consentSuffix": "."
             },
             "nextSteps": {
               "heading": "What happens next?",
@@ -2204,6 +2280,10 @@
               "phone": "+1 00000 00000",
               "email": "info@example.com",
               "hours": "Mon-Sat, 8 AM - 8 PM"
+            },
+            "page": {
+              "metadataTitle": "Enquiry | Care Nova",
+              "metadataDescription": "Send us your enquiry and our CareNova team will get back to you."
             }
           }
         }
@@ -2790,6 +2870,23 @@
                   "text": "You may contact our care team to update your contact details or ask questions about data handling. Policy updates take effect upon publication on this page."
                 }
               ]
+            }
+          }
+        }
+      },
+      "ThankYou": {
+        "variants": {
+          "HealthcareThankYou1": {
+            "eyebrow": "Submission Received",
+            "title": "Thank you for reaching out",
+            "description": "We've received your details. Our CareNova team will review your request and get back to you shortly.",
+            "primaryCta": {
+              "label": "Back to Home",
+              "href": "/"
+            },
+            "secondaryCta": {
+              "label": "Contact Us",
+              "href": "/contact-us"
             }
           }
         }

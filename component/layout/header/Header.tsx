@@ -69,7 +69,7 @@ export default function Header({
     <>
       <TopBar className={className} />
 
-      {/* ---------- Main header (sticky) ---------- */}
+      {/*  Main header (sticky)  */}
       <header
         className={`sticky top-0 z-50 border-b border-[#e3edf0] bg-white transition-shadow duration-300 ${
           scrolled ? "shadow-[0_8px_24px_rgba(11,37,69,0.08)]" : ""
@@ -153,7 +153,7 @@ export default function Header({
         </div>
       </header>
 
-      {/* ---------- Mobile overlay ---------- */}
+      {/*  Mobile overlay  */}
       <div
         onClick={closeMobile}
         className={`fixed inset-0 z-[60] bg-[#0b2545]/60 transition-opacity duration-300 lg:hidden ${
@@ -161,7 +161,7 @@ export default function Header({
         }`}
       />
 
-      {/* ---------- Mobile drawer (from left) ---------- */}
+      {/*  Mobile drawer (from left)  */}
       <aside
         className={`fixed left-0 top-0 z-[70] flex h-full w-[310px] max-w-[88%] flex-col bg-white shadow-2xl transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] lg:hidden ${
           mobileOpen ? "translate-x-0" : "-translate-x-full"

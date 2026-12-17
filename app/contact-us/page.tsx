@@ -3,8 +3,8 @@ import Contact from "@/component/section/contact/Contact";
 import { site } from "@/data";
 
 export const metadata = {
-  title: "Contact Us | Care Nova",
-  description: "Get in touch with CareNova for appointments, referrals, and health inquiries.",
+  title: site.contact.page.metadataTitle,
+  description: site.contact.page.metadataDescription,
 };
 
 export default function ContactPage() {

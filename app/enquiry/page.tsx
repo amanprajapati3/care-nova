@@ -2,6 +2,11 @@ import { site } from "@/data";
 import Enquiry from "@/component/section/enquiry/Enquiry";
 import BannerBreadcrumb from "@/component/common/Breadcrumb";
 
+export const metadata = {
+  title: site.enquiry.page.metadataTitle,
+  description: site.enquiry.page.metadataDescription,
+};
+
 export default function EnquiryPage() {
   const bc = site.enquiry.breadcrumb;
 

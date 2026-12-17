@@ -53,6 +53,8 @@ export type HealthcareAppointmentData =
   typeof siteData.HealthcareIndustries.sections.Appointment.variants.HealthcareAppointment1;
 export type HealthcareLegalDocumentData =
   typeof siteData.HealthcareIndustries.sections.Legal.variants.HealthcareLegal1.terms;
+export type HealthcareThankYouData =
+  typeof siteData.HealthcareIndustries.sections.ThankYou.variants.HealthcareThankYou1;
 const sec = siteData.HealthcareIndustries.sections;
 
 export const site = {
@@ -77,6 +79,7 @@ export const site = {
   careers: sec.Careers.variants.HealthcareCareers1,
   appointment: sec.Appointment.variants.HealthcareAppointment1, 
   legal: sec.Legal.variants.HealthcareLegal1,
+  thankYou: sec.ThankYou.variants.HealthcareThankYou1,
 };
 
 export default siteData;
