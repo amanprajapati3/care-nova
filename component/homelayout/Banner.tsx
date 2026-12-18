@@ -129,9 +129,28 @@ export default function Banner({
           duration={750}
         >
           <div className="relative mx-auto w-full max-w-[500px] lg:ml-auto lg:mr-0 lg:max-w-[490px]">
+            {/* Specialist Team card */}
+            <ScrollReveal
+              direction="up"
+              distance={18}
+              delay={380}
+              threshold={0.01}
+            >
+              <div className="animate-float-card-2 absolute -left-2 -top-4 z-20  w-[215px] rounded-2xl bg-white px-5 py-4 shadow-[0_18px_45px_rgba(11,37,69,0.15)]  sm:-left-6 sm:-top-5 sm:w-[250px] sm:px-6 lg:-left-12 lg:-top-6 lg:w-[265px]">
+                <p className="text-[12px] text-[#546a7f] sm:text-[12.5px]">
+                  {banner.specialistCard.label}
+                </p>
+                <p className="mt-1 text-[17px] font-bold text-[#0b2545] sm:text-[19px]">
+                  {banner.specialistCard.count}
+                </p>
+                <p className="mt-1 text-[12.5px] font-semibold text-[#0c7a86] sm:text-[13px]">
+                  {banner.specialistCard.department}
+                </p>
+              </div>
+            </ScrollReveal>
             {/* Arch (blue bg + image sits here) */}
             <div
-              className="relative ml-auto aspect-[460/440] w-[calc(100%-24px)] overflow-hidden bg-gradient-to-br from-[#1596a8] via-[#0f7f95] to-[#0b5f78] shadow-[0_30px_70px_rgba(11,95,120,0.25)] lg:mr-[30px] lg:w-[460px]"
+              className="relative ml-auto aspect-[460/440] w-[calc(100%-24px)] overflow-hidden bg-gradient-to-br from-[#1596a8] via-[#0f7f95] to-[#0b5f78] shadow-[0_30px_70px_rgba(11,95,120,0.25)] lg:mr-[30px] -z-10 lg:w-[460px]"
               style={{ borderRadius: "50% 50% 24px 24px / 52% 52% 24px 24px" }}
             >
               {/* Placeholder heart (shows until the image loads / if no image) */}
@@ -167,26 +186,6 @@ export default function Banner({
                 </div>
                 <p className="mt-1.5 text-[12.5px] text-[#546a7f] sm:text-[13px]">
                   {banner.ratingCard.label}
-                </p>
-              </div>
-            </ScrollReveal>
-
-            {/* Specialist Team card */}
-            <ScrollReveal
-              direction="up"
-              distance={18}
-              delay={380}
-              threshold={0.01}
-            >
-              <div className="animate-float-card-2 absolute left-0 top-0 z-20 hidden w-[215px] rounded-2xl bg-white px-5 py-4 shadow-[0_18px_45px_rgba(11,37,69,0.15)] sm:block sm:-left-8 sm:top-0 sm:w-[265px] sm:px-6">
-                <p className="text-[12px] text-[#546a7f] sm:text-[12.5px]">
-                  {banner.specialistCard.label}
-                </p>
-                <p className="mt-1 text-[17px] font-bold text-[#0b2545] sm:text-[19px]">
-                  {banner.specialistCard.count}
-                </p>
-                <p className="mt-1 text-[12.5px] font-semibold text-[#0c7a86] sm:text-[13px]">
-                  {banner.specialistCard.department}
                 </p>
               </div>
             </ScrollReveal>
